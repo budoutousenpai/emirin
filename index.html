@@ -1,0 +1,2521 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Yuji+Syuku&display=swap" rel="stylesheet">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#fff0f5">
+<title>えみりらっくす | Emi Relax</title>
+<style>
+:root{--ink:#394b49;--muted:#687b76;--pink:#c47c98;--soft:#f2f8f5;--top-green:#dcebe3;--shadow:0 14px 38px rgba(63,91,83,.10)}
+*{box-sizing:border-box}body.writing-mode{overflow:hidden}body{margin:0;min-height:100vh;color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans JP",sans-serif;background:radial-gradient(ellipse at 20% 0%,#e1eee6 0,transparent 40%),linear-gradient(160deg,#edf5ef,#dcebe3 65%,#e7f0e8)}button{font:inherit;color:inherit}.app{width:min(100%,560px);max-width:560px;margin-inline:auto;min-height:100vh;padding:22px 19px calc(30px + env(safe-area-inset-bottom));display:flex;flex-direction:column}.top{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:start;margin:4px 0 22px}.top:before{content:"";grid-column:1;grid-row:1}.brand{grid-column:2;grid-row:1;display:flex;gap:11px;align-items:center;min-width:0;width:auto;padding:0;justify-content:center}.brand-name{font-weight:800;letter-spacing:.015em;font-size:clamp(23px,6.2vw,33px);white-space:nowrap;text-align:center;color:#394b49;margin:0;line-height:1.2}.brand-copy{text-align:center;max-width:240px;min-width:0}.brand-en{margin:2px 0 0;color:#687b76;font-size:13px;font-weight:600;letter-spacing:.04em;line-height:1.2}.panic-kicker{margin:0 0 3px;color:#ca858d;font-size:clamp(16px,6vw,30px);font-weight:650;letter-spacing:0;line-height:1.2;white-space:normal;text-align:center;overflow-wrap:anywhere;max-width:100%}.nonmedical{margin:4px 0 0;color:#667873;font-size:11px;line-height:1.3;white-space:nowrap}.top-actions{grid-column:3;grid-row:1;justify-self:end;display:flex;flex-direction:column;gap:4px;align-items:stretch;width:82px}.help-top{border:1px solid #89a798;border-radius:999px;background:#fff8;box-shadow:0 4px 16px #70506012;padding:7px 4px;color:#526a64;font-size:11px;line-height:1.15;cursor:pointer;width:82px;height:36px;display:grid;place-items:center}.language-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:14px 0}.language-choice{border:1px solid #dcebe6;background:#fff;border-radius:13px;padding:12px 9px;font-size:15px}.language-choice.active{background:#d982a7;color:white}.language-top{border:1px solid #89a798;border-radius:999px;background:var(--top-green);padding:7px 4px;color:#526a64;font-size:11px;line-height:1.15;cursor:pointer;width:82px;height:36px;display:grid;place-items:center;white-space:nowrap}.stack{display:grid;gap:13px}.card{min-height:96px;border:1px solid #ffffffde;border-radius:24px;padding:13px 13px 13px 17px;background:linear-gradient(110deg,#fffdfd,#f7faf8);box-shadow:var(--shadow);display:flex;align-items:center;gap:10px;transition:transform .16s,box-shadow .16s;-webkit-tap-highlight-color:transparent}.card:active{transform:scale(.99)}.card-main{display:flex;align-items:center;gap:15px;flex:1;min-width:0;border:0;background:transparent;text-align:left;padding:0;cursor:pointer}.icon{width:54px;height:54px;flex:0 0 54px;border-radius:19px;display:grid;place-items:center;font-size:25px;background:#f5e9ed}.card:nth-child(2) .icon{background:#eaf2fb}.card:nth-child(3) .icon{background:#eaf1ef}.whowatch-card .icon{background:#ffe3bd;color:#e98a83}.card-copy{flex:1}.card-title{display:block;font-size:19px;font-weight:730;letter-spacing:.025em;line-height:1.2}.card-desc{display:block;color:var(--muted);font-size:13px;line-height:1.35;margin-top:4px;min-height:2.7em}.info{width:36px;height:36px;flex:0 0 36px;border:0;border-radius:50%;background:#f7edf2;color:#98758a;font-weight:700;cursor:pointer}.note{margin:19px 8px 0;text-align:center;color:#948595;font-size:clamp(15px,4.2vw,21px);line-height:1.4}.footer{width:100%;margin-top:auto;padding-top:24px;text-align:center;font-size:11px;color:#ad9eae}.footer strong{color:#94758c;font-weight:600}.app-version{display:block;margin-top:4px;font-size:10px;color:#a99ca8}.presented-by{display:block;width:100%;max-width:100%;margin:5px auto 0;font-size:clamp(16px,6vw,30px);line-height:1.2;white-space:normal;overflow-wrap:anywhere;text-align:center;color:#173b72;font-weight:650}
+.overlay{position:fixed;inset:0;background:rgba(54,38,53,.34);backdrop-filter:blur(5px);display:none;align-items:flex-end;justify-content:center;z-index:5;padding:12px}.overlay.show{display:flex}.overlay.listen-view{padding:0;align-items:stretch;background:#f2f7f4;backdrop-filter:none}.overlay.listen-view .sheet{width:100%;height:100vh;height:100dvh;max-height:none;border-radius:0;padding:calc(14px + env(safe-area-inset-top)) 18px calc(18px + env(safe-area-inset-bottom));background:#f2f7f4;box-shadow:none;overflow-y:auto}.sheet{position:relative;width:min(100%,550px);max-height:min(92vh,850px);overflow:auto;border-radius:29px;background:#fffafc;box-shadow:0 24px 80px #39203244;padding:24px 19px calc(22px + env(safe-area-inset-bottom));animation:rise .2s ease-out}@keyframes rise{from{transform:translateY(15px);opacity:.5}to{transform:translateY(0);opacity:1}}.close{position:absolute;right:14px;top:13px;border:1px solid #89a798;background:var(--top-green);color:#526a64;width:38px;height:38px;border-radius:50%;font-size:14px;cursor:pointer}.close-hidden{display:none!important}.close.close-back{display:grid;place-items:center;border:1px solid #89a798;width:auto;min-width:64px;height:38px;min-height:38px;padding:0 14px;border-radius:999px;background:var(--top-green);color:#526a64;font-size:13px;font-weight:700}.sheet h2{font-size:21px;margin:1px 45px 8px 0}.sheet p{font-size:14px;line-height:1.75;color:#756778}.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:15px}.primary,.secondary,.stop{border:0;border-radius:15px;padding:12px 15px;cursor:pointer;font-weight:680}.primary{background:#d982a7;color:white;box-shadow:0 6px 16px #cf80a044}.secondary{background:#e8f1ee;color:#526a64}.stop{display:block;width:100%;margin-top:14px;background:#e8f1ee;color:#526a64}.help{font-size:12px!important;color:#958494!important;margin-top:13px}.youtube-shortcuts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:12px 0}.youtube-shortcuts button{min-height:48px;border:1px solid #dcebe6;border-radius:14px;background:#fff;color:#526a64;font-weight:700}.listen-actions{display:grid;grid-template-columns:1fr;gap:8px;margin-top:12px}.listen-actions button{width:100%;margin:0}.sound-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:14px 0}.sound-btn{min-height:62px;border:1px solid #f0dfe8;border-radius:17px;background:white;padding:11px;text-align:left;cursor:pointer;font-weight:650}.sound-btn small{display:block;font-size:11px;color:var(--muted);font-weight:450;margin-top:4px}.audio-controls{display:grid;grid-template-columns:auto auto minmax(70px,1fr);gap:8px;align-items:center;margin:14px 0;padding:12px;border:1px solid #dcebe6;border-radius:16px;background:#f5faf7}.audio-controls button{min-height:42px;padding:9px 12px;border-radius:12px;font-size:13px;font-weight:700;white-space:nowrap}.audio-controls input[type=range]{grid-column:1/-1;width:100%;accent-color:#658b77}.audio-time{font-size:12px;color:#526a64;text-align:right;white-space:nowrap}.audio-engine{display:none!important}.gallery-position{font-size:11px;line-height:1.2}.favorite-music-button{width:100%;min-height:58px;border:1px solid #e5bad0;border-radius:17px;background:linear-gradient(110deg,#f4e9ee,#fffafd);font-weight:750;font-size:16px;cursor:pointer}.gallery{position:relative;min-height:42vh;height:50vh;max-height:550px;border-radius:22px;overflow:hidden;background:linear-gradient(145deg,#f1d9e6,#d8e8f0);display:grid;place-items:center;touch-action:pan-y}.gallery img{width:100%;height:100%;object-fit:contain;background:#211a20}.gallery-caption{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);padding:6px 12px;border-radius:999px;background:#fff9;color:#645567;font-size:12px;white-space:nowrap}.photo-count{font-size:12px;color:var(--muted)}.photo-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:14px 0}.photo-item{position:relative;aspect-ratio:1;border-radius:15px;overflow:hidden;background:#e8f1ee}.photo-item img{width:100%;height:100%;object-fit:cover}.photo-item button{position:absolute;top:5px;right:5px;width:27px;height:27px;border:0;border-radius:50%;background:#fffde8;color:#6a4b5d;font-weight:800}.file-row{margin:14px 0;padding:13px;border:1px solid #f0dfe8;border-radius:16px;background:white}.file-row label{font-weight:650;font-size:14px;display:block;margin-bottom:8px}.file-row input{width:100%;font-size:13px}.file-row small{display:block;color:var(--muted);margin-top:7px;line-height:1.6}.saturation-stage{height:min(63vh,620px);min-height:340px;border-radius:25px;overflow:hidden;position:relative;background:linear-gradient(150deg,#e7f1ee,#dcece7 56%,#eff3ed)}.saturation-stage canvas{display:block;width:100%;height:100%;touch-action:none;cursor:crosshair}@keyframes sat{0%,100%{filter:saturate(.68)}50%{filter:saturate(2.3)}}.vibe-note{text-align:center;font-size:12px;color:var(--muted);margin-top:11px}.ball-controls{margin:10px 0 12px;padding:11px 12px;border:1px solid #dcebe6;border-radius:17px;background:#f7fbf9}
+.ball-edit-row{display:flex;gap:6px;margin-top:6px}.ball-edit-row button{border:1px solid #d3e3dd;background:#fff;color:#526a64;border-radius:10px;padding:6px 10px;font-size:11px;font-weight:700}.ball-edit-row button.active{background:#d982a7;border-color:#d982a7;color:#fff}
+
+
+
+
+
+
+
+.ball-count-options{display:flex;gap:6px;flex-wrap:wrap}.ball-count-options button{border:1px solid #d3e3dd;background:#fff;color:#526a64;border-radius:11px;padding:8px 10px;font-size:12px;font-weight:650}.ball-count-options button.active{background:#c47c98;color:#fff;border-color:#c47c98}
+.ball-count-options button:focus-visible{outline:2px solid #c47c98;outline-offset:2px}.ball-help{font-size:11px!important;margin:8px 0 0!important;color:var(--muted)}.ball-reroll{margin-top:8px;border:0;border-radius:12px;padding:8px 11px;background:#e8f1ee;color:#526a64;font-size:12px;font-weight:700}.status{font-size:12px;color:#9a7188;min-height:1.5em;margin-top:9px}
+.yt-list{display:grid;gap:8px;margin:14px 0}.yt-item{min-width:0;min-height:52px;border:1px solid #f0dfe8;border-radius:15px;background:white;padding:8px 12px;text-align:left;font-weight:650;overflow-wrap:anywhere}.yt-item small{display:block;color:var(--muted);font-size:11px;font-weight:450;margin-top:3px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.yt-player{width:100%;aspect-ratio:16/9;border:0;border-radius:17px;background:#171217}.research-intro{padding:14px;border-radius:17px;background:#edf5f1;color:#6c5367;font-size:13px;line-height:1.75;margin:12px 0 16px}.research-card{border:1px solid #efdee7;border-radius:17px;background:white;margin:10px 0;overflow:hidden}.research-card summary{padding:14px 15px;cursor:pointer;font-weight:700;line-height:1.55}.research-card summary small{display:block;font-weight:500;color:#927d8e;margin-top:3px}.research-body{padding:0 15px 14px;color:#65596a;font-size:13px;line-height:1.8}.research-body p{font-size:13px;margin:8px 0}.research-body a{color:#a24a75}.research-tag{display:inline-block;padding:3px 8px;border-radius:999px;background:#f7ebf1;color:#8b5272;font-size:11px;margin:3px 3px 3px 0}.research-disclaimer{border-left:3px solid #d982a7;padding:8px 11px;background:#f2f8f5;color:#705d6e;font-size:12px;line-height:1.7;margin:12px 0}.overlay.full-view{padding:0;align-items:stretch;background:#f2f7f4}.overlay.full-view .sheet{width:100%;height:100%;max-height:none;border-radius:0;padding:0;background:#f2f7f4;overflow:hidden}.overlay.full-view .close{display:none}.full-gallery{position:absolute;inset:0;width:100%;height:100%;max-height:none;min-height:0;border-radius:0;background:#f2f7f4;touch-action:none}.full-gallery .slide-img{position:absolute;inset:0;width:100%;height:100%;background:#f2f7f4;object-fit:contain;will-change:transform}.full-gallery .gallery-caption{bottom:92px;background:#fffE;color:#526a64}.full-photo-bar{position:absolute;z-index:2;bottom:calc(12px + env(safe-area-inset-bottom));left:12px;right:12px;display:flex;justify-content:center;gap:8px}.full-photo-bar button{background:#ffffffd9;color:#514454;border:0;border-radius:999px;padding:10px 14px;font-size:13px}.photo-back{position:absolute;z-index:4;top:calc(12px + env(safe-area-inset-top));right:14px;border:0;border-radius:999px;padding:10px 15px;background:#e8f1ee;color:#526a64;font-size:14px;font-weight:700}.sand-stage{height:min(65vh,620px);min-height:300px;border-radius:24px;position:relative;overflow:hidden;touch-action:none;background:radial-gradient(ellipse at 25% 18%,#f6e8c7,#d9c696 60%,#b99d6d);box-shadow:inset 0 0 45px #75502d30}.sand-stage.writing-full{position:relative;inset:auto;z-index:1;width:100%;height:auto;flex:1;min-height:0;max-height:none;border-radius:20px;box-shadow:none}.sand-full-back{display:none}.writing-full .sand-full-back{display:block;position:absolute;z-index:4;top:calc(12px + env(safe-area-inset-top));right:12px;border:0;border-radius:999px;padding:11px 16px;background:#f7faf5ed;color:#425751;font-weight:700;box-shadow:0 3px 14px #243e3825}.sand-full-controls{display:none}.writing-full .sand-full-controls{display:flex;position:absolute;z-index:3;left:9px;right:9px;bottom:calc(8px + env(safe-area-inset-bottom));flex-direction:column;align-items:stretch;gap:0;pointer-events:none}.writing-full .sand-full-controls>.sand-tools{pointer-events:auto;margin-top:5px;padding:6px 8px;border-radius:16px;background:#f7faf5e8;backdrop-filter:blur(9px);box-shadow:0 3px 14px #243e3820}.writing-full .sand-full-controls .sand-tools button{padding:9px 11px}.sand-stage:before{content:"";position:absolute;inset:0;background:repeating-radial-gradient(ellipse at 50% 120%,transparent 0 17px,#fff2 18px 20px,transparent 21px 37px);opacity:.7;pointer-events:none}.sand-stage.ink-paper{background:#fff;box-shadow:inset 0 0 12px #00000012}.sand-stage.ink-paper:before{display:none}.sand-stage canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair}.sand-tools{display:flex;justify-content:center;gap:9px;margin-top:12px;flex-wrap:wrap}.sand-tools button{border:0;border-radius:14px;background:#e8f1ee;color:#526a64;padding:11px 14px;font-weight:650}.sand-tools button.active{background:#d982a7;color:#fff}.calligraphy-tools{align-items:center}.calligraphy-tools label{font-size:12px;color:#897989}.calligraphy-tools input{width:100px;max-width:30vw;border:1px solid #eadbe3;border-radius:10px;padding:9px;font:inherit;text-align:center}.sand-tip{font-size:11px;color:#897989;text-align:center;margin:8px 0}.yt-steps{padding:12px 14px;border-radius:15px;background:#edf5f1;color:#6c5367;font-size:13px;line-height:1.75;margin:12px 0}.yt-manage-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center}.yt-small{border:0;border-radius:12px;background:#e8f1ee;padding:10px;color:#526a64;font-size:12px}.paste-line{display:flex;gap:8px}.paste-line input{flex:1;min-width:0}.paste-line button{border:0;border-radius:12px;background:#e8f1ee;padding:9px 12px;font-size:12px}
+@media(min-width:600px){.app{padding-top:32px}.overlay{align-items:center}.sheet{padding:28px}}@media(prefers-reduced-motion:reduce){.saturation-stage{filter:saturate(1)}*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+.overlay.game-view{padding:0;align-items:stretch;background:#f6f8f5;backdrop-filter:none}.overlay.game-view .sheet{width:100%;height:100vh;height:100dvh;max-height:none;border-radius:0;padding:calc(8px + env(safe-area-inset-top)) 12px calc(7px + env(safe-area-inset-bottom));overflow:hidden;animation:none;display:flex;flex-direction:column}.overlay.game-view .close{display:none}.overlay.game-view [data-screen-control=sheetContent]{height:100%;min-height:0}.feel-root{height:100%;min-height:0;display:flex;flex-direction:column}.feel-header{flex:0 0 auto;display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:42px;padding:0 2px 5px}.feel-header h2{margin:0;font-size:18px;color:#526a64}.game-back{flex:0 0 auto;border:0;border-radius:999px;background:#e8f1ee;color:#526a64;padding:8px 15px;font-size:14px;font-weight:700}.overlay.game-view [data-screen-control=ballPanel]{display:flex;flex:1;min-height:0;flex-direction:column}.overlay.game-view #enhancedBallGame{display:block;flex:1;width:100%;height:100%;min-height:0;border:0;border-radius:0;background:#f2f7f4}.game-header-actions{display:flex;gap:6px}.ball-frame-wrap{position:relative;display:flex;flex:1;min-height:0}.ball-loading{position:absolute;inset:0;display:grid;place-items:center;background:#f2f7f4;color:#526a64;font-size:14px;pointer-events:none}.ball-loading[hidden]{display:none}.overlay.game-view [data-screen-control=ballPanel][hidden]{display:none}.uniform-back,.photo-back,.sand-full-back,.game-back{min-height:38px;border:1px solid #89a798!important;border-radius:999px!important;background:var(--top-green)!important;color:#405b4d!important;box-shadow:0 1px 3px rgba(40,72,56,.14)!important;padding:8px 14px!important;font-size:13px!important;font-weight:700!important}.overlay.listen-view .sheet>*{background-color:transparent}.overlay.game-view [data-screen-control=writingPanel]:not([hidden]){display:flex;flex:1;min-height:0;overflow:hidden}.overlay.game-view [data-screen-control=writingPanel]>div{display:flex;flex:1;min-height:0;flex-direction:column}.overlay.game-view [data-screen-control=writingPanel] .sand-stage{flex:1;min-height:0;height:auto;max-height:none;width:100%;border-radius:0;box-shadow:none}.overlay.game-view .writing-panel{position:relative}.overlay.game-view .writing-canvas-view{display:flex;flex:1;min-height:0;flex-direction:column}.overlay.game-view .writing-settings-panel{position:absolute;inset:0;z-index:6;overflow:auto;background:#f2f7f4;padding:14px 8px calc(14px + env(safe-area-inset-bottom));}.overlay.game-view .writing-settings-panel[hidden]{display:none!important}.writing-settings-panel h3{margin:2px 4px 12px;font-size:20px;color:#394b49}.writing-settings-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.writing-setting-group{min-width:0;padding:10px;border:1px solid #dcebe6;border-radius:16px;background:#fff}.writing-setting-group h4{margin:0 0 8px;font-size:15px}.writing-settings-panel .sand-tools{margin:0;gap:7px}.writing-settings-panel button{min-height:52px;border:0;border-radius:14px;padding:10px 12px;font-size:15px;font-weight:700}.writing-settings-panel .sand-tools button{flex:1;min-width:0;margin:0;padding:9px 7px;font-size:13px}.writing-action-button{width:100%;background:#e8f1ee;color:#526a64}.writing-setting-group.calligraphy-tools{grid-column:1/-1;display:grid;gap:8px;align-content:start}.sample-preview{display:flex;justify-content:center;align-items:center;gap:5px;width:100%;background:#f5e8ef;color:#526a64}.sample-preview small{font-size:11px;font-weight:500}.writing-setting-group.calligraphy-tools label{font-size:13px;font-weight:700;color:#526a64}.writing-setting-group.calligraphy-tools input{width:100%;min-height:48px;border:1px solid #d3e3dd;border-radius:12px;padding:10px 12px;font-size:18px;background:#fff;color:#394b49}.writing-action-button.stamp-action{grid-column:1/-1;background:#d982a7;color:white}.writing-settings-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}.writing-settings-actions button{width:100%;min-height:54px}.overlay.game-view .saturation-stage{flex:1;min-height:0;height:auto;max-height:none;border-radius:18px}.overlay.game-view .ball-controls{flex:0 0 auto;margin:4px 0 0;padding:5px 7px;border-radius:13px}.overlay.game-view [data-screen-control=ballControls][hidden]{display:none!important}.overlay.game-view .ball-edit-row{margin-top:4px}.overlay.game-view .ball-edit-row button{padding:4px 8px;font-size:10px}
+
+.overlay.game-view .ball-count-options{gap:4px}.overlay.game-view .ball-count-options button{padding:4px 6px;font-size:10px;border-radius:8px}
+.overlay.game-view .ball-reroll{margin-top:4px;padding:5px 8px;font-size:10px}.overlay.game-view .ball-help{font-size:10px!important;margin:4px 0 0!important;line-height:1.3}.overlay.game-view .vibe-note{flex:0 0 auto;margin:3px 0!important;font-size:10px}.gallery-thumbnail{display:block;position:relative;aspect-ratio:1;overflow:hidden;background:#e6ece7;border-radius:12px}
+.gallery-thumbnail img{display:block;width:100%;height:100%;object-fit:cover}
+.gallery-video-badge{position:absolute;bottom:4px;right:4px;background:#263e35;color:white;border-radius:6px;padding:2px 6px}
+.gallery-play{position:absolute;z-index:4;top:50%;left:50%;transform:translate(-50%,-50%);border:1px solid #89a798;border-radius:999px;background:#fff;color:#263e35;padding:10px 14px}
+.gallery-play[hidden]{display:none}
+.gallery-video{width:100%;max-height:65vh;background:#181818}
+.top{display:block}
+.top:before{display:none}
+.cover-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px auto 0;max-width:400px}
+.cover-controls .cover-control>button:first-child{flex:1;min-width:0;min-height:44px;padding-inline:4px;overflow-wrap:anywhere}
+.cover-controls .cover-control{align-items:stretch}
+.cover-controls .cover-control .info{align-self:center}
+.cover-controls #helpAll{font-size:15px;font-weight:700}
+.cover-controls .cover-stop #stopEverything{align-self:stretch;background:var(--back-fill);color:var(--back-ink);font-size:15px;font-weight:700;line-height:1.3}
+.footer .creation-credit{display:block;margin-top:8px;font-size:10px;color:#526a64}
+.cover-controls button{min-height:38px;padding:5px 10px;border:1px solid #89a798;border-radius:999px;background:#eff7f2;color:#405b4d;font-size:12px;cursor:pointer}
+.overlay.parked{visibility:hidden;opacity:0;pointer-events:none}
+.overlay.game-view [data-screen-control=sheetContent]{height:100%;min-height:0}
+.ball-controls:not([hidden]){max-height:43dvh;overflow-y:auto;flex-shrink:0;overscroll-behavior:contain;touch-action:pan-y}
+.writing-stamp-buttons{grid-column:1/-1;display:grid;gap:8px}
+.writing-settings-panel .writing-stamp-buttons button{width:100%;height:104px;overflow-wrap:anywhere}
+.writing-settings-button[hidden]{display:none}
+.brand-en{font-size:clamp(14px,4vw,22px)}
+.featured-programs{display:grid;gap:16px;margin-top:14px}
+.featured-program{padding:12px;border:1px solid #d2e2d9;border-radius:16px;background:#fff}
+.featured-program h3{margin:0 0 8px;font-size:16px}
+.featured-controls{display:flex;gap:8px;margin-bottom:6px}
+.featured-controls button{min-width:48px;min-height:44px;border-radius:12px;background:#405b4d;color:#fff;font-size:20px}
+.featured-controls button:disabled{background:#697a72}
+.featured-frame{overflow:hidden;aspect-ratio:16/9;border:1px solid #d2e2d9;border-radius:10px;background:#e8f0eb}
+.featured-frame.is-playing{border-color:#c95708;outline:3px solid #c95708}
+.featured-frame img,.featured-frame iframe{display:block;width:100%;height:100%;border-radius:0}
+.featured-frame img{object-fit:cover}
+
+/* All app screens use the same viewport-level return control. */
+:root{--button-outline:#8da99b;--back-fill:#d8efdf;--back-ink:#284a39}
+button{border:1px solid var(--button-outline)!important}
+button:focus-visible{outline:2px solid #37765a;outline-offset:2px}
+.screen-back,.writing-settings-button{
+ inline-size:96px;min-block-size:42px;padding:4px 8px;
+ border-radius:999px;font-size:13px;font-weight:700;line-height:1.15;
+ background:var(--back-fill);color:var(--back-ink);
+ box-shadow:0 2px 5px #263e3526;cursor:pointer;
+}
+.screen-back{position:absolute;z-index:10;top:calc(8px + env(safe-area-inset-top));right:calc(12px + env(safe-area-inset-right))}
+.writing-settings-button{flex:none}
+.writing-settings-panel .writing-erase{container-type:size;min-height:80px;display:grid;place-items:center;padding:4px}
+.writing-erase span{font-size:clamp(20px,min(55cqh,24cqw),42px);line-height:1.05;overflow-wrap:anywhere}
+.screen-back-original[hidden]{display:none!important}
+.overlay.listen-view .sheet{padding-top:calc(59px + env(safe-area-inset-top))}
+.overlay.game-view .sheet{padding-top:calc(55px + env(safe-area-inset-top))}
+.overlay.full-view .sheet:has(.photo-empty){padding-top:calc(36px + env(safe-area-inset-top))}
+.overlay:not(.listen-view):not(.game-view):not(.full-view){padding-top:calc(59px + env(safe-area-inset-top))}
+.card{border:1px solid var(--button-outline)}
+.card>.card-main{border:0!important}
+.cover-control{display:flex;align-items:center;gap:4px}
+.cover-control .info{width:34px;height:34px;min-width:34px;min-height:34px;padding:0;background:#f7edf2;color:#805e72}
+/* Course controls retain a visible track above an independently scrollable panel. */
+.overlay.game-view [data-screen-control="courseChange"]{
+ min-height:48px;padding-inline:12px!important;font-size:15px!important;
+}
+.overlay.game-view .ball-controls:not([hidden]){
+ max-height:52vh;max-height:52dvh;padding:10px;
+}
+.overlay.game-view .ball-controls button{
+ min-width:0;min-height:48px;padding:8px;border-radius:12px;
+ font-size:15px;line-height:1.25;white-space:normal;overflow-wrap:anywhere;
+}
+.overlay.game-view .ball-controls button:not(:disabled){cursor:pointer}
+.overlay.game-view .ball-controls button[aria-pressed="true"]{
+ background:var(--back-ink);color:#fff;
+}
+
+
+.overlay.game-view .ball-count-options,
+.overlay.game-view .ball-edit-row{
+ display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;
+}
+.overlay.game-view .ball-count-options{
+ grid-template-columns:repeat(4,minmax(0,1fr));
+}
+.overlay.game-view .ball-count-options button{font-size:17px}
+
+.overlay.game-view .ball-edit-row{
+ margin-top:12px;padding-top:12px;border-top:1px solid #dcebe6;
+}
+
+
+
+.overlay.game-view .ball-reroll{width:100%;margin-top:8px}
+.overlay.game-view .ball-controls .ball-help{
+ margin:12px 0 0!important;font-size:13px!important;line-height:1.55;
+}
+/* Keep the three toolbar positions consistent across the two activities. */
+.overlay.game-view .sheet{padding-top:calc(8px + env(safe-area-inset-top))}
+.overlay.game-view .feel-header{display:block;padding:0 0 8px}
+.game-header-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.overlay.game-view .game-header-actions button{
+ inline-size:100%;min-inline-size:0;min-height:48px;
+ padding:6px 4px!important;font-size:14px!important;white-space:normal;overflow-wrap:anywhere;
+}
+.game-header-actions button[hidden],.screen-back[hidden]{display:none!important}
+.game-header-actions .toolbar-first{grid-column:1;grid-row:1}
+.game-header-actions .toolbar-middle{grid-column:2;grid-row:1}
+.game-header-actions .toolbar-back{grid-column:3;grid-row:1}
+.overlay.game-view .ball-count-picker{margin:0 0 8px}
+.brand-copy{max-width:none}
+.brand-name{
+ display:inline-block;margin:0;color:#244a3c;
+ font-size:clamp(26px,8.5vw,47px);font-weight:850;letter-spacing:.055em;
+ line-height:1.2;white-space:nowrap;text-shadow:0 2px 0 #fff9;
+}
+.brand-en{margin:6px 0 12px;color:#487967;font-size:12px;font-weight:750;letter-spacing:.34em;text-transform:uppercase}
+.phone-contacts{display:grid;gap:8px}
+.phone-row{position:relative;display:grid;align-items:center;justify-items:start;min-height:74px;padding:5px;border:1px solid #a5bdb1;border-radius:999px;background:#e0eee5;box-shadow:inset 0 2px 5px #264a3c25}
+.phone-edge{position:absolute;top:50%;right:14px;transform:translateY(-50%);font-size:15px;font-weight:700;color:#314f42;pointer-events:none}
+.phone-row .phone-slider{position:relative;display:grid;align-content:center;gap:2px;width:54%;min-height:62px;padding:5px 12px;border-radius:999px;background:#fff;color:#244a3c;box-shadow:0 3px 6px #264a3c30;text-align:center;user-select:none;touch-action:pan-y;transition:transform .16s ease}
+.phone-slider.dragging{transition:none;background:#d9ffad;color:#172b20;box-shadow:0 0 10px #d9ffad,0 0 18px #76ce68;z-index:1}
+.phone-slider:active{background:#d9ffad;color:#172b20}
+.phone-slider span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:13px;font-variant-numeric:tabular-nums}
+@media(prefers-reduced-motion:reduce){.phone-row .phone-slider{transition:none}}
+.phone-help{font-size:14px;line-height:1.5}
+.overlay.game-view .paint-palette{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}
+.overlay.game-view .paint-palette button{color:#172f26;font-weight:750}
+.overlay.game-view .paint-palette button[aria-pressed="true"]{color:#172f26;box-shadow:inset 0 0 0 3px #172f26}
+.paint-help{margin:12px 0 6px;font-size:13px}
+.overlay.oil-view .sheet{display:flex;flex-direction:column}
+.oil-view [data-screen-control="sheetContent"]{display:flex;flex:1;min-height:0;flex-direction:column;gap:7px}
+.oil-palette,.oil-tools{display:grid;gap:5px;flex:none}
+.oil-palette{grid-template-columns:repeat(6,minmax(0,1fr))}
+.oil-tools{grid-template-columns:repeat(3,minmax(0,1fr))}
+.oil-view button:not(.screen-back){min-height:44px;border-radius:10px;background:#fff;font-size:13px;font-weight:700}
+.oil-view button[aria-pressed="true"]{outline:2px solid #244a3c;outline-offset:-3px;background:#e0f0e6}
+.oil-palette button{display:grid;place-items:center;gap:2px;padding:3px}
+.oil-palette button::before{content:"";width:18px;height:18px;border:1px solid #617b6c;border-radius:50%;background:var(--oil-color)}
+.oil-undo{align-self:flex-end;padding-inline:14px}
+.oil-undo:disabled{opacity:.55}
+.oil-paper{position:relative;flex:1;min-height:160px;border:1px solid #a8b8af;border-radius:9px;overflow:hidden;background:#fff}
+.oil-paper canvas{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:contain;object-position:center;touch-action:none}
+.oil-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;flex:none}
+.oil-image-options{display:flex;align-items:center;gap:8px}
+.oil-image-options[hidden],.oil-status:empty{display:none}
+.oil-image-options select{min-height:44px;font:inherit}
+.oil-status{margin:0;font-size:13px}
+</style>
+</head>
+<body>
+<main class="app">
+ <header class="top"><div class="brand"><div class="brand-copy"><h1 class="brand-name" data-user-content>えみりらっくす</h1><p class="brand-en" lang="en" data-user-content>Emi Relax</p><p class="nonmedical">（医療機器用品ではありません）</p><div class="cover-controls"><div class="cover-control"><button id="helpAll" type="button">読んでね</button><button class="info" data-help="guide" type="button" aria-label="説明">?</button></div><div class="cover-control cover-stop"><button id="stopEverything" type="button">全停止<br><small>（60分後自動）</small></button><button class="info" data-help="stop" type="button" aria-label="説明">?</button></div></div></div></div></header>
+ <section class="stack" aria-label="メニュー">
+  <div class="card"><button class="card-main" data-mode="listen" type="button"><span class="icon" aria-hidden="true">♫</span><span class="card-copy"><span class="card-title">聴く</span><span class="card-desc">YouTubeの音・好きな曲を再生</span></span></button><button class="info" data-help="listen" aria-label="聴くの説明">?</button></div>
+  <div class="card"><button class="card-main" data-mode="see" type="button"><span class="icon" aria-hidden="true">☁</span><span class="card-copy"><span class="card-title">観る</span><span class="card-desc" id="photoDesc">写真を表示・スワイプで選択</span></span></button><button class="info" data-help="see" aria-label="観るの説明">?</button></div>
+  <div class="card"><button class="card-main" data-mode="feelBall" type="button"><span class="icon" aria-hidden="true">●</span><span class="card-copy"><span class="card-title">ボールで遊ぶ</span><span class="card-desc">落ち着く動画</span></span></button><button class="info" data-help="feelBall" type="button" aria-label="説明">?</button></div>
+  <div class="card"><button class="card-main" data-mode="feelWriting" type="button"><span class="icon" aria-hidden="true">書</span><span class="card-copy"><span class="card-title">書道をする</span><span class="card-desc">指で文字や模様を書く</span></span></button><button class="info" data-help="feelWriting" type="button" aria-label="説明">?</button></div>
+  <div class="card"><button class="card-main" data-mode="oil" type="button"><span class="icon" aria-hidden="true">🎨</span><span class="card-copy"><span class="card-title">油絵を描く</span><span class="card-desc">6色で自由に描く</span></span></button><button class="info" data-help="oil" type="button" aria-label="説明">?</button></div>
+  <div class="card"><button class="card-main" data-mode="youtube" type="button"><span class="icon" aria-hidden="true">▶</span><span class="card-copy"><span class="card-title">えみりんさんのために</span><span class="card-desc">YouTube動画を開く</span></span></button><button class="info" data-help="youtube" type="button" aria-label="説明">?</button></div>
+  <div class="card whowatch-card"><button class="card-main" data-mode="whowatch" type="button"><span class="icon" aria-hidden="true">♥</span><span class="card-copy"><span class="card-title">ふわっち</span><span class="card-desc">ふわっちを開く</span></span></button><button class="info" data-help="whowatch" type="button" aria-label="説明">?</button></div>
+  <div class="card"><button class="card-main" data-mode="phone" type="button"><span class="icon" aria-hidden="true">☎</span><span class="card-copy"><span class="card-title">一発電話</span><span class="card-desc">電話番号を10件登録</span></span></button><button class="info" data-help="phone" type="button" aria-label="説明">?</button></div>
+ </section>
+ <p class="note"><strong>これは玩具です。</strong>診断・治療・診察を行うものではありません。</p>
+ <footer class="footer"><small class="app-version">ver. 1.086</small><small class="presented-by">ブドウ糖先輩 Presents<br>Budoutou Senpai</small><small class="creation-credit">このアプリはチャットGPTを利用し作られています。</small></footer>
+</main>
+<div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="sheetTitle"><button class="screen-back" id="closeBtn" type="button">戻る</button><section class="sheet"><div id="sheetContent"></div></section></div>
+<script>
+(()=>{'use strict';const LANGS={ja:['日本語','ja'],en:['English','en'],zh:['中文（简体）','zh-CN'],ko:['한국어','ko'],fr:['Français','fr'],de:['Deutsch','de'],vi:['Tiếng Việt','vi'],hi:['हिन्दी','hi']};
+const TXT={
+en:{"一時停止":"Pause","リピート：オフ":"Repeat: Off","リピート：オン":"Repeat: On","再生位置":"Playback position","再生できませんでした":"Could not play this song","アプリの使い方":"How to use the app","聴く：YouTube動画を選んで再生します。動画名やURLは「YouTube動画を変更」から差し替えられます。「わたし好みの音楽」にはスマホ内の曲を1曲登録できます。":"Listen: Choose a YouTube video to play. Change its title or link with “Change YouTube videos.” You can register one song stored on your phone under “My music.”","観る：1回タップでは何も起きません。2回タップで拡大を元に戻し、左右のスワイプで写真を切り替えます。二本指で拡大できます。観るボタンを2秒長押しすると写真・動画を登録できます。":"View: A single tap does nothing. Double-tap to reset zoom; swipe left or right to change photos. Pinch to zoom. Press and hold View for 2 seconds to add photos.","表紙の「感じる　落ち着く動画」「感じる　書道で落ち着く」から直接開けます。":"Open the ball animation or calligraphy directly from the two Feel buttons on the cover.","iPhoneでホーム画面にアイコンを作る":"Add an icon to the iPhone Home Screen","公開ページをSafariで開きます。":"Open the public page in Safari.","共有ボタン（四角から上向き矢印）を押します。":"Tap Share (the square with an upward arrow).","メニューから「ホーム画面に追加」を選び、「追加」を押します。項目が見つからない場合は、共有メニューの「アクションを編集」を確認してください。":"Choose “Add to Home Screen,” then tap “Add.” If you cannot find it, check “Edit Actions” in the Share menu.","Androidでホーム画面にアイコンを作る":"Add an icon to the Android Home Screen","公開ページをChromeで開きます。":"Open the public page in Chrome.","右上の「︙」を押し、「インストールとショートカットを作成」を選びます。":"Tap “︙” at the upper right and choose “Install and create shortcut.”","「ショートカットを作成」または「インストール」を選び、「追加」を押します。端末やChromeの版によって表示名が異なる場合があります。":"Choose “Create shortcut” or “Install,” then tap “Add.” Wording may vary by device and Chrome version.","音が出ないとき":"If there is no sound","iPhone：公開ページをSafariで開き直して、再生ボタンを押してください。":"iPhone: Reopen the public page in Safari and tap Play.","Android：アプリ内で開いていて音が出ない場合、上部の黒い三つ星（︙）を押し、「オリジナルのブラウザで開く」または「ブラウザで開く」を選び、Chromeなどで開き直してください。表示名やメニュー位置はアプリの版で異なることがあります。":"Android: If sound does not play inside another app, tap its upper-right three-dot menu (︙), choose “Open in original browser” or “Open in browser,” and reopen in Chrome. Menu wording and location may vary.","ふわっちからの戻り方":"Return from Fuwatch","ふわっちが新しいタブで開いた場合は、ブラウザのタブ一覧から「えみりらっくす」を選びます。同じタブで開いた場合は、ブラウザの「戻る」矢印を押します。":"Fuwatch opens in the same tab. When you finish, use the browser’s Back arrow to return to the app.","YouTubeからの戻り方":"Return from YouTube","ブラウザ内の動画画面は、画面内の「戻る」を押します。YouTubeアプリや別ページに移った場合は、ブラウザの「戻る」矢印か、端末のアプリ切替画面から元のブラウザに戻ります。":"Videos play inside the app. Tap the on-screen Back button to return. If you choose “Open in YouTube,” use the browser’s Back arrow or your device’s app switcher to return.","ご注意：":"Note:","これは玩具です。医療機器ではなく、診断・治療・診察を行いません。動作、保存、通信、音声再生、表示内容、気分への効果などについて一切保証しません。登録した写真と曲はこの端末のブラウザ内に保存されます。YouTube動画の再生にはインターネット通信が必要です。別の端末やブラウザには登録内容が自動で移りません。":"This is a toy, not a medical device. It does not provide diagnosis, treatment, or medical care. No guarantees are made about operation, saving, connectivity, audio, content, or effects on mood. Photos and music are stored in this device’s browser. YouTube playback needs an internet connection. Saved items do not automatically transfer to another device or browser.","研究資料・出典を読む":"Read research and sources",'コース変更':'Change course','変更終了':'Done','設定':'Settings','書道の設定':'Calligraphy settings','色替え':'Change colors','砂色':'Sand color','白地・黒墨':'White and black ink','消去':'Clear','お手本表示：':'Sample:','（押すと変更）':'(Tap to edit)','お手本の文字':'Sample text','お手本の文字を入力':'Enter sample text','お手本記入':'Write sample','開始':'Start','（医療機器用品ではありません）':'(Not a medical device)','読んでね':'Read this','言語':'Language','聴く':'Listen','観る':'View','感じる':'Feel','落ち着く動画':'Calming video','書道で落ち着く':'Calm with calligraphy','YouTubeの音・好きな曲を再生':'Play YouTube or your music','写真を表示・スワイプで選択':'View and swipe through photos','パニック障害を乗り越えました':'I overcame panic disorder','YouTube動画を開く':'Open YouTube video','ふわっち':'Fuwatch','ふわっちを開く':'Open Fuwatch','これは玩具です。':'This is a toy.','診断・治療・診察を行うものではありません。':'It does not provide diagnosis, treatment, or medical care.','戻る':'Back','閉じる':'Close','聴くの使い方':'How to listen','観るの使い方':'How to view','写真・動画を登録':'Add photos','写真を追加':'Add photos','写真・動画を登録・編集':'Add or edit photos','この画面を消す':'Clear this screen','10秒切替：オフ':'10-second slideshow: Off','YouTube動画を変更':'Change YouTube videos','わたし好みの音楽':'My music','別の曲を登録':'Add another song','この曲を削除':'Delete this song','この端末にある音楽を1曲選んでください。':'Choose one song stored on this device.','保存する':'Save','動画を変更':'Change video','名前・URLを変更':'Edit name and URL','貼り付け':'Paste','再生':'Play','保存しました':'Saved','研究資料・出典を読む':'Read research and sources','研究資料':'Research information','研究資料を読む':'Read research information','音が出ないとき':'If there is no sound','ホーム画面に追加':'Add to Home Screen','言語を選ぶ':'Choose a language','アプリの使い方':'How to use the app','ボールを見てて':'Watch the balls','写真':'Photo','YouTubeで再生':'Play on YouTube'},
+zh:{"一時停止":"暂停","リピート：オフ":"循环：关","リピート：オン":"循环：开","再生位置":"播放进度","再生できませんでした":"无法播放此歌曲","アプリの使い方":"应用使用方法","聴く：YouTube動画を選んで再生します。動画名やURLは「YouTube動画を変更」から差し替えられます。「わたし好みの音楽」にはスマホ内の曲を1曲登録できます。":"听：选择 YouTube 视频播放。可在“更改 YouTube 视频”中修改名称或链接。“我喜欢的音乐”可登记手机中的一首歌曲。","観る：1回タップでは何も起きません。2回タップで拡大を元に戻し、左右のスワイプで写真を切り替えます。二本指で拡大できます。観るボタンを2秒長押しすると写真・動画を登録できます。":"看：单击没有操作。双击恢复原始大小，左右滑动切换照片。双指可缩放。长按“看”按钮 2 秒可登记照片。","表紙の「感じる　落ち着く動画」「感じる　書道で落ち着く」から直接開けます。":"可从封面上的两个“感受”按钮直接打开滚球动画或书法。","iPhoneでホーム画面にアイコンを作る":"在 iPhone 主屏幕添加图标","公開ページをSafariで開きます。":"在 Safari 中打开公开页面。","共有ボタン（四角から上向き矢印）を押します。":"点击分享按钮（方框向上箭头）。","メニューから「ホーム画面に追加」を選び、「追加」を押します。項目が見つからない場合は、共有メニューの「アクションを編集」を確認してください。":"选择“添加到主屏幕”，再点击“添加”。找不到时，请查看分享菜单中的“编辑操作”。","Androidでホーム画面にアイコンを作る":"在 Android 主屏幕添加图标","公開ページをChromeで開きます。":"在 Chrome 中打开公开页面。","右上の「︙」を押し、「インストールとショートカットを作成」を選びます。":"点击右上角“︙”，选择“安装并创建快捷方式”。","「ショートカットを作成」または「インストール」を選び、「追加」を押します。端末やChromeの版によって表示名が異なる場合があります。":"选择“创建快捷方式”或“安装”，再点击“添加”。不同设备或 Chrome 版本的文字可能不同。","音が出ないとき":"没有声音时","iPhone：公開ページをSafariで開き直して、再生ボタンを押してください。":"iPhone：在 Safari 中重新打开公开页面，然后点击播放。","Android：アプリ内で開いていて音が出ない場合、上部の黒い三つ星（︙）を押し、「オリジナルのブラウザで開く」または「ブラウザで開く」を選び、Chromeなどで開き直してください。表示名やメニュー位置はアプリの版で異なることがあります。":"Android：若在其他应用内没有声音，点击右上角三点菜单（︙），选择“用原始浏览器打开”或“用浏览器打开”，再用 Chrome 打开。菜单名称和位置可能不同。","ふわっちからの戻り方":"从 Fuwatch 返回","ふわっちが新しいタブで開いた場合は、ブラウザのタブ一覧から「えみりらっくす」を選びます。同じタブで開いた場合は、ブラウザの「戻る」矢印を押します。":"Fuwatch 会在同一标签页打开。看完后，点浏览器的“返回”箭头回到应用。","YouTubeからの戻り方":"从 YouTube 返回","ブラウザ内の動画画面は、画面内の「戻る」を押します。YouTubeアプリや別ページに移った場合は、ブラウザの「戻る」矢印か、端末のアプリ切替画面から元のブラウザに戻ります。":"视频在应用内播放。点屏幕上的“返回”回到应用。如果选择“在 YouTube 中打开”，请用浏览器返回箭头或设备的应用切换器返回。","ご注意：":"注意：","これは玩具です。医療機器ではなく、診断・治療・診察を行いません。動作、保存、通信、音声再生、表示内容、気分への効果などについて一切保証しません。登録した写真と曲はこの端末のブラウザ内に保存されます。YouTube動画の再生にはインターネット通信が必要です。別の端末やブラウザには登録内容が自動で移りません。":"本应用是玩具，不是医疗器械，不提供诊断、治疗或诊察。对运行、保存、通信、音频、显示内容及情绪效果等均不作保证。照片和音乐保存在本设备的浏览器中。播放 YouTube 需要网络。内容不会自动转移到其他设备或浏览器。","研究資料・出典を読む":"阅读研究资料与来源",'コース変更':'更改路线','変更終了':'完成','設定':'设置','書道の設定':'书法设置','色替え':'更换颜色','砂色':'沙色','白地・黒墨':'白底黑墨','消去':'清除','お手本表示：':'范字：','（押すと変更）':'（点击修改）','お手本の文字':'范字内容','お手本の文字を入力':'输入范字','お手本記入':'写入范字','開始':'开始','（医療機器用品ではありません）':'（非医疗器械用品）','読んでね':'使用说明','言語':'语言','聴く':'听','観る':'看','感じる':'感受','落ち着く動画':'舒缓动画','書道で落ち着く':'书法放松','YouTubeの音・好きな曲を再生':'播放 YouTube 或喜爱的音乐','写真を表示・スワイプで選択':'查看照片并滑动切换','パニック障害を乗り越えました':'我克服了惊恐障碍','YouTube動画を開く':'打开 YouTube 视频','ふわっち':'Fuwatch','ふわっちを開く':'打开 Fuwatch','これは玩具です。':'这是一个玩具。','診断・治療・診察を行うものではありません。':'不提供诊断、治疗或医疗服务。','戻る':'返回','閉じる':'关闭','聴くの使い方':'听的使用方法','観るの使い方':'看的使用方法','写真・動画を登録':'添加照片','写真を追加':'添加照片','写真・動画を登録・編集':'添加或编辑照片','この画面を消す':'清除此画面','10秒切替：オフ':'10秒切换：关闭','YouTube動画を変更':'更改 YouTube 视频','わたし好みの音楽':'我喜欢的音乐','別の曲を登録':'添加其他歌曲','この端末にある音楽を1曲選んでください。':'请选择此设备中的一首歌曲。','保存する':'保存','貼り付け':'粘贴','研究資料・出典を読む':'阅读研究资料与来源','研究資料':'研究资料','音が出ないとき':'没有声音时','言語を選ぶ':'选择语言','アプリの使い方':'应用使用方法','YouTubeで再生':'在 YouTube 播放'},
+ko:{"一時停止":"일시정지","リピート：オフ":"반복: 끔","リピート：オン":"반복: 켬","再生位置":"재생 위치","再生できませんでした":"이 곡을 재생할 수 없습니다","アプリの使い方":"앱 사용 방법","聴く：YouTube動画を選んで再生します。動画名やURLは「YouTube動画を変更」から差し替えられます。「わたし好みの音楽」にはスマホ内の曲を1曲登録できます。":"듣기: YouTube 동영상을 선택해 재생합니다. “YouTube 동영상 변경”에서 제목과 링크를 바꿀 수 있습니다. “내가 좋아하는 음악”에는 휴대전화의 곡 한 개를 등록할 수 있습니다.","観る：1回タップでは何も起きません。2回タップで拡大を元に戻し、左右のスワイプで写真を切り替えます。二本指で拡大できます。観るボタンを2秒長押しすると写真・動画を登録できます。":"보기: 한 번 탭하면 아무 일도 일어나지 않습니다. 두 번 탭하면 원래 크기로 돌아가고, 좌우로 밀어 사진을 바꿉니다. 두 손가락으로 확대할 수 있습니다. “보기”를 2초 길게 누르면 사진을 등록합니다.","表紙の「感じる　落ち着く動画」「感じる　書道で落ち着く」から直接開けます。":"표지의 두 “느끼기” 버튼에서 공 애니메이션과 서예를 바로 열 수 있습니다.","iPhoneでホーム画面にアイコンを作る":"iPhone 홈 화면에 아이콘 추가","公開ページをSafariで開きます。":"Safari에서 공개 페이지를 엽니다.","共有ボタン（四角から上向き矢印）を押します。":"공유 버튼(위쪽 화살표가 있는 사각형)을 누릅니다.","メニューから「ホーム画面に追加」を選び、「追加」を押します。項目が見つからない場合は、共有メニューの「アクションを編集」を確認してください。":"“홈 화면에 추가”를 선택한 뒤 “추가”를 누릅니다. 항목이 없으면 공유 메뉴의 “동작 편집”을 확인하세요.","Androidでホーム画面にアイコンを作る":"Android 홈 화면에 아이콘 추가","公開ページをChromeで開きます。":"Chrome에서 공개 페이지를 엽니다.","右上の「︙」を押し、「インストールとショートカットを作成」を選びます。":"오른쪽 위 “︙”를 누르고 “설치 및 바로가기 만들기”를 선택합니다.","「ショートカットを作成」または「インストール」を選び、「追加」を押します。端末やChromeの版によって表示名が異なる場合があります。":"“바로가기 만들기” 또는 “설치”를 선택하고 “추가”를 누릅니다. 기기와 Chrome 버전에 따라 문구가 다를 수 있습니다.","音が出ないとき":"소리가 나지 않을 때","iPhone：公開ページをSafariで開き直して、再生ボタンを押してください。":"iPhone: Safari에서 공개 페이지를 다시 열고 재생 버튼을 누르세요.","Android：アプリ内で開いていて音が出ない場合、上部の黒い三つ星（︙）を押し、「オリジナルのブラウザで開く」または「ブラウザで開く」を選び、Chromeなどで開き直してください。表示名やメニュー位置はアプリの版で異なることがあります。":"Android: 다른 앱 안에서 소리가 나지 않으면 오른쪽 위 점 세 개(︙)를 누르고 “기본 브라우저에서 열기” 또는 “브라우저에서 열기”를 선택해 Chrome에서 다시 여세요. 메뉴 문구와 위치는 다를 수 있습니다.","ふわっちからの戻り方":"Fuwatch에서 돌아오기","ふわっちが新しいタブで開いた場合は、ブラウザのタブ一覧から「えみりらっくす」を選びます。同じタブで開いた場合は、ブラウザの「戻る」矢印を押します。":"Fuwatch는 같은 탭에서 열립니다. 다 본 뒤 브라우저의 뒤로 가기 화살표를 눌러 앱으로 돌아오세요.","YouTubeからの戻り方":"YouTube에서 돌아오기","ブラウザ内の動画画面は、画面内の「戻る」を押します。YouTubeアプリや別ページに移った場合は、ブラウザの「戻る」矢印か、端末のアプリ切替画面から元のブラウザに戻ります。":"동영상은 앱 안에서 재생됩니다. 화면의 “뒤로” 버튼을 누르면 앱으로 돌아옵니다. “YouTube에서 열기”를 선택했다면 브라우저 뒤로 가기 또는 앱 전환 화면을 이용하세요.","ご注意：":"주의:","これは玩具です。医療機器ではなく、診断・治療・診察を行いません。動作、保存、通信、音声再生、表示内容、気分への効果などについて一切保証しません。登録した写真と曲はこの端末のブラウザ内に保存されます。YouTube動画の再生にはインターネット通信が必要です。別の端末やブラウザには登録内容が自動で移りません。":"이 앱은 장난감이며 의료기기가 아닙니다. 진단·치료·진료를 하지 않습니다. 작동, 저장, 통신, 오디오, 화면 내용, 기분에 대한 효과를 보장하지 않습니다. 사진과 음악은 이 기기의 브라우저에 저장됩니다. YouTube 재생에는 인터넷이 필요하며 다른 기기나 브라우저로 자동 이동되지 않습니다.","研究資料・出典を読む":"연구 자료와 출처 읽기",'コース変更':'코스 변경','変更終了':'변경 완료','設定':'설정','書道の設定':'서예 설정','色替え':'색상 변경','砂色':'모래색','白地・黒墨':'흰 바탕·검은 먹','消去':'지우기','お手本表示：':'본보기:','（押すと変更）':'(눌러서 수정)','お手本の文字':'본보기 글자','お手本の文字を入力':'본보기 글자 입력','お手本記入':'본보기 쓰기','開始':'시작','（医療機器用品ではありません）':'(의료기기가 아닙니다)','読んでね':'사용 안내','言語':'언어','聴く':'듣기','観る':'보기','感じる':'느끼기','落ち着く動画':'편안한 영상','書道で落ち着く':'서예로 마음 가라앉히기','YouTubeの音・好きな曲を再生':'YouTube 또는 좋아하는 음악 재생','写真を表示・スワイプで選択':'사진 보기 및 스와이프로 선택','パニック障害を乗り越えました':'공황장애를 극복했어요','YouTube動画を開く':'YouTube 동영상 열기','ふわっち':'후왓치','ふわっちを開く':'후왓치 열기','これは玩具です。':'이것은 장난감입니다.','診断・治療・診察を行うものではありません。':'진단, 치료, 진료를 제공하지 않습니다.','戻る':'뒤로','閉じる':'닫기','写真・動画を登録':'사진 등록','写真を追加':'사진 추가','写真・動画を登録・編集':'사진 등록·편집','この画面を消す':'이 화면 지우기','YouTube動画を変更':'YouTube 동영상 변경','わたし好みの音楽':'내가 좋아하는 음악','別の曲を登録':'다른 곡 등록','保存する':'저장','貼り付け':'붙여넣기','研究資料・出典を読む':'연구 자료 및 출처 보기','研究資料':'연구 자료','音が出ないとき':'소리가 나지 않을 때','言語を選ぶ':'언어 선택','アプリの使い方':'앱 사용 방법','YouTubeで再生':'YouTube에서 재생'},
+fr:{"一時停止":"Pause","リピート：オフ":"Répétition : non","リピート：オン":"Répétition : oui","再生位置":"Position de lecture","再生できませんでした":"Lecture impossible","アプリの使い方":"Mode d’emploi","聴く：YouTube動画を選んで再生します。動画名やURLは「YouTube動画を変更」から差し替えられます。「わたし好みの音楽」にはスマホ内の曲を1曲登録できます。":"Écouter : choisissez une vidéo YouTube. Modifiez son nom ou son lien avec « Modifier les vidéos YouTube ». Vous pouvez enregistrer un morceau du téléphone dans « Ma musique ».","観る：1回タップでは何も起きません。2回タップで拡大を元に戻し、左右のスワイプで写真を切り替えます。二本指で拡大できます。観るボタンを2秒長押しすると写真・動画を登録できます。":"Voir : un appui simple ne fait rien. Touchez deux fois pour rétablir la taille, balayez à gauche ou à droite pour changer de photo, et pincez pour zoomer. Maintenez « Voir » 2 secondes pour ajouter des photos.","表紙の「感じる　落ち着く動画」「感じる　書道で落ち着く」から直接開けます。":"Ouvrez directement l’animation des balles ou la calligraphie avec les deux boutons « Ressentir » de l’écran d’accueil.","iPhoneでホーム画面にアイコンを作る":"Ajouter une icône à l’écran d’accueil de l’iPhone","公開ページをSafariで開きます。":"Ouvrez la page publique dans Safari.","共有ボタン（四角から上向き矢印）を押します。":"Touchez Partager (le carré avec une flèche vers le haut).","メニューから「ホーム画面に追加」を選び、「追加」を押します。項目が見つからない場合は、共有メニューの「アクションを編集」を確認してください。":"Choisissez « Sur l’écran d’accueil », puis « Ajouter ». Si l’option manque, vérifiez « Modifier les actions » dans le menu de partage.","Androidでホーム画面にアイコンを作る":"Ajouter une icône à l’écran d’accueil Android","公開ページをChromeで開きます。":"Ouvrez la page publique dans Chrome.","右上の「︙」を押し、「インストールとショートカットを作成」を選びます。":"Touchez « ︙ » en haut à droite et choisissez « Installer et créer un raccourci ».","「ショートカットを作成」または「インストール」を選び、「追加」を押します。端末やChromeの版によって表示名が異なる場合があります。":"Choisissez « Créer un raccourci » ou « Installer », puis « Ajouter ». Le libellé peut varier selon l’appareil et Chrome.","音が出ないとき":"En l’absence de son","iPhone：公開ページをSafariで開き直して、再生ボタンを押してください。":"iPhone : rouvrez la page publique dans Safari et touchez Lecture.","Android：アプリ内で開いていて音が出ない場合、上部の黒い三つ星（︙）を押し、「オリジナルのブラウザで開く」または「ブラウザで開く」を選び、Chromeなどで開き直してください。表示名やメニュー位置はアプリの版で異なることがあります。":"Android : si le son ne fonctionne pas dans une autre application, touchez le menu à trois points (︙), choisissez « Ouvrir dans le navigateur » et rouvrez la page dans Chrome. Le menu peut varier.","ふわっちからの戻り方":"Revenir de Fuwatch","ふわっちが新しいタブで開いた場合は、ブラウザのタブ一覧から「えみりらっくす」を選びます。同じタブで開いた場合は、ブラウザの「戻る」矢印を押します。":"Fuwatch s’ouvre dans le même onglet. Après visionnage, utilisez la flèche Retour du navigateur pour revenir à l’application.","YouTubeからの戻り方":"Revenir de YouTube","ブラウザ内の動画画面は、画面内の「戻る」を押します。YouTubeアプリや別ページに移った場合は、ブラウザの「戻る」矢印か、端末のアプリ切替画面から元のブラウザに戻ります。":"Les vidéos sont lues dans l’application. Touchez Retour à l’écran pour y revenir. Si vous choisissez « Ouvrir dans YouTube », utilisez la flèche Retour du navigateur ou le sélecteur d’applications.","ご注意：":"Remarque :","これは玩具です。医療機器ではなく、診断・治療・診察を行いません。動作、保存、通信、音声再生、表示内容、気分への効果などについて一切保証しません。登録した写真と曲はこの端末のブラウザ内に保存されます。YouTube動画の再生にはインターネット通信が必要です。別の端末やブラウザには登録内容が自動で移りません。":"Ceci est un jouet, pas un dispositif médical. Il ne fournit ni diagnostic, ni traitement, ni consultation. Aucun fonctionnement, enregistrement, son ou effet sur l’humeur n’est garanti. Les photos et morceaux restent dans le navigateur de cet appareil. YouTube nécessite Internet et les données ne sont pas transférées automatiquement.","研究資料・出典を読む":"Lire les recherches et les sources",'コース変更':'Modifier le parcours','変更終了':'Terminer','設定':'Réglages','書道の設定':'Réglages de calligraphie','色替え':'Changer les couleurs','砂色':'Couleur sable','白地・黒墨':'Fond blanc, encre noire','消去':'Effacer','お手本表示：':'Modèle :','（押すと変更）':'(Appuyer pour modifier)','お手本の文字':'Texte modèle','お手本の文字を入力':'Saisir le texte modèle','お手本記入':'Insérer le modèle','開始':'Commencer','（医療機器用品ではありません）':'(Ceci n’est pas un dispositif médical)','読んでね':'Mode d’emploi','言語':'Langue','聴く':'Écouter','観る':'Regarder','感じる':'Ressentir','落ち着く動画':'Vidéo apaisante','書道で落ち着く':'Se détendre avec la calligraphie','YouTubeの音・好きな曲を再生':'Écouter YouTube ou votre musique','写真を表示・スワイプで選択':'Voir et faire défiler les photos','パニック障害を乗り越えました':'J’ai surmonté le trouble panique','YouTube動画を開く':'Ouvrir la vidéo YouTube','ふわっち':'Fuwatch','ふわっちを開く':'Ouvrir Fuwatch','これは玩具です。':'Ceci est un jouet.','診断・治療・診察を行うものではありません。':'Il ne fournit ni diagnostic ni traitement médical.','戻る':'Retour','閉じる':'Fermer','写真・動画を登録':'Ajouter des photos','写真を追加':'Ajouter des photos','写真・動画を登録・編集':'Ajouter ou modifier des photos','この画面を消す':'Effacer cet écran','YouTube動画を変更':'Modifier les vidéos YouTube','わたし好みの音楽':'Ma musique','別の曲を登録':'Ajouter une autre chanson','保存する':'Enregistrer','貼り付け':'Coller','研究資料・出典を読む':'Lire les recherches et les sources','研究資料':'Informations de recherche','音が出ないとき':'En cas d’absence de son','言語を選ぶ':'Choisir une langue','アプリの使い方':'Mode d’emploi de l’application','YouTubeで再生':'Lire sur YouTube'},
+de:{"一時停止":"Pause","リピート：オフ":"Wiederholen: aus","リピート：オン":"Wiederholen: ein","再生位置":"Wiedergabeposition","再生できませんでした":"Titel konnte nicht abgespielt werden","アプリの使い方":"App verwenden","聴く：YouTube動画を選んで再生します。動画名やURLは「YouTube動画を変更」から差し替えられます。「わたし好みの音楽」にはスマホ内の曲を1曲登録できます。":"Hören: Wählen Sie ein YouTube-Video aus. Titel und Link lassen sich über „YouTube-Videos ändern“ bearbeiten. Unter „Meine Musik“ können Sie einen Titel vom Smartphone speichern.","観る：1回タップでは何も起きません。2回タップで拡大を元に戻し、左右のスワイプで写真を切り替えます。二本指で拡大できます。観るボタンを2秒長押しすると写真・動画を登録できます。":"Ansehen: Ein Tippen bewirkt nichts. Doppeltippen setzt die Vergrößerung zurück, Wischen wechselt das Foto, und mit zwei Fingern können Sie zoomen. Halten Sie „Ansehen“ 2 Sekunden gedrückt, um Fotos hinzuzufügen.","表紙の「感じる　落ち着く動画」「感じる　書道で落ち着く」から直接開けます。":"Öffnen Sie die Ballanimation oder Kalligrafie direkt über die beiden „Fühlen“-Schaltflächen auf dem Titelbild.","iPhoneでホーム画面にアイコンを作る":"Symbol zum iPhone-Home-Bildschirm hinzufügen","公開ページをSafariで開きます。":"Öffnen Sie die öffentliche Seite in Safari.","共有ボタン（四角から上向き矢印）を押します。":"Tippen Sie auf „Teilen“ (Quadrat mit Pfeil nach oben).","メニューから「ホーム画面に追加」を選び、「追加」を押します。項目が見つからない場合は、共有メニューの「アクションを編集」を確認してください。":"Wählen Sie „Zum Home-Bildschirm“ und dann „Hinzufügen“. Falls die Option fehlt, prüfen Sie „Aktionen bearbeiten“ im Teilen-Menü.","Androidでホーム画面にアイコンを作る":"Symbol zum Android-Startbildschirm hinzufügen","公開ページをChromeで開きます。":"Öffnen Sie die öffentliche Seite in Chrome.","右上の「︙」を押し、「インストールとショートカットを作成」を選びます。":"Tippen Sie rechts oben auf „︙“ und wählen Sie „Installieren und Verknüpfung erstellen“.","「ショートカットを作成」または「インストール」を選び、「追加」を押します。端末やChromeの版によって表示名が異なる場合があります。":"Wählen Sie „Verknüpfung erstellen“ oder „Installieren“ und tippen Sie auf „Hinzufügen“. Die Bezeichnung kann je nach Gerät und Chrome-Version abweichen.","音が出ないとき":"Wenn kein Ton zu hören ist","iPhone：公開ページをSafariで開き直して、再生ボタンを押してください。":"iPhone: Öffnen Sie die Seite erneut in Safari und tippen Sie auf Wiedergabe.","Android：アプリ内で開いていて音が出ない場合、上部の黒い三つ星（︙）を押し、「オリジナルのブラウザで開く」または「ブラウザで開く」を選び、Chromeなどで開き直してください。表示名やメニュー位置はアプリの版で異なることがあります。":"Android: Wenn in einer anderen App kein Ton zu hören ist, öffnen Sie das Drei-Punkte-Menü (︙), wählen Sie „Im Browser öffnen“ und laden Sie die Seite in Chrome. Menübezeichnungen können abweichen.","ふわっちからの戻り方":"Von Fuwatch zurückkehren","ふわっちが新しいタブで開いた場合は、ブラウザのタブ一覧から「えみりらっくす」を選びます。同じタブで開いた場合は、ブラウザの「戻る」矢印を押します。":"Fuwatch wird im selben Tab geöffnet. Kehren Sie nach dem Ansehen mit dem Zurück-Pfeil des Browsers zur App zurück.","YouTubeからの戻り方":"Von YouTube zurückkehren","ブラウザ内の動画画面は、画面内の「戻る」を押します。YouTubeアプリや別ページに移った場合は、ブラウザの「戻る」矢印か、端末のアプリ切替画面から元のブラウザに戻ります。":"Videos werden in der App abgespielt. Tippen Sie auf Zurück, um zur App zu gelangen. Bei „In YouTube öffnen“ verwenden Sie den Zurück-Pfeil des Browsers oder die App-Übersicht.","ご注意：":"Hinweis:","これは玩具です。医療機器ではなく、診断・治療・診察を行いません。動作、保存、通信、音声再生、表示内容、気分への効果などについて一切保証しません。登録した写真と曲はこの端末のブラウザ内に保存されます。YouTube動画の再生にはインターネット通信が必要です。別の端末やブラウザには登録内容が自動で移りません。":"Dies ist ein Spielzeug, kein Medizinprodukt. Es bietet keine Diagnose, Behandlung oder ärztliche Beratung. Für Betrieb, Speicherung, Verbindung, Ton, Inhalte oder Auswirkungen auf die Stimmung wird nichts garantiert. Fotos und Musik bleiben im Browser dieses Geräts. YouTube benötigt Internet; Daten werden nicht automatisch übertragen.","研究資料・出典を読む":"Forschung und Quellen lesen",'コース変更':'Bahn ändern','変更終了':'Fertig','設定':'Einstellungen','書道の設定':'Kalligrafie-Einstellungen','色替え':'Farben ändern','砂色':'Sandfarbe','白地・黒墨':'Weißer Grund, schwarze Tusche','消去':'Löschen','お手本表示：':'Vorlage:','（押すと変更）':'(Zum Ändern tippen)','お手本の文字':'Vorlagentext','お手本の文字を入力':'Vorlagentext eingeben','お手本記入':'Vorlage eintragen','開始':'Start','（医療機器用品ではありません）':'(Kein Medizinprodukt)','読んでね':'Anleitung','言語':'Sprache','聴く':'Hören','観る':'Ansehen','感じる':'Spüren','落ち着く動画':'Beruhigendes Video','書道で落ち着く':'Mit Kalligrafie entspannen','YouTubeの音・好きな曲を再生':'YouTube oder eigene Musik abspielen','写真を表示・スワイプで選択':'Fotos ansehen und durchwischen','パニック障害を乗り越えました':'Ich habe die Panikstörung überwunden','YouTube動画を開く':'YouTube-Video öffnen','ふわっち':'Fuwatch','ふわっちを開く':'Fuwatch öffnen','これは玩具です。':'Dies ist ein Spielzeug.','診断・治療・診察を行うものではありません。':'Es bietet keine Diagnose oder Behandlung.','戻る':'Zurück','閉じる':'Schließen','写真・動画を登録':'Fotos hinzufügen','写真を追加':'Fotos hinzufügen','写真・動画を登録・編集':'Fotos hinzufügen oder bearbeiten','この画面を消す':'Diesen Bildschirm leeren','YouTube動画を変更':'YouTube-Videos ändern','わたし好みの音楽':'Meine Musik','別の曲を登録':'Anderes Lied hinzufügen','保存する':'Speichern','貼り付け':'Einfügen','研究資料・出典を読む':'Forschung und Quellen lesen','研究資料':'Forschungsinformationen','音が出ないとき':'Wenn kein Ton zu hören ist','言語を選ぶ':'Sprache auswählen','アプリの使い方':'App-Anleitung','YouTubeで再生':'Auf YouTube abspielen'},
+vi:{"一時停止":"Tạm dừng","リピート：オフ":"Lặp lại: Tắt","リピート：オン":"Lặp lại: Bật","再生位置":"Vị trí phát","再生できませんでした":"Không thể phát bài này","アプリの使い方":"Cách sử dụng ứng dụng","聴く：YouTube動画を選んで再生します。動画名やURLは「YouTube動画を変更」から差し替えられます。「わたし好みの音楽」にはスマホ内の曲を1曲登録できます。":"Nghe: Chọn video YouTube để phát. Đổi tên hoặc liên kết trong “Đổi video YouTube”. Bạn có thể lưu một bài nhạc trong điện thoại ở “Nhạc tôi thích”.","観る：1回タップでは何も起きません。2回タップで拡大を元に戻し、左右のスワイプで写真を切り替えます。二本指で拡大できます。観るボタンを2秒長押しすると写真・動画を登録できます。":"Xem: Chạm một lần không làm gì. Chạm hai lần để trở về cỡ ban đầu; vuốt trái/phải để đổi ảnh; dùng hai ngón tay để phóng to. Nhấn giữ nút Xem 2 giây để thêm ảnh.","表紙の「感じる　落ち着く動画」「感じる　書道で落ち着く」から直接開けます。":"Mở hoạt ảnh bóng hoặc thư pháp bằng hai nút Cảm nhận trên trang bìa.","iPhoneでホーム画面にアイコンを作る":"Thêm biểu tượng vào Màn hình chính iPhone","公開ページをSafariで開きます。":"Mở trang công khai bằng Safari.","共有ボタン（四角から上向き矢印）を押します。":"Chạm nút Chia sẻ (hình vuông có mũi tên lên).","メニューから「ホーム画面に追加」を選び、「追加」を押します。項目が見つからない場合は、共有メニューの「アクションを編集」を確認してください。":"Chọn “Thêm vào Màn hình chính”, rồi chạm “Thêm”. Nếu không thấy, hãy kiểm tra “Sửa tác vụ” trong menu Chia sẻ.","Androidでホーム画面にアイコンを作る":"Thêm biểu tượng vào Màn hình chính Android","公開ページをChromeで開きます。":"Mở trang công khai bằng Chrome.","右上の「︙」を押し、「インストールとショートカットを作成」を選びます。":"Chạm “︙” ở góc trên bên phải và chọn “Cài đặt và tạo lối tắt”.","「ショートカットを作成」または「インストール」を選び、「追加」を押します。端末やChromeの版によって表示名が異なる場合があります。":"Chọn “Tạo lối tắt” hoặc “Cài đặt”, rồi chạm “Thêm”. Tên mục có thể khác theo thiết bị và phiên bản Chrome.","音が出ないとき":"Khi không có âm thanh","iPhone：公開ページをSafariで開き直して、再生ボタンを押してください。":"iPhone: Mở lại trang công khai bằng Safari và chạm Phát.","Android：アプリ内で開いていて音が出ない場合、上部の黒い三つ星（︙）を押し、「オリジナルのブラウザで開く」または「ブラウザで開く」を選び、Chromeなどで開き直してください。表示名やメニュー位置はアプリの版で異なることがあります。":"Android: Nếu không có tiếng trong ứng dụng khác, chạm menu ba chấm (︙), chọn “Mở bằng trình duyệt” rồi mở lại bằng Chrome. Tên và vị trí menu có thể khác.","ふわっちからの戻り方":"Cách quay lại từ Fuwatch","ふわっちが新しいタブで開いた場合は、ブラウザのタブ一覧から「えみりらっくす」を選びます。同じタブで開いた場合は、ブラウザの「戻る」矢印を押します。":"Fuwatch mở trong cùng một thẻ. Xem xong, nhấn mũi tên Quay lại của trình duyệt để trở về ứng dụng.","YouTubeからの戻り方":"Cách quay lại từ YouTube","ブラウザ内の動画画面は、画面内の「戻る」を押します。YouTubeアプリや別ページに移った場合は、ブラウザの「戻る」矢印か、端末のアプリ切替画面から元のブラウザに戻ります。":"Video phát trong ứng dụng. Nhấn nút Quay lại trên màn hình để trở về. Nếu chọn “Mở trong YouTube”, hãy dùng mũi tên Quay lại hoặc trình chuyển ứng dụng.","ご注意：":"Lưu ý:","これは玩具です。医療機器ではなく、診断・治療・診察を行いません。動作、保存、通信、音声再生、表示内容、気分への効果などについて一切保証しません。登録した写真と曲はこの端末のブラウザ内に保存されます。YouTube動画の再生にはインターネット通信が必要です。別の端末やブラウザには登録内容が自動で移りません。":"Đây là đồ chơi, không phải thiết bị y tế và không chẩn đoán, điều trị hay khám bệnh. Không bảo đảm hoạt động, lưu trữ, kết nối, âm thanh, nội dung hoặc tác động tâm trạng. Ảnh và nhạc được lưu trong trình duyệt trên thiết bị này. YouTube cần Internet; dữ liệu không tự chuyển sang thiết bị khác.","研究資料・出典を読む":"Đọc nghiên cứu và nguồn",'コース変更':'Đổi đường đi','変更終了':'Xong','設定':'Cài đặt','書道の設定':'Cài đặt thư pháp','色替え':'Đổi màu','砂色':'Màu cát','白地・黒墨':'Nền trắng, mực đen','消去':'Xóa','お手本表示：':'Mẫu:','（押すと変更）':'(Chạm để sửa)','お手本の文字':'Chữ mẫu','お手本の文字を入力':'Nhập chữ mẫu','お手本記入':'Viết chữ mẫu','開始':'Bắt đầu','（医療機器用品ではありません）':'(Không phải thiết bị y tế)','読んでね':'Hướng dẫn','言語':'Ngôn ngữ','聴く':'Nghe','観る':'Xem','感じる':'Cảm nhận','落ち着く動画':'Video thư giãn','書道で落ち着く':'Thư giãn bằng thư pháp','YouTubeの音・好きな曲を再生':'Phát YouTube hoặc nhạc yêu thích','写真を表示・スワイプで選択':'Xem và vuốt để chọn ảnh','パニック障害を乗り越えました':'Tôi đã vượt qua chứng hoảng sợ','YouTube動画を開く':'Mở video YouTube','ふわっち':'Fuwatch','ふわっちを開く':'Mở Fuwatch','これは玩具です。':'Đây là đồ chơi.','診断・治療・診察を行うものではありません。':'Ứng dụng không chẩn đoán hay điều trị.','戻る':'Quay lại','閉じる':'Đóng','写真・動画を登録':'Thêm ảnh','写真を追加':'Thêm ảnh','写真・動画を登録・編集':'Thêm hoặc sửa ảnh','この画面を消す':'Xóa màn hình này','YouTube動画を変更':'Đổi video YouTube','わたし好みの音楽':'Nhạc tôi thích','別の曲を登録':'Thêm bài khác','保存する':'Lưu','貼り付け':'Dán','研究資料・出典を読む':'Đọc nghiên cứu và nguồn','研究資料':'Thông tin nghiên cứu','音が出ないとき':'Khi không có âm thanh','言語を選ぶ':'Chọn ngôn ngữ','アプリの使い方':'Cách dùng ứng dụng','YouTubeで再生':'Phát trên YouTube'},
+hi:{"一時停止":"रोकें","リピート：オフ":"दोहराएँ: बंद","リピート：オン":"दोहराएँ: चालू","再生位置":"प्लेबैक स्थिति","再生できませんでした":"यह गीत नहीं चल सका","アプリの使い方":"ऐप का उपयोग कैसे करें","聴く：YouTube動画を選んで再生します。動画名やURLは「YouTube動画を変更」から差し替えられます。「わたし好みの音楽」にはスマホ内の曲を1曲登録できます。":"सुनें: चलाने के लिए YouTube वीडियो चुनें। “YouTube वीडियो बदलें” से नाम या लिंक बदलें। “मेरी पसंद का संगीत” में फ़ोन का एक गीत जोड़ सकते हैं।","観る：1回タップでは何も起きません。2回タップで拡大を元に戻し、左右のスワイプで写真を切り替えます。二本指で拡大できます。観るボタンを2秒長押しすると写真・動画を登録できます。":"देखें: एक बार टैप करने पर कुछ नहीं होगा। दो बार टैप करके आकार सामान्य करें; बाएँ/दाएँ स्वाइप से फ़ोटो बदलें; दो उँगलियों से ज़ूम करें। फ़ोटो जोड़ने के लिए देखें बटन 2 सेकंड दबाएँ।","表紙の「感じる　落ち着く動画」「感じる　書道で落ち着く」から直接開けます。":"मुखपृष्ठ के दो “महसूस करें” बटनों से गेंदों का ऐनिमेशन या सुलेख खोलें।","iPhoneでホーム画面にアイコンを作る":"iPhone होम स्क्रीन पर आइकन जोड़ें","公開ページをSafariで開きます。":"सार्वजनिक पेज Safari में खोलें।","共有ボタン（四角から上向き矢印）を押します。":"शेयर बटन (ऊपर तीर वाला चौकोर) दबाएँ।","メニューから「ホーム画面に追加」を選び、「追加」を押します。項目が見つからない場合は、共有メニューの「アクションを編集」を確認してください。":"“होम स्क्रीन में जोड़ें” चुनें, फिर “जोड़ें” दबाएँ। विकल्प न मिले तो शेयर मेन्यू में “ऐक्शन संपादित करें” देखें।","Androidでホーム画面にアイコンを作る":"Android होम स्क्रीन पर आइकन जोड़ें","公開ページをChromeで開きます。":"सार्वजनिक पेज Chrome में खोलें।","右上の「︙」を押し、「インストールとショートカットを作成」を選びます。":"ऊपर दाईं ओर “︙” दबाकर “इंस्टॉल और शॉर्टकट बनाएँ” चुनें।","「ショートカットを作成」または「インストール」を選び、「追加」を押します。端末やChromeの版によって表示名が異なる場合があります。":"“शॉर्टकट बनाएँ” या “इंस्टॉल” चुनें और “जोड़ें” दबाएँ। नाम डिवाइस और Chrome संस्करण के अनुसार बदल सकता है।","音が出ないとき":"आवाज़ न आए तो","iPhone：公開ページをSafariで開き直して、再生ボタンを押してください。":"iPhone: सार्वजनिक पेज Safari में फिर खोलें और चलाएँ दबाएँ।","Android：アプリ内で開いていて音が出ない場合、上部の黒い三つ星（︙）を押し、「オリジナルのブラウザで開く」または「ブラウザで開く」を選び、Chromeなどで開き直してください。表示名やメニュー位置はアプリの版で異なることがあります。":"Android: दूसरे ऐप में आवाज़ न आए तो ऊपर दाईं ओर तीन-बिंदु मेन्यू (︙) दबाएँ, “ब्राउज़र में खोलें” चुनें और Chrome में फिर खोलें। मेन्यू के नाम और स्थान अलग हो सकते हैं।","ふわっちからの戻り方":"Fuwatch से वापस कैसे आएँ","ふわっちが新しいタブで開いた場合は、ブラウザのタブ一覧から「えみりらっくす」を選びます。同じタブで開いた場合は、ブラウザの「戻る」矢印を押します。":"Fuwatch उसी टैब में खुलेगा। देखने के बाद ऐप पर लौटने के लिए ब्राउज़र का पीछे वाला तीर दबाएँ।","YouTubeからの戻り方":"YouTube से वापस कैसे आएँ","ブラウザ内の動画画面は、画面内の「戻る」を押します。YouTubeアプリや別ページに移った場合は、ブラウザの「戻る」矢印か、端末のアプリ切替画面から元のブラウザに戻ります。":"वीडियो ऐप के अंदर चलता है। लौटने के लिए स्क्रीन पर “वापस” दबाएँ। “YouTube में खोलें” चुनने पर ब्राउज़र का पीछे तीर या ऐप स्विचर इस्तेमाल करें।","ご注意：":"ध्यान दें:","これは玩具です。医療機器ではなく、診断・治療・診察を行いません。動作、保存、通信、音声再生、表示内容、気分への効果などについて一切保証しません。登録した写真と曲はこの端末のブラウザ内に保存されます。YouTube動画の再生にはインターネット通信が必要です。別の端末やブラウザには登録内容が自動で移りません。":"यह खिलौना है, चिकित्सा उपकरण नहीं। यह निदान, उपचार या चिकित्सा-जाँच नहीं करता। संचालन, संग्रहण, कनेक्शन, ध्वनि, सामग्री या मनोदशा पर प्रभाव की कोई गारंटी नहीं है। फ़ोटो और संगीत इसी डिवाइस के ब्राउज़र में रहते हैं। YouTube के लिए इंटरनेट चाहिए; डेटा दूसरे डिवाइस में अपने-आप नहीं जाता।","研究資料・出典を読む":"शोध और स्रोत पढ़ें",'コース変更':'मार्ग बदलें','変更終了':'पूरा हुआ','設定':'सेटिंग्स','書道の設定':'सुलेख सेटिंग्स','色替え':'रंग बदलें','砂色':'रेत का रंग','白地・黒墨':'सफेद पृष्ठ, काली स्याही','消去':'मिटाएँ','お手本表示：':'नमूना:','（押すと変更）':'(बदलने के लिए दबाएँ)','お手本の文字':'नमूना पाठ','お手本の文字を入力':'नमूना पाठ दर्ज करें','お手本記入':'नमूना लिखें','開始':'शुरू करें','（医療機器用品ではありません）':'(यह चिकित्सा उपकरण नहीं है)','読んでね':'उपयोग निर्देश','言語':'भाषा','聴く':'सुनें','観る':'देखें','感じる':'महसूस करें','落ち着く動画':'शांत करने वाला वीडियो','書道で落ち着く':'सुलेख से शांति','YouTubeの音・好きな曲を再生':'YouTube या अपना पसंदीदा संगीत चलाएँ','写真を表示・スワイプで選択':'तस्वीरें देखें और स्वाइप करके चुनें','パニック障害を乗り越えました':'मैंने पैनिक डिसऑर्डर पर काबू पाया','YouTube動画を開く':'YouTube वीडियो खोलें','ふわっち':'Fuwatch','ふわっちを開く':'Fuwatch खोलें','これは玩具です。':'यह एक खिलौना है।','診断・治療・診察を行うものではありません。':'यह निदान या उपचार प्रदान नहीं करता।','戻る':'वापस','閉じる':'बंद करें','写真・動画を登録':'तस्वीरें जोड़ें','写真を追加':'तस्वीरें जोड़ें','写真・動画を登録・編集':'तस्वीरें जोड़ें या संपादित करें','この画面を消す':'यह स्क्रीन साफ़ करें','YouTube動画を変更':'YouTube वीडियो बदलें','わたし好みの音楽':'मेरा पसंदीदा संगीत','別の曲を登録':'दूसरा गीत जोड़ें','保存する':'सहेजें','貼り付け':'चिपकाएँ','研究資料・出典を読む':'शोध और स्रोत पढ़ें','研究資料':'शोध जानकारी','音が出ないとき':'आवाज़ न आने पर','言語を選ぶ':'भाषा चुनें','アプリの使い方':'ऐप का उपयोग','YouTubeで再生':'YouTube पर चलाएँ'}};
+const localizedRows=[
+["YouTubeの音や端末に登録した曲を再生します。", "Play YouTube audio or a song saved on this device.", "播放 YouTube 音频或本机保存的歌曲。", "YouTube 소리나 기기에 저장한 곡을 재생합니다.", "Écoutez YouTube ou un morceau enregistré sur cet appareil.", "Spielen Sie YouTube-Ton oder ein auf diesem Gerät gespeichertes Lied ab.", "Phát âm thanh YouTube hoặc bài hát đã lưu trên thiết bị.", "YouTube की आवाज़ या इस डिवाइस में सहेजा गया गीत चलाएँ।"],
+["写真と動画をスワイプで切り替えます。2秒長押しで登録画面を開きます。", "Swipe through photos and videos. Hold for two seconds to open registration.", "滑动切换照片和视频。长按两秒打开添加页面。", "밀어서 사진과 동영상을 바꿉니다. 2초간 길게 누르면 등록 화면이 열립니다.", "Balayez pour parcourir les photos et vidéos. Maintenez deux secondes pour en ajouter.", "Wischen Sie durch Fotos und Videos. Halten Sie die Taste zwei Sekunden zum Hinzufügen.", "Vuốt để xem ảnh và video. Nhấn giữ hai giây để mở màn hình thêm.", "फ़ोटो और वीडियो बदलने के लिए स्वाइप करें। जोड़ने की स्क्रीन खोलने के लिए दो सेकंड दबाएँ।"],
+["動くボールを観られます。「コース変更」で棒やワープドアを置けます。", "Watch the moving balls. Use Change course to add rods or warp doors.", "观看移动的小球。用“更改路线”添加杆或传送门。", "움직이는 공을 볼 수 있습니다. 코스 변경에서 막대나 워프 문을 놓을 수 있습니다.", "Regardez les balles bouger. Modifier le parcours permet de placer des barres et des portes.", "Beobachten Sie rollende Kugeln. Unter Bahn ändern können Sie Stäbe und Teleporttüren setzen.", "Xem bóng chuyển động. Dùng Đổi đường đi để đặt thanh hoặc cửa dịch chuyển.", "चलती गेंदें देखें। मार्ग बदलें से छड़ें और टेलीपोर्ट दरवाज़े लगाएँ।"],
+["指で文字を書けます。「設定」で紙の色やお手本を変えられます。", "Write with your finger. Use Settings to change the paper color or sample text.", "用手指书写。可在设置中更改纸色和范字。", "손가락으로 씁니다. 설정에서 종이 색과 본보기를 바꿀 수 있습니다.", "Écrivez du doigt. Les réglages permettent de changer la couleur du papier et le modèle.", "Schreiben Sie mit dem Finger. In den Einstellungen ändern Sie Papierfarbe und Vorlage.", "Viết bằng ngón tay. Đổi màu giấy và chữ mẫu trong phần cài đặt.", "उँगली से लिखें। सेटिंग्स में कागज़ का रंग और नमूना बदलें।"],
+["各番組の「◀」で再生し、「■」で停止します。", "Press ◀ to play a video and ■ to stop it.", "按◀播放节目，按■停止。", "◀를 눌러 재생하고 ■를 눌러 정지합니다.", "Appuyez sur ◀ pour lire une vidéo et sur ■ pour l’arrêter.", "Drücken Sie ◀ zum Abspielen und ■ zum Stoppen.", "Nhấn ◀ để phát và ■ để dừng.", "चलाने के लिए ◀ और रोकने के लिए ■ दबाएँ।"],
+["パニックを克服した人意外といました。", "More people than I expected have overcome panic.", "克服恐慌的人比我想象的多。", "공황을 극복한 사람이 생각보다 많았어요.", "Plus de personnes que je ne le pensais ont surmonté la panique.", "Mehr Menschen als gedacht haben Panik überwunden.", "Có nhiều người vượt qua cơn hoảng loạn hơn tôi nghĩ.", "मेरी उम्मीद से ज़्यादा लोगों ने घबराहट पर काबू पाया।"],
+["このアプリはチャットGPTを利用し作られています。", "This app was made with ChatGPT.", "此应用使用 ChatGPT 制作。", "이 앱은 ChatGPT를 사용해 만들었습니다.", "Cette application a été créée avec ChatGPT.", "Diese App wurde mit ChatGPT erstellt.", "Ứng dụng này được tạo với ChatGPT.", "यह ऐप ChatGPT की मदद से बनाया गया है।"],
+["番組を停止", "Stop video", "停止播放", "동영상 정지", "Arrêter la vidéo", "Video stoppen", "Dừng video", "वीडियो रोकें"],
+["ふわっちを開きます。表紙へ戻るにはブラウザーの「戻る」を押します。", "Opens Fuwatch. Use your browser’s Back button to return to the cover.", "打开 Fuwatch。按浏览器的返回按钮回到首页。", "Fuwatch를 엽니다. 브라우저의 뒤로 버튼으로 처음 화면에 돌아갑니다.", "Ouvre Fuwatch. Utilisez le bouton Retour du navigateur pour revenir à l’accueil.", "Öffnet Fuwatch. Mit der Zurück-Taste des Browsers gelangen Sie zur Startseite.", "Mở Fuwatch. Dùng nút Quay lại của trình duyệt để về trang chính.", "Fuwatch खोलता है। मुखपृष्ठ पर लौटने के लिए ब्राउज़र का वापस बटन दबाएँ।"],
+["アプリの使い方と注意事項を開きます。", "Opens instructions and important notes.", "打开使用说明和注意事项。", "사용 안내와 주의 사항을 엽니다.", "Ouvre le mode d’emploi et les précautions.", "Öffnet die Anleitung und wichtige Hinweise.", "Mở hướng dẫn và lưu ý.", "उपयोग निर्देश और ज़रूरी सूचनाएँ खोलता है।"],
+["画面に表示する言語を選べます。", "Choose the display language.", "选择显示语言。", "표시 언어를 선택합니다.", "Choisissez la langue d’affichage.", "Wählen Sie die Anzeigesprache.", "Chọn ngôn ngữ hiển thị.", "स्क्रीन की भाषा चुनें।"],
+["再生中の音楽・動画とボールを止めます。表紙のまま60分経つと自動でも止まります。", "Stops music, videos and balls. It also stops them automatically after 60 minutes on the cover.", "停止正在播放的音乐、视频及小球。停留在首页60分钟后也会自动停止。", "재생 중인 음악, 동영상과 공을 멈춥니다. 처음 화면에서 60분이 지나면 자동으로 멈춥니다.", "Arrête la musique, les vidéos et les balles. Arrêt automatique après 60 minutes sur l’accueil.", "Stoppt Musik, Videos und Kugeln. Nach 60 Minuten auf der Startseite erfolgt der Stopp automatisch.", "Dừng nhạc, video và bóng. Tự động dừng sau 60 phút ở trang chính.", "संगीत, वीडियो और गेंदें रुकती हैं। मुखपृष्ठ पर 60 मिनट रहने पर ये अपने आप रुक जाती हैं।"],
+["えみりんさんのために", "For Emirin", "献给绘美琳", "에미린 님을 위해", "Pour Emirin", "Für Emirin", "Dành cho Emirin", "एमिरिन के लिए"],
+
+["番組を選ぶ", "Select a video", "选择节目", "동영상 선택", "Choisir la vidéo", "Video auswählen", "Chọn video", "वीडियो चुनें"],
+["スタート", "Start", "开始", "시작", "Démarrer", "Starten", "Bắt đầu", "शुरू करें"],
+["終了", "Stop", "结束", "종료", "Arrêter", "Beenden", "Dừng", "बंद करें"],
+
+["ワープドア", "Warp doors", "传送门", "워프 문", "Portes de téléportation", "Teleporttüren", "Cửa dịch chuyển", "टेलीपोर्ट दरवाज़े"],
+["タップで選んだ物を1つ削除", "Delete the one object you tapped", "删除点选的单个物体", "탭으로 선택한 물체 하나 삭제", "Supprimer l’objet sélectionné", "Das angetippte Objekt löschen", "Xóa một vật đã chọn", "छुई गई एक वस्तु हटाएँ"],
+["白紙", "Blank page", "清空纸面", "빈 종이", "Page blanche", "Leeres Blatt", "Trang trắng", "खाली पन्ना"],
+["設定変更", "Settings", "更改设置", "설정 변경", "Réglages", "Einstellungen", "Đổi cài đặt", "सेटिंग बदलें"],
+["ボール数", "Ball count", "球数", "공 개수", "Nombre de balles", "Ballanzahl", "Số bóng", "गेंदों की संख्या"],
+["一発電話","Quick dial","快捷拨号","빠른 전화","Appel rapide","Kurzwahl","Gọi nhanh","त्वरित कॉल"],
+["電話番号を10件登録","Save 10 phone numbers","保存10个电话号码","전화번호 10개 저장","Enregistrer 10 numéros","10 Rufnummern speichern","Lưu 10 số điện thoại","10 फ़ोन नंबर सहेजें"],
+["未登録","Add number","添加号码","번호 추가","Ajouter un numéro","Nummer hinzufügen","Thêm số","नंबर जोड़ें"],
+["名前","Name","姓名","이름","Nom","Name","Tên","नाम"],
+["名前を入力","Enter a name","输入姓名","이름 입력","Saisir un nom","Namen eingeben","Nhập tên","नाम दर्ज करें"],
+["電話番号を入力（空欄で消去）","Enter a number (leave blank to clear)","输入号码（留空删除）","번호 입력（비우면 삭제）","Saisir un numéro (vide pour effacer)","Nummer eingeben (leer zum Löschen)","Nhập số (để trống để xóa)","नंबर दर्ज करें (हटाने के लिए खाली छोड़ें)"],
+["電話番号を確認してください。","Check the phone number.","请检查电话号码。","전화번호를 확인하세요.","Vérifiez le numéro.","Rufnummer prüfen.","Kiểm tra số điện thoại.","फ़ोन नंबर जाँचें।"],
+["保存できませんでした。","Could not save.","无法保存。","저장하지 못했습니다.","Enregistrement impossible.","Speichern fehlgeschlagen.","Không thể lưu.","सहेज नहीं सके।"],
+["よく使う電話番号を10件登録できます。","Save up to 10 frequently used phone numbers.","最多可保存10个常用号码。","자주 쓰는 번호를 10개까지 저장할 수 있습니다.","Enregistrez jusqu’à 10 numéros utiles.","Bis zu 10 häufig genutzte Rufnummern speichern.","Lưu tối đa 10 số thường dùng.","अक्सर इस्तेमाल होने वाले 10 नंबर तक सहेजें।"],
+["名前は2秒、番号は3秒長押しで編集。登録済みの番号は1秒以上3秒未満押して離すと、電話アプリが開きます。","Hold a name for 2 seconds or a number for 3 seconds to edit. Hold a saved number for 1 to under 3 seconds and release to open the dialer.","长按姓名2秒或号码3秒以编辑。长按已保存号码1秒以上、不满3秒后松开即可打开拨号器。","이름은 2초, 번호는 3초 길게 눌러 수정합니다. 저장한 번호를 1초 이상 3초 미만 누른 뒤 떼면 전화 앱이 열립니다.","Maintenez le nom 2 secondes ou le numéro 3 secondes pour modifier. Maintenez un numéro enregistré de 1 à moins de 3 secondes et relâchez pour ouvrir le téléphone.","Zum Bearbeiten den Namen 2 Sekunden oder die Nummer 3 Sekunden halten. Eine gespeicherte Nummer 1 bis unter 3 Sekunden halten und loslassen, um die Telefon-App zu öffnen.","Giữ tên 2 giây hoặc số 3 giây để sửa. Giữ số đã lưu từ 1 đến dưới 3 giây rồi thả để mở ứng dụng gọi điện.","नाम बदलने के लिए 2 सेकंड और नंबर बदलने के लिए 3 सेकंड दबाएँ। सहेजा हुआ नंबर 1 से 3 सेकंड से कम दबाकर छोड़ें।"],
+["「未登録」を押すと番号を登録できます。登録内容はこのブラウザーに保存されます。","Tap Add number to save a number in this browser.","点按添加号码，号码将保存在此浏览器。","번호 추가를 누르면 이 브라우저에 번호가 저장됩니다.","Touchez Ajouter un numéro pour l’enregistrer dans ce navigateur.","Mit Nummer hinzufügen wird die Rufnummer in diesem Browser gespeichert.","Nhấn Thêm số để lưu vào trình duyệt này.","इस ब्राउज़र में नंबर सहेजने के लिए नंबर जोड़ें दबाएँ।"],
+["書道始める", "Start writing", "开始书写", "서예 시작", "Commencer à écrire", "Mit dem Schreiben beginnen", "Bắt đầu viết", "लिखना शुरू करें"],
+["ボールの数は1〜8個から選べます。ボール同士はぶつかりません。", "Choose 1–8 balls. Balls pass through one another.", "可选择1至8个球。球之间不会碰撞。", "공을 1~8개 선택하세요. 공끼리는 충돌하지 않습니다.", "Choisissez de 1 à 8 balles. Les balles se traversent.", "Wählen Sie 1 bis 8 Kugeln. Die Kugeln stoßen nicht zusammen.", "Chọn từ 1 đến 8 bóng. Các bóng không va vào nhau.", "1 से 8 गेंदें चुनें। गेंदें आपस में नहीं टकरातीं।"],
+["「＋棒」「＋円盤」「＋タイヤ」で物を置き、指でドラッグして動かします。棒の端をタップすると、その側が15度下がります。", "Add a rod, disc or tire with the + buttons. Drag it to move it. Tap either end of a rod to lower that side by 15°.", "用＋按钮添加杆、圆盘或轮胎，拖动即可移动。轻点杆的一端，该端降低15°。", "＋ 버튼으로 막대, 원판, 타이어를 추가하고 끌어서 옮기세요. 막대 끝을 누르면 그쪽이 15도 내려갑니다.", "Ajoutez une barre, un disque ou un pneu avec les boutons +, puis faites-le glisser. Touchez une extrémité de la barre pour l’abaisser de 15°.", "Fügen Sie per + einen Stab, eine Scheibe oder einen Reifen hinzu und ziehen Sie das Objekt. Tippen Sie auf ein Stabende, um es um 15° abzusenken.", "Dùng nút + để thêm thanh, đĩa hoặc lốp rồi kéo để di chuyển. Chạm vào đầu thanh để hạ đầu đó 15°.", "+ से छड़, चकती या टायर जोड़ें और खींचकर हिलाएँ। छड़ का सिरा छूने पर वह 15° नीचे जाता है।"],
+["消したい棒・円盤・タイヤの中央をタップして選び、「タップで選んだ物を1つ削除」を押します。「全消去」は棒・円盤・タイヤをまとめて消します。", "Tap the center of a rod, disc or tire, then press Delete the one object you tapped. Clear all removes all rods, discs and tires.", "轻点杆、圆盘或轮胎的中央，再按“删除点选的单个物体”。“全部清除”会删除所有杆、圆盘和轮胎。", "막대, 원판, 타이어의 가운데를 누른 다음 선택한 물체 하나 삭제를 누르세요. 모두 지우기는 막대, 원판, 타이어를 모두 지웁니다.", "Touchez le centre d’une barre, d’un disque ou d’un pneu, puis appuyez sur Supprimer l’objet sélectionné. Tout effacer retire ces trois types d’objet.", "Tippen Sie auf die Mitte des Objekts und dann auf Das angetippte Objekt löschen. Alles löschen entfernt alle Stäbe, Scheiben und Reifen.", "Chạm vào giữa thanh, đĩa hoặc lốp rồi nhấn Xóa một vật đã chọn. Xóa tất cả sẽ xóa mọi thanh, đĩa và lốp.", "छड़, चकती या टायर के बीच में छुएँ, फिर चुनी वस्तु हटाएँ। सब मिटाएँ से ये सभी वस्तुएँ हटती हैं।"],
+["「床を消す」を押して床をなぞると穴が開きます。同じボタンを押すと穴を開ける操作を終了し、「元通り」で床の穴を元に戻せます。", "Press Erase floor and trace the floor to make a hole. Press it again to exit erasing. Restore repairs the floor.", "按“擦除地板”并划过地板开孔。再次按下结束擦除。“恢复”可修复地板。", "바닥 지우기를 누르고 바닥을 문질러 구멍을 만드세요. 다시 누르면 종료됩니다. 원래대로를 누르면 바닥이 복구됩니다.", "Appuyez sur Effacer le sol, puis tracez dessus pour créer un trou. Appuyez à nouveau pour quitter ce mode. Rétablir répare le sol.", "Wählen Sie Boden löschen und streichen Sie über den Boden. Erneutes Tippen beendet das Löschen. Wiederherstellen schließt die Löcher.", "Nhấn Xóa sàn rồi vuốt trên sàn để tạo lỗ. Nhấn lại để thoát. Khôi phục sẽ lấp lỗ.", "फ़र्श मिटाएँ दबाकर फ़र्श पर उँगली फेरें। मिटाना बंद करने के लिए फिर दबाएँ। बहाल करें से छेद बंद होते हैं।"],
+["「ワープドア」を押すと赤いINと緑のOUTが1組出ます。指でドラッグして離すと、穴ともう一方のドアを避けて最寄りの床に固定されます。もう一度押すと2枚とも消えます。", "Warp doors adds one red IN and one green OUT. Drag and release to snap to the nearest floor space clear of holes and the other door. Press again to remove both.", "按“传送门”出现一扇红色 IN 和一扇绿色 OUT。拖动松手后固定到最近且避开孔洞和另一扇门的地板。再按一次移除两扇门。", "워프 문을 누르면 빨간 IN과 초록 OUT이 하나씩 나옵니다. 끌어 놓으면 구멍과 다른 문을 피한 가장 가까운 바닥에 고정됩니다. 다시 누르면 두 문이 사라집니다.", "Portes de téléportation ajoute une porte IN rouge et une OUT verte. Faites-les glisser et relâchez pour les fixer au sol libre le plus proche. Appuyez à nouveau pour retirer les deux.", "Teleporttüren setzt eine rote IN- und eine grüne OUT-Tür. Ziehen und loslassen setzt sie auf den nächstgelegenen freien Boden. Erneut tippen entfernt beide.", "Cửa dịch chuyển tạo một cửa IN đỏ và một cửa OUT xanh. Kéo rồi thả để đặt vào sàn trống gần nhất, tránh lỗ và cửa kia. Nhấn lại để xóa cả hai.", "टेलीपोर्ट दरवाज़े से लाल IN और हरा OUT जुड़ते हैं। खींचकर छोड़ें ताकि दरवाज़ा निकटतम खाली फ़र्श पर टिके। फिर दबाने से दोनों हटते हैं।"],
+["INに入ったボールはOUTから同じ速さで出ます。下の階にIN、上の階にOUTを置き、ボールがINを通るようにするとコース内で循環します。", "Balls entering IN emerge from OUT at the same speed. Place IN on a lower floor along their path and OUT above it to make them loop through the course.", "球从 IN 进入后，以相同速度从 OUT 出来。把 IN 放在较低楼层的球路上、OUT 放在上层，球就会循环。", "IN에 들어간 공은 OUT에서 같은 속도로 나옵니다. 아래층의 공이 지나가는 곳에 IN을, 위층에 OUT을 놓으면 공이 순환합니다.", "Les balles entrent par IN et ressortent par OUT à la même vitesse. Placez IN sur leur trajet en bas et OUT plus haut pour créer une boucle.", "Kugeln gelangen durch IN hinein und kommen mit gleicher Geschwindigkeit aus OUT. Platzieren Sie IN unten auf der Bahn und OUT darüber für einen Kreislauf.", "Bóng vào IN sẽ ra OUT với cùng tốc độ. Đặt IN trên đường bóng ở tầng dưới và OUT ở tầng trên để bóng chạy vòng.", "IN से जाने वाली गेंद OUT से उसी गति पर निकलती है। गेंद के रास्ते में नीचे IN और ऊपर OUT रखें ताकि गेंदें चक्कर लगाएँ।"],
+
+ ["全停止（60分後自動）","Stop all (auto after 60 min)","全部停止（60 分钟后自动）","모두 정지 (60분 후 자동)","Tout arrêter (auto après 60 min)","Alles stoppen (automatisch nach 60 Min.)","Dừng tất cả (tự động sau 60 phút)","सब रोकें (60 मिनट बाद स्वतः)"],
+["写真・動画を登録", "Add photos and videos", "添加照片和视频", "사진·동영상 등록", "Ajouter des photos et vidéos", "Fotos und Videos hinzufügen", "Thêm ảnh và video", "फ़ोटो और वीडियो जोड़ें"],
+["写真・動画を追加", "Add photos and videos", "添加照片和视频", "사진·동영상 추가", "Ajouter des photos et vidéos", "Fotos und Videos hinzufügen", "Thêm ảnh và video", "फ़ोटो और वीडियो जोड़ें"],
+["動画を再生", "Play video", "播放视频", "동영상 재생", "Lire la vidéo", "Video abspielen", "Phát video", "वीडियो चलाएँ"],
+["▶ 動画を再生", "▶ Play video", "▶ 播放视频", "▶ 동영상 재생", "▶ Lire la vidéo", "▶ Video abspielen", "▶ Phát video", "▶ वीडियो चलाएँ"],
+["動画を再生できませんでした。", "Could not play the video.", "无法播放视频。", "동영상을 재생할 수 없습니다.", "Impossible de lire la vidéo.", "Das Video konnte nicht abgespielt werden.", "Không thể phát video.", "वीडियो नहीं चल सका।"],
+["写真とMP4動画を合わせて最大30件。不要な項目は×で削除できます。", "Add up to 30 photos and MP4 videos in total. Tap × to remove an item.", "照片与 MP4 视频合计最多 30 个。点击 × 可删除。", "사진과 MP4 동영상을 합쳐 최대 30개입니다. ×를 눌러 삭제하세요.", "Ajoutez jusqu’à 30 photos et vidéos MP4 au total. Appuyez sur × pour supprimer un élément.", "Insgesamt bis zu 30 Fotos und MP4-Videos. Tippen Sie zum Entfernen auf ×.", "Tối đa 30 ảnh và video MP4. Nhấn × để xóa.", "कुल 30 फ़ोटो और MP4 वीडियो तक। हटाने के लिए × दबाएँ।"],
+["選んだ写真と動画は、この端末のブラウザー内に保存します。", "Selected photos and videos are saved in this device’s browser.", "所选照片和视频保存在此设备的浏览器中。", "선택한 사진과 동영상은 이 기기의 브라우저에 저장됩니다.", "Les photos et vidéos sélectionnées sont enregistrées dans le navigateur de cet appareil.", "Ausgewählte Fotos und Videos werden im Browser dieses Geräts gespeichert.", "Ảnh và video đã chọn được lưu trong trình duyệt của thiết bị này.", "चुनी गई फ़ोटो और वीडियो इस डिवाइस के ब्राउज़र में सहेजे जाते हैं।"],
+["写真・動画を表示・2秒長押しで登録", "View photos and videos · hold for 2 seconds to add", "查看照片和视频，长按 2 秒添加", "사진·동영상 보기 · 2초 길게 눌러 추가", "Voir les photos et vidéos · maintenir 2 s pour ajouter", "Fotos und Videos ansehen · zum Hinzufügen 2 s halten", "Xem ảnh và video · giữ 2 giây để thêm", "फ़ोटो और वीडियो देखें · जोड़ने के लिए 2 सेकंड दबाएँ"],
+["{n}件を表示・スワイプで選択", "{n} items · swipe to browse", "{n} 个项目，滑动浏览", "{n}개 · 밀어서 보기", "{n} éléments · balayez pour parcourir", "{n} Elemente · zum Blättern wischen", "{n} mục · vuốt để xem", "{n} आइटम · देखने के लिए स्वाइप करें"],
+["読み込み中…", "Loading…", "正在加载…", "불러오는 중…", "Chargement…", "Wird geladen…", "Đang tải…", "लोड हो रहा है…"],
+["削除", "Remove", "删除", "삭제", "Supprimer", "Löschen", "Xóa", "हटाएँ"],
+["左右のスワイプで写真と動画を切り替えます。動画は「▶ 動画を再生」を押します。「観る」を2秒長押しすると登録できます。", "Swipe to browse photos and videos. Tap ▶ Play video to open a video. Hold View for 2 seconds to add items.", "左右滑动切换照片和视频。点击 ▶ 播放视频。长按“看”2 秒可添加。", "좌우로 밀어 사진과 동영상을 전환하세요. ▶ 동영상 재생을 누르세요. 보기를 2초간 길게 눌러 등록하세요.", "Balayez pour changer de photo ou vidéo. Appuyez sur ▶ Lire la vidéo. Maintenez Voir 2 secondes pour ajouter des éléments.", "Wischen Sie zum Wechseln der Fotos und Videos. Tippen Sie auf ▶ Video abspielen. Halten Sie Ansehen 2 Sekunden lang gedrückt, um Dateien hinzuzufügen.", "Vuốt để đổi ảnh và video. Nhấn ▶ Phát video. Giữ Xem trong 2 giây để thêm tệp.", "फ़ोटो और वीडियो बदलने के लिए स्वाइप करें। ▶ वीडियो चलाएँ दबाएँ। जोड़ने के लिए देखें को 2 सेकंड दबाएँ।"],
+
+ [
+  "この説明は、日本国内での使用を前提としています。",
+  "These instructions assume the app is used in Japan.",
+  "本说明以在日本国内使用为前提。",
+  "이 안내는 일본 국내에서 사용하는 것을 전제로 합니다.",
+  "Ces instructions sont prévues pour une utilisation au Japon.",
+  "Diese Anleitung gilt für die Nutzung in Japan.",
+  "Hướng dẫn này dành cho việc sử dụng tại Nhật Bản.",
+  "ये निर्देश जापान में उपयोग के लिए हैं।"
+ ],
+ [
+  "えみりらっくす",
+  "Panic Panic",
+  "Panic Panic",
+  "패닉 패닉",
+  "Panic Panic",
+  "Panic Panic",
+  "Panic Panic",
+  "पैनिक पैनिक"
+ ],
+ [
+  "メニュー",
+  "Menu",
+  "菜单",
+  "메뉴",
+  "Menu",
+  "Menü",
+  "Menu",
+  "मेनू"
+ ],
+ [
+  "書",
+  "Write",
+  "写",
+  "쓰기",
+  "Écrire",
+  "Schreiben",
+  "Viết",
+  "लिखें"
+ ],
+ [
+  "ボールの数",
+  "Number of balls",
+  "小球数量",
+  "공 개수",
+  "Nombre de balles",
+  "Anzahl der Kugeln",
+  "Số bóng",
+  "गेंदों की संख्या"
+ ],
+ [
+  "表示するボールの数",
+  "Number of balls to display",
+  "显示的小球数量",
+  "표시할 공 개수",
+  "Nombre de balles à afficher",
+  "Anzahl sichtbarer Kugeln",
+  "Số bóng hiển thị",
+  "दिखाई जाने वाली गेंदों की संख्या"
+ ],
+ [
+  "ボールごとの大きさ",
+  "Size of each ball",
+  "各小球的大小",
+  "공별 크기",
+  "Taille de chaque balle",
+  "Größe jeder Kugel",
+  "Kích thước từng bóng",
+  "हर गेंद का आकार"
+ ],
+ [
+  "ボール{n}",
+  "Ball {n}",
+  "小球{n}",
+  "공 {n}",
+  "Balle {n}",
+  "Kugel {n}",
+  "Bóng {n}",
+  "गेंद {n}"
+ ],
+ [
+  "床を消す",
+  "Erase floor",
+  "擦除地板",
+  "바닥 지우기",
+  "Effacer le sol",
+  "Boden löschen",
+  "Xóa sàn",
+  "फ़र्श मिटाएँ"
+ ],
+ [
+  "元通り",
+  "Restore",
+  "恢复",
+  "원래대로",
+  "Rétablir",
+  "Wiederherstellen",
+  "Khôi phục",
+  "बहाल करें"
+ ],
+ [
+  "＋棒",
+  "+ Rod",
+  "＋杆",
+  "+ 막대",
+  "+ Barre",
+  "+ Stab",
+  "+ Thanh",
+  "+ छड़"
+ ],
+ [
+  "＋円盤",
+  "+ Disc",
+  "＋圆盘",
+  "+ 원판",
+  "+ Disque",
+  "+ Scheibe",
+  "+ Đĩa",
+  "+ चकती"
+ ],
+ [
+  "＋タイヤ",
+  "+ Tire",
+  "＋轮胎",
+  "+ 타이어",
+  "+ Pneu",
+  "+ Reifen",
+  "+ Lốp",
+  "+ टायर"
+ ],
+ [
+  "置いた物は指で移動",
+  "Drag objects to move them",
+  "拖动已放置的物体",
+  "놓은 물체를 손가락으로 이동",
+  "Faites glisser les objets",
+  "Objekte mit dem Finger verschieben",
+  "Kéo vật thể để di chuyển",
+  "वस्तुओं को खींचकर हिलाएँ"
+ ],
+ [
+  "追加後、指で移動",
+  "Drag an object after adding it",
+  "添加后可拖动",
+  "추가 후 손가락으로 이동",
+  "Faites glisser l’objet après l’ajout",
+  "Objekt nach dem Hinzufügen ziehen",
+  "Kéo vật thể sau khi thêm",
+  "जोड़ने के बाद वस्तु खींचें"
+ ],
+ [
+  "棒を選択中・指で移動",
+  "Rod selected · drag to move",
+  "已选中杆，可拖动",
+  "막대 선택됨 · 손가락으로 이동",
+  "Barre sélectionnée · faites-la glisser",
+  "Stab ausgewählt · zum Verschieben ziehen",
+  "Đã chọn thanh · kéo để di chuyển",
+  "छड़ चुनी गई · खींचकर हिलाएँ"
+ ],
+ [
+  "円盤を選択中・指で移動",
+  "Disc selected · drag to move",
+  "已选中圆盘，可拖动",
+  "원판 선택됨 · 손가락으로 이동",
+  "Disque sélectionné · faites-le glisser",
+  "Scheibe ausgewählt · zum Verschieben ziehen",
+  "Đã chọn đĩa · kéo để di chuyển",
+  "चकती चुनी गई · खींचकर हिलाएँ"
+ ],
+ [
+  "タイヤを選択中・指で移動",
+  "Tire selected · drag to move",
+  "已选中轮胎，可拖动",
+  "타이어 선택됨 · 손가락으로 이동",
+  "Pneu sélectionné · faites-le glisser",
+  "Reifen ausgewählt · zum Verschieben ziehen",
+  "Đã chọn lốp · kéo để di chuyển",
+  "टायर चुना गया · खींचकर हिलाएँ"
+ ],
+ [
+  "選択を削除",
+  "Delete selected",
+  "删除所选",
+  "선택 항목 삭제",
+  "Supprimer la sélection",
+  "Auswahl löschen",
+  "Xóa vật đã chọn",
+  "चुनी हुई वस्तु हटाएँ"
+ ],
+ [
+  "全消去",
+  "Clear all",
+  "全部清除",
+  "모두 지우기",
+  "Tout effacer",
+  "Alles löschen",
+  "Xóa tất cả",
+  "सब मिटाएँ"
+ ],
+ [
+  "サイズの組み合わせをランダムにする",
+  "Randomize sizes",
+  "随机搭配大小",
+  "크기 무작위 조합",
+  "Mélanger les tailles",
+  "Größen zufällig wählen",
+  "Chọn kích thước ngẫu nhiên",
+  "आकार यादृच्छिक करें"
+ ],
+ [
+  "ボールが最下部から最上部へ戻ります",
+  "Balls return from the bottom to the top",
+  "小球从底部返回顶部",
+  "공이 맨 아래에서 맨 위로 돌아갑니다",
+  "Les balles remontent du bas vers le haut",
+  "Die Kugeln kehren von unten nach oben zurück",
+  "Bóng quay lại từ đáy lên đỉnh",
+  "गेंदें नीचे से ऊपर लौटती हैं"
+ ],
+ [
+  "ボールがゆっくり循環し、振動しています",
+  "The balls circulate slowly and the device vibrates",
+  "小球缓慢循环，设备正在振动",
+  "공이 천천히 순환하며 기기가 진동합니다",
+  "Les balles circulent lentement et l’appareil vibre",
+  "Die Kugeln laufen langsam im Kreis und das Gerät vibriert",
+  "Bóng luân chuyển chậm và thiết bị rung",
+  "गेंदें धीरे घूमती हैं और डिवाइस कंपन करता है"
+ ],
+ [
+  "小さいボールほど速く動きます。ボール同士はぶつかりません。床を消すを押して床をなぞると穴になります。棒・円盤・タイヤを置いて指で移動。棒の左右の端をタップすると、押した側が15度下がります。",
+  "Smaller balls move faster. Balls pass through each other. Select Erase floor and trace it to make holes. Add and drag rods, discs and tires. Tap either end of a rod to lower that side by 15°.",
+  "小球越小移动越快，球之间不会相撞。选择擦除地板后划过地板即可开孔。可放置并拖动杆、圆盘和轮胎。轻点杆的任一端，该侧下倾15°。",
+  "작은 공일수록 빠르고 서로 충돌하지 않습니다. 바닥 지우기를 누른 뒤 바닥을 문지르면 구멍이 생깁니다. 막대·원판·타이어는 놓은 뒤 드래그하세요. 막대의 양 끝 중 하나를 누르면 해당 쪽이 15도 내려갑니다.",
+  "Les petites balles vont plus vite et ne se heurtent pas. Sélectionnez Effacer le sol et tracez dessus pour créer des trous. Posez et déplacez les barres, disques et pneus. Touchez une extrémité de la barre pour l’abaisser de 15°.",
+  "Kleinere Kugeln sind schneller und stoßen nicht zusammen. Wählen Sie Boden löschen und streichen Sie über den Boden, um Löcher zu erzeugen. Stäbe, Scheiben und Reifen lassen sich ziehen. Tippen Sie auf ein Stabende, um es um 15° abzusenken.",
+  "Bóng nhỏ di chuyển nhanh hơn và không va nhau. Chọn Xóa sàn rồi vuốt trên sàn để tạo lỗ. Đặt và kéo thanh, đĩa hoặc lốp. Chạm vào một đầu thanh để hạ phía đó 15°.",
+  "छोटी गेंदें तेज़ चलती हैं और आपस में नहीं टकरातीं। छेद बनाने के लिए फ़र्श मिटाएँ चुनें और फ़र्श पर उँगली फेरें। छड़, चकती और टायर रखें और खींचें। छड़ का कोई सिरा छूने पर वह ओर 15° नीचे जाती है।"
+ ],
+ [
+  "指で自由に文字や模様を書く",
+  "Draw characters or patterns with your finger",
+  "用手指自由书写或绘图",
+  "손가락으로 글자나 무늬를 자유롭게 쓰기",
+  "Tracez des caractères ou des motifs du doigt",
+  "Zeichen oder Muster mit dem Finger zeichnen",
+  "Dùng ngón tay vẽ chữ hoặc họa tiết",
+  "उँगली से अक्षर या आकृतियाँ बनाएँ"
+ ],
+ [
+  "写真・動画はまだ登録されていません。",
+  "No photos have been added yet.",
+  "尚未添加照片。",
+  "아직 등록한 사진이 없습니다.",
+  "Aucune photo n’a été ajoutée.",
+  "Es wurden noch keine Fotos hinzugefügt.",
+  "Chưa có ảnh nào được thêm.",
+  "अभी कोई फ़ोटो नहीं जोड़ी गई है।"
+ ],
+ [
+  "次の写真",
+  "Next photo",
+  "下一张照片",
+  "다음 사진",
+  "Photo suivante",
+  "Nächstes Foto",
+  "Ảnh tiếp theo",
+  "अगली फ़ोटो"
+ ],
+ [
+  "登録写真",
+  "Saved photos",
+  "已保存的照片",
+  "저장한 사진",
+  "Photos enregistrées",
+  "Gespeicherte Fotos",
+  "Ảnh đã lưu",
+  "सहेजी गई फ़ोटो"
+ ],
+ [
+  "登録写真{n}",
+  "Saved photo {n}",
+  "已保存的照片{n}",
+  "저장한 사진 {n}",
+  "Photo enregistrée {n}",
+  "Gespeichertes Foto {n}",
+  "Ảnh đã lưu {n}",
+  "सहेजी गई फ़ोटो {n}"
+ ],
+ [
+  "写真{n}を削除",
+  "Delete photo {n}",
+  "删除照片{n}",
+  "사진 {n} 삭제",
+  "Supprimer la photo {n}",
+  "Foto {n} löschen",
+  "Xóa ảnh {n}",
+  "फ़ोटो {n} हटाएँ"
+ ],
+ [
+  "{n} / 30 枚",
+  "{n} / 30 photos",
+  "{n} / 30 张",
+  "{n} / 30장",
+  "{n} / 30 photos",
+  "{n} / 30 Fotos",
+  "{n} / 30 ảnh",
+  "{n} / 30 फ़ोटो"
+ ],
+ [
+  "{n}件を表示・スワイプで選択",
+  "{n} photos · swipe to browse",
+  "{n} 张照片，滑动浏览",
+  "사진 {n}장 · 밀어서 보기",
+  "{n} photos · balayez pour parcourir",
+  "{n} Fotos · zum Blättern wischen",
+  "{n} ảnh · vuốt để xem",
+  "{n} फ़ोटो · देखने के लिए स्वाइप करें"
+ ],
+ [
+  "{n}の使い方",
+  "How to use {n}",
+  "{n}的使用方法",
+  "{n} 사용법",
+  "Comment utiliser {n}",
+  "So verwenden Sie {n}",
+  "Cách dùng {n}",
+  "{n} का उपयोग"
+ ],
+ [
+  "動画{n}の名前・URLを変更",
+  "Edit video {n} name and URL",
+  "修改视频{n}的名称和链接",
+  "동영상 {n} 이름·주소 변경",
+  "Modifier le nom et l’adresse de la vidéo {n}",
+  "Name und URL von Video {n} ändern",
+  "Đổi tên và URL video {n}",
+  "वीडियो {n} का नाम और URL बदलें"
+ ],
+ [
+  "① 動画の名前",
+  "① Video name",
+  "① 视频名称",
+  "① 동영상 이름",
+  "① Nom de la vidéo",
+  "① Videoname",
+  "① Tên video",
+  "① वीडियो का नाम"
+ ],
+ [
+  "② YouTubeのリンク",
+  "② YouTube link",
+  "② YouTube 链接",
+  "② YouTube 링크",
+  "② Lien YouTube",
+  "② YouTube-Link",
+  "② Liên kết YouTube",
+  "② YouTube लिंक"
+ ],
+ [
+  "動画の名前を入れてください",
+  "Enter a video name",
+  "请输入视频名称",
+  "동영상 이름을 입력하세요",
+  "Saisissez le nom de la vidéo",
+  "Videonamen eingeben",
+  "Nhập tên video",
+  "वीडियो का नाम दर्ज करें"
+ ],
+ [
+  "有効なYouTubeの動画リンクを入れてください",
+  "Enter a valid YouTube video link",
+  "请输入有效的 YouTube 视频链接",
+  "올바른 YouTube 동영상 링크를 입력하세요",
+  "Saisissez un lien YouTube valide",
+  "Gültigen YouTube-Videolink eingeben",
+  "Nhập liên kết video YouTube hợp lệ",
+  "मान्य YouTube वीडियो लिंक दर्ज करें"
+ ],
+ [
+  "動画一覧へ戻る",
+  "Back to video list",
+  "返回视频列表",
+  "동영상 목록으로",
+  "Retour à la liste des vidéos",
+  "Zurück zur Videoliste",
+  "Quay lại danh sách video",
+  "वीडियो सूची पर लौटें"
+ ],
+ [
+  "最初の4本に戻す",
+  "Restore the original four videos",
+  "恢复初始的四个视频",
+  "처음 동영상 4개 복원",
+  "Rétablir les quatre vidéos initiales",
+  "Die vier ursprünglichen Videos wiederherstellen",
+  "Khôi phục bốn video ban đầu",
+  "मूल चार वीडियो बहाल करें"
+ ],
+ [
+  "4つの動画を最初の設定に戻しますか？",
+  "Restore the four default videos?",
+  "恢复四个默认视频吗？",
+  "기본 동영상 4개를 복원할까요?",
+  "Rétablir les quatre vidéos par défaut ?",
+  "Die vier Standardvideos wiederherstellen?",
+  "Khôi phục bốn video mặc định?",
+  "चार डिफ़ॉल्ट वीडियो बहाल करें?"
+ ],
+ [
+  "登録した曲を削除しますか？",
+  "Delete the saved song?",
+  "删除保存的歌曲吗？",
+  "저장한 곡을 삭제할까요?",
+  "Supprimer le morceau enregistré ?",
+  "Gespeicherten Titel löschen?",
+  "Xóa bài nhạc đã lưu?",
+  "सहेजा गया गीत हटाएँ?"
+ ],
+ [
+  "音楽ファイルを選ぶ",
+  "Choose an audio file",
+  "选择音频文件",
+  "음악 파일 선택",
+  "Choisir un fichier audio",
+  "Audiodatei auswählen",
+  "Chọn tệp âm thanh",
+  "ऑडियो फ़ाइल चुनें"
+ ],
+ [
+  "保存機能はこのブラウザで使えません",
+  "Saving is unavailable in this browser",
+  "此浏览器无法保存",
+  "이 브라우저에서는 저장할 수 없습니다",
+  "L’enregistrement est indisponible dans ce navigateur",
+  "Speichern ist in diesem Browser nicht möglich",
+  "Trình duyệt này không hỗ trợ lưu",
+  "इस ब्राउज़र में सहेजने की सुविधा उपलब्ध नहीं है"
+ ],
+ [
+  "研究資料・出典",
+  "Research and sources",
+  "研究资料与来源",
+  "연구 자료와 출처",
+  "Études et sources",
+  "Studien und Quellen",
+  "Nghiên cứu và nguồn",
+  "शोध और स्रोत"
+ ],
+ [
+  "保存できませんでした。もう一度お試しください",
+  "Could not save. Try again.",
+  "无法保存，请重试。",
+  "저장하지 못했습니다. 다시 시도하세요.",
+  "Échec de l’enregistrement. Réessayez.",
+  "Speichern fehlgeschlagen. Versuchen Sie es erneut.",
+  "Không lưu được. Hãy thử lại.",
+  "सहेजा नहीं जा सका। फिर कोशिश करें।"
+ ],
+ [
+  "保存できませんでした。枚数を減らしてお試しください。",
+  "Could not save. Try fewer photos.",
+  "无法保存，请减少照片数量后重试。",
+  "저장하지 못했습니다. 사진 수를 줄여 보세요.",
+  "Échec de l’enregistrement. Essayez avec moins de photos.",
+  "Speichern fehlgeschlagen. Versuchen Sie es mit weniger Fotos.",
+  "Không lưu được. Hãy thử giảm số ảnh.",
+  "सहेजा नहीं जा सका। कम फ़ोटो के साथ कोशिश करें।"
+ ],
+ [
+  "保存できませんでした。空き容量を確認してください。",
+  "Could not save. Check available storage.",
+  "无法保存，请检查可用空间。",
+  "저장하지 못했습니다. 여유 공간을 확인하세요.",
+  "Échec de l’enregistrement. Vérifiez l’espace disponible.",
+  "Speichern fehlgeschlagen. Prüfen Sie den freien Speicher.",
+  "Không lưu được. Hãy kiểm tra dung lượng trống.",
+  "सहेजा नहीं जा सका। खाली जगह जाँचें।"
+ ],
+ [
+  "大丈夫",
+  "It’s okay",
+  "没关系",
+  "괜찮아요",
+  "Ça va aller",
+  "Alles gut",
+  "Không sao",
+  "सब ठीक है"
+ ],
+ [
+  "聴くの説明",
+  "Listening help",
+  "收听说明",
+  "듣기 안내",
+  "Aide pour l’écoute",
+  "Hilfe zum Anhören",
+  "Hướng dẫn nghe",
+  "सुनने की सहायता"
+ ],
+ [
+  "観るの説明",
+  "Photo help",
+  "照片说明",
+  "사진 보기 안내",
+  "Aide pour les photos",
+  "Hilfe zu Fotos",
+  "Hướng dẫn xem ảnh",
+  "फ़ोटो की सहायता"
+ ],
+ [
+  "自動再生されない場合は、動画の再生マークを押してください。",
+  "If the video does not start, press Play.",
+  "如果视频未自动播放，请点击播放按钮。",
+  "자동 재생되지 않으면 재생 버튼을 누르세요.",
+  "Si la vidéo ne démarre pas, appuyez sur Lecture.",
+  "Falls das Video nicht startet, drücken Sie Wiedergabe.",
+  "Nếu video không tự chạy, hãy nhấn Phát.",
+  "वीडियो अपने आप न चले तो चलाएँ दबाएँ।"
+ ],
+ [
+  "聞きたい動画を選んでください。YouTubeの再生マークが出たら押します。",
+  "Choose a video, then press Play when YouTube shows the button.",
+  "请选择视频，出现 YouTube 播放按钮后点击。",
+  "동영상을 선택하고 YouTube 재생 버튼이 나타나면 누르세요.",
+  "Choisissez une vidéo, puis appuyez sur Lecture lorsque le bouton YouTube apparaît.",
+  "Wählen Sie ein Video und drücken Sie die YouTube-Wiedergabetaste, sobald sie erscheint.",
+  "Chọn video rồi nhấn Phát khi nút YouTube xuất hiện.",
+  "वीडियो चुनें, फिर YouTube का चलाएँ बटन दिखने पर दबाएँ।"
+ ],
+ [
+  "最大30枚。写真を追加し、不要な写真は×で削除できます。",
+  "Add up to 30 photos. Tap × to remove a photo.",
+  "最多添加30张照片。点击×可删除。",
+  "사진을 최대 30장 추가할 수 있습니다. ×를 눌러 삭제하세요.",
+  "Ajoutez jusqu’à 30 photos. Appuyez sur × pour en supprimer une.",
+  "Fügen Sie bis zu 30 Fotos hinzu. Tippen Sie zum Löschen auf ×.",
+  "Thêm tối đa 30 ảnh. Nhấn × để xóa ảnh.",
+  "30 तक फ़ोटो जोड़ें। हटाने के लिए × दबाएँ।"
+ ],
+ [
+  "写真・動画を表示・2秒長押しで登録",
+  "View photos · hold for 2 seconds to add",
+  "查看照片，长按2秒添加",
+  "사진 보기 · 2초 길게 눌러 추가",
+  "Voir les photos · maintenir 2 s pour ajouter",
+  "Fotos ansehen · zum Hinzufügen 2 s halten",
+  "Xem ảnh · giữ 2 giây để thêm",
+  "फ़ोटो देखें · जोड़ने के लिए 2 सेकंड दबाएँ"
+ ],
+ [
+  "リンクを貼り付けました",
+  "Link pasted",
+  "已粘贴链接",
+  "링크를 붙여넣었습니다",
+  "Lien collé",
+  "Link eingefügt",
+  "Đã dán liên kết",
+  "लिंक चिपका दिया गया"
+ ],
+ [
+  "曲を保存しています…",
+  "Saving song…",
+  "正在保存歌曲…",
+  "곡 저장 중…",
+  "Enregistrement du morceau…",
+  "Musik wird gespeichert…",
+  "Đang lưu bài nhạc…",
+  "गीत सहेजा जा रहा है…"
+ ],
+ [
+  "選んだ曲はこの端末のブラウザ内に保存されます。",
+  "The selected song is saved in this device’s browser.",
+  "所选歌曲保存在此设备的浏览器内。",
+  "선택한 곡은 이 기기의 브라우저에 저장됩니다.",
+  "Le morceau choisi est enregistré dans le navigateur de cet appareil.",
+  "Das gewählte Lied wird im Browser dieses Geräts gespeichert.",
+  "Bài nhạc đã chọn được lưu trong trình duyệt của thiết bị này.",
+  "चुना गया गीत इस डिवाइस के ब्राउज़र में सहेजा जाता है।"
+ ]
+];
+for(const [source,...translations] of localizedRows){
+ Object.keys(TXT).forEach((lang,i)=>{if(translations[i])TXT[lang][source]=translations[i]});
+}
+const helpAliases={
+ 'ふわっちは同じタブで開きます。見終わったら、ブラウザの「戻る」矢印でアプリに戻ってください。':
+  'ふわっちが新しいタブで開いた場合は、ブラウザのタブ一覧から「えみりらっくす」を選びます。同じタブで開いた場合は、ブラウザの「戻る」矢印を押します。',
+ '動画はアプリ内で再生されます。画面内の「戻る」でアプリに戻ります。「YouTubeで開く」を選んだ場合は、ブラウザの「戻る」矢印か、端末のアプリ切替画面で元のブラウザに戻ってください。':
+  'ブラウザ内の動画画面は、画面内の「戻る」を押します。YouTubeアプリや別ページに移った場合は、ブラウザの「戻る」矢印か、端末のアプリ切替画面から元のブラウザに戻ります。'
+};
+for(const dictionary of Object.values(TXT)){
+ for(const [source,key] of Object.entries(helpAliases)){
+  if(dictionary[key])dictionary[source]=dictionary[key];
+ }
+}
+let currentLang='ja';
+function tr(source){return TXT[currentLang]?.[source]??source}
+const numberedLabels=[
+ /^(\d+)件を表示・スワイプで選択$/,
+ /^(\d+)\s*\/\s*30 枚$/,
+ /^写真(\d+)を削除$/,
+ /^登録写真(\d+)$/,
+ /^動画(\d+)の名前・URLを変更$/,
+ /^ボール(\d+)$/,
+ /^(.+)の使い方$/
+];
+function localize(source){
+ const exact=tr(source);
+ if(exact!==source||currentLang==='ja')return exact;
+ for(const pattern of numberedLabels){
+  const match=source.match(pattern);
+  if(!match)continue;
+  const key=source.replace(match[1],'{n}');
+  const template=tr(key);
+  if(template!==key)return template.replace('{n}',()=>tr(match[1]));
+ }
+ return source;
+}
+const sourceText=new WeakMap(),sourceAttributes=new WeakMap();
+const translatedAttributes=['aria-label','title','placeholder','alt'];
+function translateNode(node){
+ if(node.parentElement?.closest('script,style,[data-user-content]'))return;
+ const source=sourceText.get(node)??node.nodeValue;
+ sourceText.set(node,source);
+ const key=source.trim();
+ if(key)node.nodeValue=source.replace(key,()=>localize(key));
+}
+function translateTree(root=document.body){
+ const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);
+ while(walker.nextNode())translateNode(walker.currentNode);
+ const selector=translatedAttributes.map(attr=>'['+attr+']').join(',');
+ const elements=[...root.querySelectorAll(selector)];
+ if(root.matches(selector))elements.unshift(root);
+ for(const el of elements){
+  if(el.closest('[data-user-content]'))continue;
+  const originals=sourceAttributes.get(el)??{};
+  for(const attr of translatedAttributes){
+   if(!el.hasAttribute(attr))continue;
+   originals[attr]??=el.getAttribute(attr);
+   const value=localize(originals[attr]);
+   if(value!==el.getAttribute(attr))el.setAttribute(attr,value);
+  }
+  sourceAttributes.set(el,originals);
+ }
+}
+function setLanguage(lang){
+ currentLang=lang;
+ try{localStorage.setItem('panicpanicLanguage',lang)}catch{}
+ document.documentElement.lang=LANGS[lang][1];
+ translateTree();
+}
+function openLanguage(){const options=Object.entries(LANGS).map(([id,[name]])=>`<button type="button" class="language-choice ${id===currentLang?'active':''}" data-lang="${id}">${name}</button>`).join('');const findControl=show(`<h2 id="sheetTitle">言語を選ぶ</h2><div class="language-grid">${options}</div><button class="stop" id="languageDone">戻る</button>`);activeCorner.content.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>{setLanguage(b.dataset.lang);close()});findControl('languageDone').onclick=close;translateTree(activeCorner.content)}
+new MutationObserver(records=>{
+ for(const record of records)for(const node of record.addedNodes){
+  if(node.nodeType===Node.TEXT_NODE)translateNode(node);
+  else if(node.nodeType===Node.ELEMENT_NODE)translateTree(node);
+ }
+}).observe(document.body,{subtree:true,childList:true});
+setLanguage(currentLang);
+
+const DB_NAME='hitoiki-local-v1',STORE='media';let db,savedHomeScrollY=0;
+const cover=document.querySelector('main.app');
+const overlayTemplate=document.getElementById('overlay');
+overlayTemplate.remove();
+const corners=new Map();
+let activeCorner=null,viewRequest=0;
+function coverControl(id){
+ return cover.querySelector('#'+id);
+}
+let nextScreenNumber=0;
+function bindScreenControls(corner){
+ const prefix='screen-'+(++nextScreenNumber)+'-';
+ const controls=new Map();
+ for(const element of corner.content.querySelectorAll('[id]')){
+  const name=element.id;
+  if(controls.has(name))throw new Error('Duplicate screen control: '+name);
+  element.id=prefix+name;
+  element.dataset.screenControl=name;
+  controls.set(name,element);
+ }
+ for(const element of corner.content.querySelectorAll('[for],[aria-labelledby],[aria-describedby],[aria-controls]')){
+  for(const attr of ['for','aria-labelledby','aria-describedby','aria-controls']){
+   if(!element.hasAttribute(attr))continue;
+   const names=element.getAttribute(attr).split(/\s+/);
+   element.setAttribute(attr,names.map(name=>controls.get(name)?.id||name).join(' '));
+  }
+ }
+ const title=controls.get('sheetTitle');
+ if(title)corner.panel.setAttribute('aria-labelledby',title.id);
+ else{
+  corner.panel.removeAttribute('aria-labelledby');
+  corner.panel.setAttribute('aria-label',tr('観る'));
+ }
+ return name=>{
+  if(!controls.has(name))throw new Error('Missing screen control: '+name);
+  return controls.get(name);
+ };
+}
+function createCorner(key){
+ const panel=overlayTemplate.cloneNode(true);
+ panel.removeAttribute('id');
+ panel.classList.add('parked');
+ panel.inert=true;
+ const content=panel.querySelector('#sheetContent'),closeButton=panel.querySelector('#closeBtn');
+ content.removeAttribute('id');
+ content.dataset.screenControl='sheetContent';
+ closeButton.removeAttribute('id');
+ const corner={panel,content,closeButton,urls:new Set(),cleanup:null};
+ corners.set(key,corner);
+ closeButton.onclick=close;
+ panel.addEventListener('click',e=>{if(e.target===panel&&activeCorner===corner)close()});
+ document.body.appendChild(panel);
+ return corner;
+}
+function openCorner(key,enter,replace=false){
+ checkCoverStop();
+ cancelCoverStop();
+ if(!activeCorner)savedHomeScrollY=window.scrollY||0;
+ else parkCorner();
+ viewRequest++;
+ const corner=corners.get(key)||createCorner(key);
+ activeCorner=corner;
+ cover.inert=true;
+ corner.panel.inert=false;
+ corner.panel.classList.remove('parked');
+ corner.panel.classList.add('show');
+ if(!replace&&corner.content.hasChildNodes()){
+  corner.resume?.();
+  corner.content.querySelector('button')?.focus();
+  return;
+ }
+ function recover(error){
+  console.error('画面を開けませんでした',error);
+  if(corners.get(key)!==corner)return;
+  resetCorner(corner);
+  corner.panel.remove();
+  corners.delete(key);
+  if(activeCorner===corner)close();
+ }
+ try{Promise.resolve(enter()).catch(recover)}catch(error){recover(error)}
+}
+function parkCorner(){
+ if(!activeCorner)return;
+ activeCorner.panel.inert=true;
+ activeCorner.panel.classList.add('parked');
+ activeCorner=null;
+ cover.inert=false;
+}
+function resetCorner(corner){
+ corner.cleanup?.();
+ corner.cleanup=null;
+ for(const media of corner.content.querySelectorAll('audio,video'))media.pause();
+ corner.content.replaceChildren();
+ for(const url of corner.urls)URL.revokeObjectURL(url);
+ corner.urls.clear();
+}
+// Storage and view lifecycle.
+function openDB(){return new Promise((resolve,reject)=>{const req=indexedDB.open(DB_NAME,1);req.onupgradeneeded=()=>req.result.createObjectStore(STORE);req.onsuccess=()=>{db=req.result;resolve(db)};req.onerror=()=>reject(req.error)})}
+function get(key){return new Promise(resolve=>{if(!db)return resolve(null);const r=db.transaction(STORE,'readonly').objectStore(STORE).get(key);r.onsuccess=()=>resolve(r.result||null);r.onerror=()=>resolve(null)})}
+function put(key,value){return new Promise((resolve,reject)=>{const tx=db.transaction(STORE,'readwrite');tx.objectStore(STORE).put(value,key);tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error)})}
+function del(key){return new Promise(resolve=>{const tx=db.transaction(STORE,'readwrite');tx.objectStore(STORE).delete(key);tx.oncomplete=resolve;tx.onerror=resolve})}
+const COVER_STOP_DELAY=60*60*1000;
+let coverStopTimer=null,coverStopDeadline=null;
+function cancelCoverStop(){
+ clearTimeout(coverStopTimer);
+ coverStopTimer=null;
+ coverStopDeadline=null;
+}
+function stopEverything(){
+ cancelCoverStop();
+ viewRequest++;
+ parkCorner();
+ for(const corner of corners.values()){
+  resetCorner(corner);
+  corner.panel.remove();
+ }
+ corners.clear();
+ if('vibrate'in navigator)navigator.vibrate(0);
+}
+function checkCoverStop(){
+ if(coverStopDeadline===null||activeCorner)return;
+ const remaining=coverStopDeadline-Date.now();
+ if(remaining<=0)stopEverything();
+ else{
+  clearTimeout(coverStopTimer);
+  coverStopTimer=setTimeout(checkCoverStop,remaining);
+ }
+}
+function scheduleCoverStop(){
+ cancelCoverStop();
+ coverStopDeadline=Date.now()+COVER_STOP_DELAY;
+ coverStopTimer=setTimeout(checkCoverStop,COVER_STOP_DELAY);
+}
+document.getElementById('stopEverything').onclick=stopEverything;
+document.addEventListener('visibilitychange',checkCoverStop);
+window.addEventListener('pageshow',checkCoverStop);
+scheduleCoverStop();
+function show(html,full=false){
+ if(!activeCorner)return;
+ viewRequest++;
+ const {panel,content}=activeCorner;
+ resetCorner(activeCorner);
+ panel.classList.remove('game-view','listen-view');
+ const closeBtn=activeCorner.closeButton;
+ content.innerHTML=html;
+ const control=bindScreenControls(activeCorner);
+ const backAction=[...content.querySelectorAll('button')].find(button=>{
+  const label=button.textContent.trim();
+  return label==='閉じる'||label==='戻る'||label.endsWith('へ戻る');
+ });
+ if(backAction){
+  backAction.hidden=true;
+  backAction.classList.add('screen-back-original');
+ }
+ const inlineBack=backAction?.classList.contains('toolbar-back');
+ closeBtn.hidden=Boolean(inlineBack);
+ if(inlineBack)backAction.hidden=false;
+ closeBtn.onclick=backAction?()=>backAction.click():close;
+ panel.classList.toggle('full-view',full);
+ translateTree(panel);
+ (inlineBack?backAction:closeBtn).focus({preventScroll:true});
+ return control;
+}
+function close(){
+ viewRequest++;
+ parkCorner();
+ scheduleCoverStop();
+ requestAnimationFrame(()=>{if(!activeCorner)window.scrollTo({top:savedHomeScrollY,left:0,behavior:'auto'})});
+}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&activeCorner)close()});
+const explain={oil:["油絵を描く","色と道具を選び、白いキャンバスを指でなぞって描きます。"],phone:["一発電話","よく使う電話番号を10件登録できます。"],"listen": ["聴く", "YouTubeの音や端末に登録した曲を再生します。"], "see": ["観る", "写真と動画をスワイプで切り替えます。2秒長押しで登録画面を開きます。"], "feelBall": ["落ち着く動画", "動くボールを観られます。「コース変更」で棒やワープドアを置けます。"], "feelWriting": ["書道で落ち着く", "指で文字を書けます。「設定」で紙の色やお手本を変えられます。"], "youtube": ["えみりんさんのために", "各番組の「◀」で再生し、「■」で停止します。"], "whowatch": ["ふわっち", "ふわっちを開きます。表紙へ戻るにはブラウザーの「戻る」を押します。"], "guide": ["読んでね", "アプリの使い方と注意事項を開きます。"], "language": ["言語", "画面に表示する言語を選べます。"], "stop": ["全停止（60分後自動）", "再生中の音楽・動画とボールを止めます。表紙のまま60分経つと自動でも止まります。"]};
+function help(mode){const [t,d]=explain[mode];const findControl=show(`<h2 id="sheetTitle">${t}</h2><p>${d}</p><button class="stop" id="helpDone">閉じる</button>`);findControl('helpDone').onclick=close}
+document.querySelectorAll('[data-help]').forEach(b=>b.onclick=()=>openCorner('help',()=>help(b.dataset.help),true));coverControl('helpAll').onclick=()=>openCorner('help',openGuide,true);function openGuide(){const findControl=show(`<h2 id="sheetTitle">読んでね</h2><p class="help">この説明は、日本国内での使用を前提としています。</p>
+<h3>アプリの使い方</h3><p>聴く：YouTube動画を選んで再生します。動画名やURLは「YouTube動画を変更」から差し替えられます。「わたし好みの音楽」にはスマホ内の曲を1曲登録できます。<br>左右のスワイプで写真と動画を切り替えます。動画は「▶ 動画を再生」を押します。「観る」を2秒長押しすると登録できます。<br>表紙の「感じる　落ち着く動画」「感じる　書道で落ち着く」から直接開けます。</p>
+<h3>iPhoneでホーム画面にアイコンを作る</h3><ol><li>公開ページをSafariで開きます。</li><li>共有ボタン（四角から上向き矢印）を押します。</li><li>メニューから「ホーム画面に追加」を選び、「追加」を押します。項目が見つからない場合は、共有メニューの「アクションを編集」を確認してください。</li></ol>
+<h3>Androidでホーム画面にアイコンを作る</h3><ol><li>公開ページをChromeで開きます。</li><li>右上の「︙」を押し、「インストールとショートカットを作成」を選びます。</li><li>「ショートカットを作成」または「インストール」を選び、「追加」を押します。端末やChromeの版によって表示名が異なる場合があります。</li></ol>
+<h3>音が出ないとき</h3><p><span>iPhone：公開ページをSafariで開き直して、再生ボタンを押してください。</span><br><span>Android：アプリ内で開いていて音が出ない場合、上部の黒い三つ星（︙）を押し、「オリジナルのブラウザで開く」または「ブラウザで開く」を選び、Chromeなどで開き直してください。表示名やメニュー位置はアプリの版で異なることがあります。</span></p>
+<h3>ふわっちからの戻り方</h3><p>ふわっちは同じタブで開きます。見終わったら、ブラウザの「戻る」矢印でアプリに戻ってください。</p>
+<h3>YouTubeからの戻り方</h3><p>動画はアプリ内で再生されます。画面内の「戻る」でアプリに戻ります。「YouTubeで開く」を選んだ場合は、ブラウザの「戻る」矢印か、端末のアプリ切替画面で元のブラウザに戻ってください。</p>
+<p class="help"><b>ご注意：</b>これは玩具です。医療機器ではなく、診断・治療・診察を行いません。動作、保存、通信、音声再生、表示内容、気分への効果などについて一切保証しません。登録した写真と曲はこの端末のブラウザ内に保存されます。YouTube動画の再生にはインターネット通信が必要です。別の端末やブラウザには登録内容が自動で移りません。</p>
+<button class="primary" id="openResearch">研究資料・出典を読む</button><button class="stop" id="helpDone">閉じる</button>`);findControl('helpDone').onclick=close;findControl('openResearch').onclick=researchPage};
+// Listening.
+const DEFAULT_LISTEN_VIDEOS=[
+ {title:'川のせせらぎ・ひぐらしの鳴き声',url:'https://www.youtube.com/watch?v=uV7M4Gn8IEw'},
+ {title:'爽やかな新緑と癒しBGM - VOL.1（鳥のさえずり・川のせせらぎ）',url:'https://www.youtube.com/watch?v=_o_fD1EgMx8'},
+ {title:'秋の虫の声',url:'https://www.youtube.com/watch?v=CZidcS5cUvc'},
+ {title:'深い眠りへと誘う癒しの波音',url:'https://www.youtube.com/watch?v=V5pJuh4Wspo'}
+];
+async function loadListenVideos(){const saved=await get('listenVideos');if(Array.isArray(saved)&&saved.length===4&&saved.every(v=>v&&typeof v.title==='string'&&typeof v.url==='string'&&parseYouTube(v.url)))return saved;await put('listenVideos',DEFAULT_LISTEN_VIDEOS);return DEFAULT_LISTEN_VIDEOS}
+async function openListen(){
+ const requestId=viewRequest;
+ const videos=await loadListenVideos();
+ if(requestId!==viewRequest)return;
+ const findControl=show(`<h2 id="sheetTitle">聴く</h2><p>聞きたい動画を選んでください。YouTubeの再生マークが出たら押します。</p><div class="youtube-shortcuts"><button id="youtubeHomeOne" type="button">YouTube</button><button id="youtubeHomeTwo" type="button">YouTube</button></div><div class="sound-grid" id="listenVideoGrid"></div><button class="favorite-music-button" id="favoriteMusicBtn">わたし好みの音楽</button><div class="listen-actions"><button class="secondary" id="editListenVideos">YouTube動画を変更</button><button class="stop" id="listenClose">戻る</button></div><p class="help">YouTubeはインターネット通信を使います。自分の曲はこの端末のブラウザ内に1曲保存します。</p>`);activeCorner.panel.classList.add("listen-view");
+ const grid=findControl('listenVideoGrid');
+ videos.forEach((item,index)=>{const b=document.createElement('button');b.type='button';b.className='sound-btn';b.innerHTML=`${escapeHTML(item.title)}<small>YouTubeで再生</small>`;b.onclick=()=>{
+ const existing=corners.get('listenVideo');
+ const replace=existing?.videoUrl!==item.url;
+ openCorner('listenVideo',()=>playYouTube(index),replace);
+ };grid.appendChild(b)});
+ findControl('youtubeHomeOne').onclick=()=>window.location.assign('https://www.youtube.com/');findControl('youtubeHomeTwo').onclick=()=>window.location.assign('https://www.youtube.com/');findControl('favoriteMusicBtn').onclick=()=>openCorner('favoriteMusic',openFavoriteMusic);
+ findControl('editListenVideos').onclick=openYouTube;
+ findControl('listenClose').onclick=close;
+}
+async function openFavoriteMusic(){
+ const requestId=viewRequest;
+ const record=await get('favoriteMusic');
+ if(requestId!==viewRequest)return;
+ if(!record?.blob){registerFavoriteMusic();return}
+ const findControl=show(`<h2 id="sheetTitle">わたし好みの音楽</h2><p>${escapeHTML(record.name||'登録した音楽')}</p><div class="audio-controls" role="group" aria-label="音楽の再生操作"><button class="primary" id="musicToggle" type="button">再生</button><button class="secondary" id="musicRepeat" type="button" aria-pressed="false">リピート：オフ</button><span class="audio-time" id="musicTime">0:00 / --:--</span><input id="musicSeek" type="range" min="0" max="1000" value="0" aria-label="再生位置"></div><audio id="favoriteAudio" preload="metadata" class="audio-engine"></audio><div class="actions"><button class="primary" id="replaceFavoriteMusic">別の曲を登録</button><button class="secondary" id="deleteFavoriteMusic">この曲を削除</button><button class="stop" id="favoriteMusicBack">戻る</button></div>`);
+ const audio=findControl('favoriteAudio'),url=galleryURL(record.blob);audio.src=url;
+ const playButton=findControl('musicToggle'),repeatButton=findControl('musicRepeat'),seek=findControl('musicSeek'),time=findControl('musicTime');
+ const label=key=>currentLang==='ja'?key:(TXT[currentLang]?.[key]||key);let repeatEnabled=false;
+ const clock=value=>{if(!Number.isFinite(value)||value<0)return '--:--';const seconds=Math.floor(value);return `${Math.floor(seconds/60)}:${String(seconds%60).padStart(2,'0')}`};
+ const refresh=()=>{playButton.textContent=label(audio.paused?'再生':'一時停止');repeatButton.textContent=label(repeatEnabled?'リピート：オン':'リピート：オフ');repeatButton.setAttribute('aria-pressed',String(repeatEnabled));const duration=Number.isFinite(audio.duration)?audio.duration:0;seek.value=duration?String(Math.round(audio.currentTime/duration*1000)):'0';time.textContent=`${clock(audio.currentTime)} / ${clock(audio.duration)}`};
+ playButton.onclick=async()=>{if(audio.paused){try{await audio.play()}catch{time.textContent=label('再生できませんでした')}}else audio.pause()};
+ repeatButton.onclick=()=>{repeatEnabled=!repeatEnabled;audio.loop=repeatEnabled;refresh()};
+ seek.oninput=()=>{if(Number.isFinite(audio.duration)&&audio.duration>0)audio.currentTime=audio.duration*(Number(seek.value)/1000)};
+ ['play','pause','ended','timeupdate','loadedmetadata','durationchange'].forEach(event=>audio.addEventListener(event,refresh));
+ refresh();
+ findControl('replaceFavoriteMusic').onclick=registerFavoriteMusic;
+ findControl('deleteFavoriteMusic').onclick=async()=>{if(!confirm(tr('登録した曲を削除しますか？')))return;const requestId=viewRequest;await del('favoriteMusic');if(requestId===viewRequest)registerFavoriteMusic()};
+ findControl('favoriteMusicBack').onclick=()=>openCorner('listen',openListen);
+}
+function registerFavoriteMusic(){
+ const findControl=show(`<h2 id="sheetTitle">わたし好みの音楽</h2><p>この端末にある音楽を1曲選んでください。</p><div class="file-row"><label for="favoriteMusicFile">音楽ファイルを選ぶ</label><input id="favoriteMusicFile" type="file" accept="audio/*"><small>選んだ曲はこの端末のブラウザ内に保存されます。</small><div class="status" id="favoriteMusicStatus"></div></div><button class="stop" id="favoriteMusicBack">戻る</button>`);
+ findControl('favoriteMusicBack').onclick=()=>openCorner('listen',openListen);
+ findControl('favoriteMusicFile').onchange=async e=>{const file=e.target.files?.[0];if(!file)return;const status=findControl('favoriteMusicStatus');status.textContent='曲を保存しています…';try{const requestId=viewRequest;await put('favoriteMusic',{blob:file,name:file.name});if(requestId===viewRequest)openFavoriteMusic()}catch{status.textContent='保存できませんでした。空き容量を確認してください。'}};
+}
+// Photos.
+const MEDIA_LIMIT=30;
+async function loadPhotos(){return (await get('photos'))||[]}
+function updateGalleryItems(transform){
+ return new Promise((resolve,reject)=>{
+  const tx=db.transaction(STORE,'readwrite'),store=tx.objectStore(STORE);
+  const request=store.get('photos');
+  let items;
+  request.onsuccess=()=>{
+   items=transform(request.result||[]);
+   store.put(items,'photos');
+  };
+  tx.oncomplete=()=>resolve(items);
+  tx.onabort=()=>reject(tx.error);
+ });
+}
+function galleryURL(blob,corner=activeCorner){
+ const url=URL.createObjectURL(blob);
+ corner.urls.add(url);
+ return url;
+}
+function makeVideoPreview(blob){
+ return new Promise(resolve=>{
+  const video=document.createElement('video'),url=URL.createObjectURL(blob);
+  const timeout=setTimeout(()=>finish(null),5000);
+  function finish(preview){
+   clearTimeout(timeout);
+   video.onloadedmetadata=video.onloadeddata=video.onseeked=video.onerror=null;
+   video.removeAttribute('src');
+   video.load();
+   URL.revokeObjectURL(url);
+   resolve(preview);
+  }
+  function capture(){
+   if(video.readyState<2||!video.videoWidth)return;
+   try{
+    const canvas=document.createElement('canvas');
+    const scale=Math.min(1,480/Math.max(video.videoWidth,video.videoHeight));
+    canvas.width=Math.max(1,Math.round(video.videoWidth*scale));
+    canvas.height=Math.max(1,Math.round(video.videoHeight*scale));
+    canvas.getContext('2d').drawImage(video,0,0,canvas.width,canvas.height);
+    finish(canvas.toDataURL('image/jpeg',.82));
+   }catch{finish(null)}
+  }
+  video.preload='auto';
+  video.muted=true;
+  video.playsInline=true;
+  video.onloadedmetadata=()=>{
+   const target=video.duration<=1?video.duration/2:1;
+   if(Number.isFinite(target)&&target>0){
+    video.currentTime=target;
+    video.onseeked=capture;
+   }else video.onloadeddata=capture;
+  };
+  video.onerror=()=>finish(null);
+  video.src=url;
+ });
+}
+async function registerPhotos(){
+ const requestId=viewRequest;
+ const existing=await loadPhotos();
+ if(requestId!==viewRequest)return;
+ const findControl=show(`<h2 id="sheetTitle">写真・動画を登録</h2><p>写真とMP4動画を合わせて最大30件。不要な項目は×で削除できます。</p><div class="photo-count" id="photoCount">${existing.length} / 30</div><div class="photo-list" id="photoList"></div><div class="file-row"><label for="photosFile">写真・動画を追加</label><input id="photosFile" type="file" accept="image/*,video/mp4,.mp4" multiple><small>選んだ写真と動画は、この端末のブラウザー内に保存します。</small><div class="status" id="uploadStatus" role="status"></div></div><button class="stop" id="photosDone">戻る</button>`);
+ const list=findControl('photoList'),input=findControl('photosFile');
+ const status=findControl('uploadStatus');
+ for(const [index,entry] of existing.entries()){
+  const item=document.createElement('div');
+  item.className='photo-item';
+  const thumbnail=entry.kind==='video'?entry.preview:galleryURL(entry.blob);
+  const open=document.createElement('a');
+  open.className='gallery-thumbnail';
+  open.href='#';
+  open.setAttribute('aria-label',`${tr('観る')} ${index+1}`);
+  open.onclick=e=>{e.preventDefault();if(!input.disabled)showGallery(index)};
+  if(thumbnail){
+   const img=document.createElement('img');
+   img.src=thumbnail;
+   img.alt='';
+   open.appendChild(img);
+  }
+  if(entry.kind==='video'){
+   const badge=document.createElement('span');
+   badge.className='gallery-video-badge';
+   badge.textContent='▶';
+   open.appendChild(badge);
+  }
+  const remove=document.createElement('button');
+  remove.type='button';
+  remove.textContent='×';
+  remove.setAttribute('aria-label',`${tr('削除')} ${index+1}`);
+  remove.onclick=async()=>{
+   if(input.disabled)return;
+   input.disabled=true;
+   try{
+    await updateGalleryItems(items=>items.filter((candidate,i)=>entry.id?candidate.id!==entry.id:
+     i!==index||candidate.name!==entry.name||candidate.blob.size!==entry.blob.size));
+    if(list.isConnected&&activeCorner?.content.contains(list))registerPhotos();
+   }catch{
+    input.disabled=false;
+    status.textContent='保存できませんでした。もう一度お試しください';
+   }
+  };
+  item.append(open,remove);
+  list.appendChild(item);
+ }
+ findControl('photosDone').onclick=()=>showGallery();
+ input.onchange=async()=>{
+  const selected=[...input.files];
+  if(!selected.length)return;
+  input.disabled=true;
+  status.textContent='読み込み中…';
+  try{
+   const additions=[];
+   for(const file of selected){
+    if(!input.isConnected)return;
+    if(additions.length>=MEDIA_LIMIT-existing.length)break;
+    const isVideo=file.type==='video/mp4'||/\.mp4$/i.test(file.name);
+    const isImage=file.type.startsWith('image/')||(!file.type&&/\.(jpe?g|png|gif|webp|avif|bmp|heic|heif)$/i.test(file.name));
+    if(!isVideo&&!isImage)continue;
+    const preview=isVideo?await makeVideoPreview(file):null;
+    additions.push({id:crypto.randomUUID?.()||Math.random().toString(36).slice(2),blob:file,name:file.name,kind:isVideo?'video':'image',preview});
+   }
+   if(!input.isConnected)return;
+   await updateGalleryItems(items=>items.concat(additions.slice(0,Math.max(0,MEDIA_LIMIT-items.length))));
+   if(input.isConnected&&activeCorner?.content.contains(input))await registerPhotos();
+  }catch{
+   status.textContent='保存できませんでした。空き容量を確認してください。';
+   input.value='';
+   input.disabled=false;
+  }
+ };
+}
+function playGalleryVideo(entry,index){
+ const findControl=show(`<h2 id="sheetTitle">動画を再生</h2><video class="gallery-video" id="galleryVideo" controls playsinline preload="metadata"></video><p class="status" id="galleryVideoStatus" role="status"></p><button class="stop" id="galleryVideoBack">戻る</button>`);
+ const video=findControl('galleryVideo');
+ video.onerror=()=>{findControl('galleryVideoStatus').textContent='動画を再生できませんでした。'};
+ if(entry.preview)video.poster=entry.preview;
+ video.src=galleryURL(entry.blob);
+ findControl('galleryVideoBack').onclick=()=>showGallery(index);
+}
+async function showGallery(initialIndex=0){
+ const requestId=viewRequest;
+ const photos=await loadPhotos();
+ if(requestId!==viewRequest)return;
+ if(!photos.length){const findControl=show(`<h2 id="sheetTitle" style="color:#394b49;padding:24px 20px">観る</h2><div class="photo-empty" style="padding:20px;color:#394b49;text-align:center"><p>写真・動画はまだ登録されていません。</p><button class="primary" id="addFirst">写真・動画を登録</button><button class="secondary" id="exitEmpty" style="margin-left:8px">戻る</button></div>`,true);findControl('addFirst').onclick=registerPhotos;findControl('exitEmpty').onclick=close;return}
+ let index=Math.max(0,Math.min(initialIndex,photos.length-1)),auto=false,prepared=0,animating=false,photoScale=1,panX=0,panY=0,gesture=null,lastPhotoTap=null,pinchInProgress=false;
+ const pointers=new Map();
+ const findControl=show(`<div class="gallery full-gallery" id="gallery"><img class="slide-img" id="slideA" alt="登録写真"><img class="slide-img" id="slideB" alt="次の写真" style="visibility:hidden"><div class="photo-count gallery-position" id="galleryCount" style="position:absolute;left:50%;bottom:calc(70px + env(safe-area-inset-bottom));top:auto;transform:translateX(-50%);padding:4px 9px;border-radius:999px;background:#18131b99;color:#fff;z-index:3;font-size:11px;pointer-events:none"></div><button class="photo-back" id="photoBack" type="button">戻る</button><button class="gallery-play" id="playGallery" type="button" hidden>▶ 動画を再生</button></div><div class="full-photo-bar"><button id="autoBtn">10秒切替：オフ</button><button id="addMore">写真・動画を登録・編集</button></div>`,true);
+ let current=findControl('slideA'),next=findControl('slideB');
+ const count=findControl('galleryCount'),stage=findControl('gallery');
+ const corner=activeCorner;
+ let photoTimer=null;
+ corner.cleanup=()=>clearInterval(photoTimer);
+ const playButton=findControl('playGallery');
+ playButton.onclick=()=>playGalleryVideo(photos[index],index);
+ function setPhoto(el,i){
+  if(el.dataset.url){URL.revokeObjectURL(el.dataset.url);corner.urls.delete(el.dataset.url);delete el.dataset.url}
+  const entry=photos[i];
+  if(entry.kind==='video'){
+   if(entry.preview)el.src=entry.preview;
+   else el.removeAttribute('src');
+  }else{
+   const url=galleryURL(entry.blob,corner);
+   el.dataset.url=url;
+   el.src=url;
+  }
+ }
+ function updateCaption(){
+  count.textContent=`${index+1} / ${photos.length}`;
+  playButton.hidden=photos[index].kind!=='video';
+ }
+ function resetZoom(){photoScale=1;panX=0;panY=0;current.style.scale='1';current.style.translate='0px 0px'}
+ function applyZoom(){const box=stage.getBoundingClientRect(),ratio=current.naturalWidth&&current.naturalHeight?current.naturalWidth/current.naturalHeight:box.width/box.height,fitW=Math.min(box.width,box.height*ratio),fitH=Math.min(box.height,box.width/ratio),maxX=fitW*(photoScale-1)/2,maxY=fitH*(photoScale-1)/2;panX=Math.max(-maxX,Math.min(maxX,panX));panY=Math.max(-maxY,Math.min(maxY,panY));current.style.scale=String(photoScale);current.style.translate=`${panX}px ${panY}px`}
+ function stageWidth(){return stage.clientWidth}
+ function prep(dir){if(prepared!==dir){next.style.scale='1';next.style.translate='0px 0px';setPhoto(next,(index+dir+photos.length)%photos.length);prepared=dir}next.style.visibility='visible'}
+ setPhoto(current,index);updateCaption();
+ function slide(dir){if(animating)return;lastPhotoTap=null;animating=true;resetZoom();prep(dir);const w=stageWidth(),out=dir>0?-w:w;current.style.transition='transform .24s ease';next.style.transition='transform .24s ease';current.style.transform=`translateX(${out}px)`;next.style.transform='translateX(0px)';setTimeout(()=>{index=(index+dir+photos.length)%photos.length;const old=current;current=next;next=old;current.style.transition='none';current.style.transform='translateX(0px)';current.style.scale='1';current.style.translate='0px 0px';current.style.visibility='visible';next.style.transition='none';next.style.visibility='hidden';next.style.transform=`translateX(${dir>0?w:-w}px)`;next.style.scale='1';next.style.translate='0px 0px';prepared=0;updateCaption();animating=false},270)}
+ function snapBack(){if(animating)return;current.style.transition='transform .2s ease';next.style.transition='transform .2s ease';current.style.transform='translateX(0px)';next.style.transform=`translateX(${prepared>0?stageWidth():-stageWidth()}px)`;setTimeout(()=>{next.style.visibility='hidden';current.style.transition='none';next.style.transition='none';prepared=0},220)}
+ findControl('addMore').onclick=registerPhotos;findControl('photoBack').onclick=close;
+ findControl('autoBtn').onclick=e=>{auto=!auto;e.currentTarget.textContent=auto?'10秒切替：オン':'10秒切替：オフ';if(photoTimer)clearInterval(photoTimer);photoTimer=auto?setInterval(()=>slide(1),10000):null};
+ function drawSwipePreview(dx){const dir=dx<0?1:-1;prep(dir);const width=stageWidth();current.style.transform=`translateX(${dx}px)`;next.style.transform=`translateX(${(dir>0?width:-width)+dx}px)`}
+ stage.addEventListener('pointerdown',e=>{
+  if(animating||e.target.closest('button'))return;
+  stage.setPointerCapture(e.pointerId);
+  pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});
+  if(pointers.size>=2){
+   lastPhotoTap=null;pinchInProgress=true;
+   const points=[...pointers.values()],dx=points[0].x-points[1].x,dy=points[0].y-points[1].y;
+   gesture={type:'pinch',distance:Math.max(1,Math.hypot(dx,dy)),scale:photoScale,panX,panY,centerX:(points[0].x+points[1].x)/2,centerY:(points[0].y+points[1].y)/2};
+   return;
+  }
+  gesture={type:photoScale>1.01?'zoom-pan':'swipe',x:e.clientX,y:e.clientY,dx:0,dy:0,panX,panY};
+  current.style.transition='none';next.style.transition='none';
+ });
+ stage.addEventListener('pointermove',e=>{
+  if(!pointers.has(e.pointerId)||!gesture)return;
+  e.preventDefault();
+  pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});
+  if(pointers.size>=2&&gesture.type==='pinch'){
+   const points=[...pointers.values()],dx=points[0].x-points[1].x,dy=points[0].y-points[1].y;
+   const distance=Math.max(1,Math.hypot(dx,dy)),centerX=(points[0].x+points[1].x)/2,centerY=(points[0].y+points[1].y)/2;
+   photoScale=Math.max(1,Math.min(4,gesture.scale*distance/gesture.distance));
+   panX=gesture.panX+centerX-gesture.centerX;panY=gesture.panY+centerY-gesture.centerY;
+   if(photoScale===1){panX=0;panY=0}
+   applyZoom();return;
+  }
+  const point=pointers.get(e.pointerId);
+  if(gesture.type==='zoom-pan'){
+   const dx=point.x-gesture.x,dy=point.y-gesture.y;
+   if(Math.hypot(dx,dy)<8)return;
+   gesture.dx=dx;gesture.dy=dy;
+   if(Math.abs(dx)>14&&Math.abs(dx)>Math.abs(dy)*1.2){
+    resetZoom();
+    gesture={type:'swipe',x:gesture.x,y:gesture.y,dx,dy};
+    drawSwipePreview(dx);
+    return;
+   }
+   panX=gesture.panX+dx;panY=gesture.panY+dy;applyZoom();
+   return;
+  }
+  if(gesture.type==='swipe'){
+   gesture.dx=point.x-gesture.x;gesture.dy=point.y-gesture.y;
+   if(Math.abs(gesture.dx)>=3)drawSwipePreview(gesture.dx);
+  }
+ });
+ function pointerEnd(e,cancelled=false){
+  if(!pointers.has(e.pointerId))return;
+  const ended=gesture;pointers.delete(e.pointerId);
+  if(pointers.size){
+   const [,point]=pointers.entries().next().value;
+   gesture={type:photoScale>1.01?'zoom-pan':'swipe',x:point.x,y:point.y,dx:0,dy:0,panX,panY};
+   return;
+  }
+  const didPinch=pinchInProgress;pinchInProgress=false;
+  gesture=null;
+  if(!ended||ended.type==='pinch')return;
+  if(cancelled){snapBack();return;}
+  const dx=ended.dx||0,dy=ended.dy||0,width=stageWidth();
+  if(didPinch&&!(ended.type==='swipe'&&Math.abs(dx)>Math.max(45,width*.18)))return;
+  if(ended.type==='zoom-pan'&&(Math.abs(dx)>=18||Math.abs(dy)>=18))return;
+  if(Math.abs(dx)>Math.max(45,width*.18))slide(dx<0?1:-1);
+  else if(Math.abs(dx)<18&&Math.abs(dy)<18){
+   const now=performance.now(),tap={time:now,x:ended.x,y:ended.y};
+   if(lastPhotoTap&&now-lastPhotoTap.time<330&&Math.hypot(tap.x-lastPhotoTap.x,tap.y-lastPhotoTap.y)<36){if(photoScale>1.01)resetZoom();lastPhotoTap=null}
+   else lastPhotoTap=tap;
+  }
+  else snapBack();
+ }
+ stage.addEventListener('pointerup',e=>pointerEnd(e));stage.addEventListener('pointercancel',e=>pointerEnd(e,true));
+}
+const FEATURED_PROGRAMS=[
+ {id:'kh_NYYDH8uA',title:'パニック障害を乗り越えました'},
+ {id:'a391NFrpbXQ',title:'【パニック克服法】千人から感謝の声'},
+];
+const FEATURED_PROGRAM_LIMIT=10;
+function playFeaturedYouTube(){
+ const findControl=show(`<h2 id="sheetTitle">パニックを克服した人意外といました。</h2>
+ <div class="featured-programs" id="featuredPrograms"></div>`);
+ const panel=activeCorner.panel;
+ panel.classList.add('listen-view');
+ const list=findControl('featuredPrograms');
+ let stopPlaying=null;
+ for(const program of FEATURED_PROGRAMS.slice(0,FEATURED_PROGRAM_LIMIT)){
+  const card=document.createElement('article');
+  card.className='featured-program';
+  const title=document.createElement('h3');
+  title.textContent=program.title;
+  title.setAttribute('data-user-content','');
+  const controls=document.createElement('div');
+  controls.className='featured-controls';
+  const start=document.createElement('button');
+  start.type='button';
+  start.textContent='◀';
+  start.setAttribute('aria-label','再生');
+  const stop=document.createElement('button');
+  stop.type='button';
+  stop.textContent='■';
+  stop.setAttribute('aria-label','番組を停止');
+  stop.disabled=true;
+  controls.append(start,stop);
+  const frame=document.createElement('div');
+  frame.className='featured-frame';
+  const image=document.createElement('img');
+  image.src='https://i.ytimg.com/vi/'+program.id+'/hqdefault.jpg';
+  image.loading='lazy';
+  image.alt='';
+  image.onerror=()=>image.remove();
+  frame.append(image);
+  card.append(title,controls,frame);
+  list.appendChild(card);
+  stop.onclick=()=>{
+   if(stopPlaying!==stop.onclick)return;
+   frame.replaceChildren(image);
+   frame.classList.remove('is-playing');
+   stop.disabled=true;
+   stopPlaying=null;
+  };
+  start.onclick=()=>{
+   if(stopPlaying===stop.onclick)return;
+   if(stopPlaying)stopPlaying();
+   const video=document.createElement('iframe');
+   video.className='yt-player';
+   video.title=program.title;
+   video.allow='autoplay; encrypted-media; picture-in-picture';
+   video.allowFullscreen=true;
+   video.referrerPolicy='strict-origin-when-cross-origin';
+   video.src='https://www.youtube-nocookie.com/embed/'+program.id+'?autoplay=1&playsinline=1';
+   frame.replaceChildren(video);
+   frame.classList.add('is-playing');
+   stop.disabled=false;
+   stopPlaying=stop.onclick;
+  };
+ }
+ translateTree(list);
+}
+function openOneTapPhone(){
+ const findControl=show(`<h2 id="sheetTitle">一発電話</h2>
+ <p class="phone-help">右端まで滑らせて離すと電話アプリが開きます。登録・編集はスイッチをタップします。</p>
+ <p class="phone-help">登録内容はこのブラウザーに保存されます。</p>
+ <div class="phone-contacts" id="phoneContacts"></div><p role="status" id="phoneStatus"></p>`);
+ const key='emirelaxPhoneContacts';
+ const list=findControl('phoneContacts'),status=findControl('phoneStatus');
+ const validNumber=/^\+?\d{1,20}$/;
+ let saved=[];
+ try{
+  const data=JSON.parse(localStorage.getItem(key)||'[]');
+  if(Array.isArray(data))saved=data;
+ }catch{}
+ const contacts=Array.from({length:10},(_,i)=>({
+  name:typeof saved[i]?.name==='string'?saved[i].name:'',
+  number:validNumber.test(saved[i]?.number||'')?String(saved[i].number):''
+ }));
+ contacts.forEach((contact,i)=>{
+  const row=document.createElement('div');
+  row.className='phone-row';
+  {
+   const edge=document.createElement('span');
+   edge.className='phone-edge';
+   edge.textContent='電話 →';
+   edge.setAttribute('aria-hidden','true');
+   row.appendChild(edge);
+  }
+  const slider=document.createElement('button');
+  slider.type='button';
+  slider.className='phone-slider';
+  const name=document.createElement('strong'),number=document.createElement('span');
+  slider.append(name,number);
+  row.appendChild(slider);
+  list.appendChild(row);
+  function updateLabel(){
+   name.textContent=contact.name||'連絡先 '+(i+1);
+   number.textContent=contact.number||'未登録';
+   slider.setAttribute('aria-label',name.textContent+' '+number.textContent+'。押すと登録・編集、右矢印で電話');
+  }
+  function edit(){
+   const newName=prompt('名前を入力',contact.name);
+   if(newName===null)return;
+   const newNumber=prompt('電話番号を入力（空欄で消去）',contact.number);
+   if(newNumber===null)return;
+   const clean=newNumber.trim().normalize('NFKC').replace(/[\s()-]/g,'');
+   if(clean&&!validNumber.test(clean)){
+    status.textContent='電話番号を確認してください。';
+    return;
+   }
+   const entry={name:newName.trim().slice(0,40),number:clean};
+   try{localStorage.setItem(key,JSON.stringify(contacts.map((value,k)=>k===i?entry:value)))}
+   catch{status.textContent='保存できませんでした。';return}
+   Object.assign(contact,entry);
+   status.textContent='保存しました。';
+   updateLabel();
+   slider.focus();
+  }
+  function dial(){
+   if(contact.number)window.location.assign('tel:'+contact.number);
+   else edit();
+  }
+  let gesture=null,ignoreClick=false;
+  function reset(){
+   gesture=null;
+   slider.classList.remove('dragging');
+   slider.style.transform='';
+  }
+  slider.onpointerdown=event=>{
+   if(event.button!==0||gesture)return;
+   ignoreClick=false;
+   gesture={id:event.pointerId,x:event.clientX,y:event.clientY,travel:Math.max(0,row.clientWidth-slider.offsetWidth-10)};
+   slider.classList.add('dragging');
+   slider.setPointerCapture(event.pointerId);
+  };
+  slider.onpointermove=event=>{
+   if(gesture?.id!==event.pointerId)return;
+   const dx=event.clientX-gesture.x;
+   slider.style.transform='translateX('+Math.max(0,Math.min(gesture.travel,dx))+'px)';
+  };
+  slider.onpointerup=event=>{
+   if(gesture?.id!==event.pointerId)return;
+   const dx=event.clientX-gesture.x,dy=event.clientY-gesture.y,travel=gesture.travel;
+   ignoreClick=Math.hypot(dx,dy)>8;
+   reset();
+   if(travel>0&&dx>=Math.max(24,travel-3)&&dx>Math.abs(dy)*1.4)dial();
+  };
+  slider.onpointercancel=slider.onlostpointercapture=event=>{
+   if(gesture?.id===event.pointerId){ignoreClick=true;reset()}
+  };
+  slider.onclick=event=>{
+   if(ignoreClick&&event.detail!==0){ignoreClick=false;return}
+   edit();
+  };
+  slider.onkeydown=event=>{
+   if(event.repeat)return;
+   if(event.key==='ArrowRight'){
+    event.preventDefault();
+    dial();
+   }
+  };
+  updateLabel();
+ });
+}
+function generateOilSample(theme,count,colors,width,height,random=Math.random){
+ const strokes=[];
+ const between=(lo,hi)=>lo+(hi-lo)*random();
+ const pick=items=>items[Math.floor(random()*items.length)];
+ const mirror=random()<.5;
+ const cx=between(.32,.68),cy=between(.30,.53),phase=between(0,6.28);
+ function add(color,tool,points){
+  if(strokes.length>=count)return;
+  strokes.push({color:colors[color][1],tool,points:points.map(([x,y])=>({
+   x:(mirror?1-x:x)*width,y:y*height
+  }))});
+ }
+ function ellipse(x,y,rx,ry,turn=0){
+  return Array.from({length:33},(_,i)=>{
+   const t=2*Math.PI*i/32,u=rx*Math.cos(t),v=ry*Math.sin(t);
+   return [x+u*Math.cos(turn)-v*Math.sin(turn),y+u*Math.sin(turn)+v*Math.cos(turn)];
+  });
+ }
+ const sun=pick([0,1]),cool=pick([2,3]),horizon=between(.46,.68);
+ const peaks=Array.from({length:7},(_,i)=>[.06+i*.147,horizon-between(.04,.32)]);
+ const petals=5+Math.floor(between(0,5)),blooms=[];
+ const slope=between(.12,.3),vanish=between(.34,.67),moon=between(.09,.15);
+ const accent=pick([0,1,2,3]);
+ for(let i=0;i<count;i++){
+  switch(theme){
+   case 0: {
+    if(i===0)add(sun,2,ellipse(cx,.22,moon,moon*.7));
+    else if(i<4)add(i===1?cool:pick([2,3,5]),i===1?2:1,peaks.map(([x,y])=>[x,y+(i-1)*.09]));
+    else{
+     const x=between(.02,.91),y=between(horizon,.98);
+     add(pick([cool,2,4,sun]),pick([0,1]),[[x,y],[Math.min(.98,x+between(.025,.16)),y+between(-.012,.012)]]);
+    }
+    break;
+   }
+   case 1: {
+    const bloom=Math.floor(i/(petals+2));
+    if(!blooms[bloom])blooms[bloom]=bloom===0?[cx,cy,between(.07,.13),sun]:[between(.16,.84),between(.17,.70),between(.033,.078),pick([0,1,2])];
+    const [x,y,r,hue]=blooms[bloom],part=i%(petals+2);
+    if(part===0)add(3,1,[[.5,.96],[(x+.5)/2,y+.2],[x,y]]);
+    else if(part===1)add(hue===1?0:1,1,ellipse(x,y,r*.27,r*.23));
+    else{
+     const t=phase+2*Math.PI*(part-2)/petals;
+     add(hue,pick([1,2]),ellipse(x+r*Math.cos(t),y+r*.8*Math.sin(t),r*.65,r*.28,t));
+    }
+    break;
+   }
+   case 2: {
+    const t=phase+i*2.39996,r=between(.055,.18);
+    const x=cx+Math.cos(t)*Math.min(.31,.025*i),y=.5+Math.sin(t)*Math.min(.31,.025*i);
+    const corners=3+(i%5);
+    add(pick([accent,1,2,3,5]),i%3,Array.from({length:corners+1},(_,j)=>{
+     const a=t+j*2*Math.PI/corners;
+     return [x+r*Math.cos(a),y+r*Math.sin(a)];
+    }));
+    break;
+   }
+   case 3: {
+    if(i===0)add(2,2,[[.02,horizon],[.98,horizon]]);
+    else if(i===1)add(1,1,ellipse(cx,.22,.12,.075));
+    else if(i<5)add(5,1,[[vanish+(i-2)*.025,horizon],[.10+(i-2)*.39,.96]]);
+    else {
+     const y=between(horizon+.03,.96),x=between(.05,.88);
+     const rise=(y-horizon)*slope;
+     add(pick([0,3,5,1]),pick([0,1]),[[x,y],[x,y-rise],[x+.04,y-rise],[x+.04,y]]);
+    }
+    break;
+   }
+   case 4: {
+    if(i===0)add(5,1,[[.11,.76],[.24,.80],[.83,.80],[.91,.72]]);
+    else if(i<5)add(pick([0,1,3]),2,ellipse(cx+(i-2.5)*.15,cy+between(.03,.22),between(.07,.13),between(.065,.12)));
+    else{
+     const x=between(.13,.87),y=between(.79,.96);
+     add(pick([2,3,4,5]),0,[[x,y],[x+between(.025,.08),y-.025]]);
+    }
+    break;
+   }
+   default: {
+    const band=i%5,offset=between(-.12,.12);
+    const y=.19+band*.14+offset;
+    add(pick([accent,2,3,4,5]),pick([0,1,2]),Array.from({length:14},(_,j)=>{
+     const x=.03+j*.94/13;
+     return [x,y+Math.sin(j*.45+phase+i*.22)*between(.022,.09)];
+    }));
+   }
+  }
+ }
+ return strokes;
+}
+function openOilPainting(){
+ const colors=[['赤','#e60012'],['黄','#ffdf00'],['青','#0055ff'],['緑','#008d36'],['白','#ffffff'],['黒','#000000']];
+ const tools=[['細筆',4],['平筆',15],['パレットナイフ',30]];
+ const findControl=show(`<h2 id="sheetTitle" hidden>油絵を描く</h2>
+ <div class="oil-palette" id="oilPalette" role="group" aria-label="色"></div>
+ <div class="oil-tools" id="oilTools" role="group" aria-label="描く道具"></div>
+ <div class="oil-actions">
+ <button id="oilBlank" type="button">白一色</button>
+ <button id="oilCircle" type="button" aria-pressed="false">円</button>
+ <button id="oilSample" type="button">見本</button>
+ <button id="oilUndo" type="button" disabled>元に戻す</button>
+ <button id="oilWave" type="button" aria-pressed="false">波</button>
+ <button id="oilRotate" type="button" aria-pressed="false">回転</button>
+ <button id="oilImage" type="button" aria-expanded="false" aria-controls="oilOptions">イメージ</button>
+ <button id="oilShare" type="button">LINEに送る</button>
+ </div>
+ <div class="oil-image-options" id="oilOptions" hidden><label for="oilStyle">加工</label><select id="oilStyle">
+ <option value="original">元の絵</option><option value="oil">油絵風</option><option value="pastel">パステル風</option><option value="japanese">日本画風</option><option value="blur">ピンボケ</option>
+ </select></div><p id="oilStatus" class="oil-status" role="status"></p>
+ <div class="oil-paper"><canvas id="oilCanvas" aria-label="白いキャンバス"></canvas></div>`);
+ const panel=activeCorner.panel;
+ panel.classList.add('listen-view','oil-view');
+ const corner=activeCorner;
+
+ const canvas=findControl('oilCanvas'),undo=findControl('oilUndo');
+ const display=canvas.getContext('2d');
+ const art=document.createElement('canvas');
+ const ctx=art.getContext('2d');
+ const rect=canvas.getBoundingClientRect();
+ canvas.width=Math.max(1,Math.round((rect.width||canvas.clientWidth)*1.5));
+ canvas.height=Math.max(1,Math.round((rect.height||canvas.clientHeight)*1.5));
+ art.width=canvas.width;
+ art.height=canvas.height;
+ let strokes=[],beforeReset=null,sampleStrokes=null,lastTheme=-1,circleMode=false;
+ let wave=false,rotate=false,started=0,frame=0;
+ const circleButton=findControl('oilCircle');
+ const waveButton=findControl('oilWave'),rotateButton=findControl('oilRotate');
+ const style=findControl('oilStyle'),imageButton=findControl('oilImage'),options=findControl('oilOptions');
+ const status=findControl('oilStatus');
+ const filters={original:'none',oil:'saturate(1.55) contrast(1.18)',pastel:'saturate(.55) contrast(.72) brightness(1.25)',japanese:'sepia(.43) saturate(.72) contrast(1.12)',blur:'blur(4px)'};
+ function geometry(now){
+  const angle=rotate?(now-started)*Math.PI/2000:0;
+  const c=Math.abs(Math.cos(angle)),d=Math.abs(Math.sin(angle));
+  const scale=rotate?Math.min(canvas.width/(canvas.width*c+canvas.height*d),canvas.height/(canvas.width*d+canvas.height*c)):1;
+  return {angle,scale};
+ }
+ function waveOffset(y,now){return wave?Math.sin(y/20-now/390)*8:0}
+ function render(now){
+  const {width:w,height:h}=canvas,{angle,scale}=geometry(now);
+  display.save();
+  display.fillStyle='#fff';
+  display.fillRect(0,0,w,h);
+  display.translate(w/2,h/2);
+  display.rotate(angle);
+  display.scale(scale,scale);
+  display.translate(-w/2,-h/2);
+  display.filter=filters[style.value]||'none';
+  if(wave){
+   for(let y=0;y<h;y+=6){
+    const size=Math.min(6,h-y);
+    display.drawImage(art,0,y,w,size,waveOffset(y,now),y,w,size);
+   }
+  }else display.drawImage(art,0,0);
+  if(gesture?.circle&&gesture.radius>0){
+   display.filter='none';
+   display.strokeStyle=gesture.stroke.color;
+   display.lineWidth=tools[gesture.stroke.tool][1]*1.5;
+   if(gesture.stroke.color==='#ffffff'){display.shadowColor='#57675f';display.shadowBlur=3}
+   const points=circlePoints(gesture.center,gesture.radius);
+   display.beginPath();
+   points.forEach(({x,y},i)=>{
+    display[i?'lineTo':'moveTo'](x+waveOffset(y,now),y);
+   });
+   display.stroke();
+  }
+  display.restore();
+ }
+ function refresh(){
+  cancelAnimationFrame(frame);
+  frame=0;
+  if(panel.classList.contains('parked'))return;
+  render(performance.now());
+  if(wave||rotate)frame=requestAnimationFrame(refresh);
+ }
+ const reopen=()=>refresh();
+ corner.resume=reopen;
+ corner.cleanup=()=>{
+  cancelAnimationFrame(frame);
+  delete corner.resume;
+  panel.classList.remove('oil-view');
+ };
+
+ let color=0,tool=0,gesture=null;
+ function setChoices(container,options,select,swatches){
+  options.forEach(([label,value],index)=>{
+   const button=document.createElement('button');
+   button.type='button';
+   button.textContent=label;
+   if(swatches)button.style.setProperty('--oil-color',value);
+   button.setAttribute('aria-pressed',String(index===0));
+   button.onclick=()=>{
+    select(index);
+    for(const child of container.children)child.setAttribute('aria-pressed',String(child===button));
+   };
+   container.appendChild(button);
+  });
+ }
+ setChoices(findControl('oilPalette'),colors,index=>{color=index},true);
+ setChoices(findControl('oilTools'),tools,index=>{tool=index},false);
+ function canvasPosition(event){
+  const bounds=canvas.getBoundingClientRect();
+  const width=bounds.width||canvas.clientWidth,height=bounds.height||canvas.clientHeight;
+  const zoom=Math.min(width/canvas.width,height/canvas.height);
+  return {x:(event.clientX-bounds.left-width/2)/zoom,y:(event.clientY-bounds.top-height/2)/zoom};
+ }
+ function point(event){
+  const now=performance.now(),{angle,scale}=geometry(now);
+  const {x,y}=canvasPosition(event);
+  const localY=(y*Math.cos(angle)-x*Math.sin(angle))/scale+canvas.height/2;
+  return {x:(x*Math.cos(angle)+y*Math.sin(angle))/scale+canvas.width/2-waveOffset(localY,now),y:localY};
+ }
+ function segment(stroke,a,b){
+  const width=tools[stroke.tool][1]*1.5;
+  ctx.fillStyle=ctx.strokeStyle=stroke.color;
+  ctx.lineWidth=width;
+  ctx.lineCap=stroke.tool===0?'round':'square';
+  ctx.beginPath();
+  if(a===b){
+   if(stroke.tool===0){ctx.arc(a.x,a.y,width/2,0,Math.PI*2);ctx.fill()}
+   else ctx.fillRect(a.x-width/2,a.y-width/2,width,width);
+   return;
+  }
+  ctx.moveTo(a.x,a.y);
+  ctx.lineTo(b.x,b.y);
+  ctx.stroke();
+  if(stroke.tool===2&&stroke.color!=='#ffffff'){
+   const dx=b.x-a.x,dy=b.y-a.y,length=Math.hypot(dx,dy)||1;
+   const ox=-dy/length*width*.27,oy=dx/length*width*.27;
+   ctx.strokeStyle='#ffffff48';
+   ctx.lineWidth=2;
+   ctx.beginPath();
+   ctx.moveTo(a.x+ox,a.y+oy);
+   ctx.lineTo(b.x+ox,b.y+oy);
+   ctx.stroke();
+  }
+ }
+ function circlePoints(center,radius){
+  const steps=Math.max(32,Math.min(360,Math.ceil(2*Math.PI*radius/4)));
+  return Array.from({length:steps+1},(_,i)=>{
+   const angle=2*Math.PI*i/steps;
+   return {x:center.x+radius*Math.cos(angle),y:center.y+radius*Math.sin(angle)};
+  });
+ }
+ circleButton.onclick=()=>{
+  gesture=null;
+  circleMode=!circleMode;
+  circleButton.setAttribute('aria-pressed',String(circleMode));
+  status.textContent=circleMode?'中心に触れ、指を外へ動かして離すと円を描けます。':'';
+  refresh();
+ };
+ canvas.onpointerdown=event=>{
+  if(event.button!==0||gesture)return;
+  if(sampleStrokes){sampleStrokes=null;repaint()}
+  const position=canvasPosition(event);
+  if(Math.abs(position.x)>canvas.width/2||Math.abs(position.y)>canvas.height/2)return;
+  const first=point(event),stroke={color:colors[color][1],tool,points:[first]};
+  if(circleMode){
+   gesture={id:event.pointerId,stroke,circle:true,center:first,radius:0,
+            startX:event.clientX,startY:event.clientY};
+   canvas.setPointerCapture(event.pointerId);
+   return;
+  }
+  gesture={id:event.pointerId,stroke};
+  strokes.push(stroke);
+  undo.disabled=false;
+  canvas.setPointerCapture(event.pointerId);
+  segment(stroke,first,first);
+  refresh();
+ };
+ canvas.onpointermove=event=>{
+  if(gesture?.id!==event.pointerId)return;
+  if(gesture.circle){
+   gesture.radius=radiusFromEvent(event);
+   refresh();
+   return;
+  }
+  const stroke=gesture.stroke,next=point(event);
+  segment(stroke,stroke.points.at(-1),next);
+  stroke.points.push(next);
+  refresh();
+ };
+ function radiusFromEvent(event){
+  const start=canvasPosition({clientX:gesture.startX,clientY:gesture.startY});
+  const end=canvasPosition(event);
+  return Math.hypot(end.x-start.x,end.y-start.y)/geometry(performance.now()).scale;
+ }
+ canvas.onpointerup=event=>{
+  if(gesture?.id!==event.pointerId)return;
+  if(gesture.circle){
+   const radius=radiusFromEvent(event);
+   if(radius>=2){
+    gesture.stroke.points=circlePoints(gesture.center,radius);
+    strokes.push(gesture.stroke);
+   }
+   gesture=null;
+   repaint();
+  }else gesture=null;
+ };
+ canvas.onpointercancel=canvas.onlostpointercapture=event=>{
+  if(gesture?.id===event.pointerId){gesture=null;refresh()}
+ };
+ function repaint(){
+  ctx.fillStyle='#fff';
+  ctx.fillRect(0,0,canvas.width,canvas.height);
+  for(const stroke of sampleStrokes||strokes){
+   const [first]=stroke.points;
+   segment(stroke,first,first);
+   for(let i=1;i<stroke.points.length;i++)segment(stroke,stroke.points[i-1],stroke.points[i]);
+  }
+  undo.disabled=!strokes.length&&!beforeReset&&!sampleStrokes;
+  refresh();
+ }
+ undo.onclick=()=>{
+  gesture=null;
+  if(sampleStrokes)sampleStrokes=null;
+  else if(strokes.length)strokes.pop();
+  else if(beforeReset){strokes=beforeReset;beforeReset=null}
+  repaint();
+ };
+ findControl('oilBlank').onclick=()=>{
+  gesture=null;
+  sampleStrokes=null;
+  if(strokes.length)beforeReset=strokes;
+  strokes=[];
+  wave=rotate=false;
+  waveButton.setAttribute('aria-pressed','false');
+  rotateButton.setAttribute('aria-pressed','false');
+  style.value='original';
+  repaint();
+ };
+ findControl('oilSample').onclick=()=>{
+  gesture=null;
+  const theme=(lastTheme+1+Math.floor(Math.random()*(lastTheme<0?6:5)))%6;
+  lastTheme=theme;
+  const count=5+Math.floor(Math.random()*96);
+  sampleStrokes=generateOilSample(theme,count,colors,canvas.width,canvas.height);
+  repaint();
+ };
+ waveButton.onclick=()=>{wave=!wave;waveButton.setAttribute('aria-pressed',String(wave));refresh()};
+ rotateButton.onclick=()=>{rotate=!rotate;started=performance.now();rotateButton.setAttribute('aria-pressed',String(rotate));refresh()};
+ imageButton.onclick=()=>{options.hidden=!options.hidden;imageButton.setAttribute('aria-expanded',String(!options.hidden))};
+ style.onchange=refresh;
+ findControl('oilShare').onclick=async()=>{
+  status.textContent='';
+  render(performance.now());
+  const url=canvas.toDataURL('image/png');
+  const bytes=Uint8Array.from(atob(url.split(',')[1]),character=>character.charCodeAt(0));
+  const file=new File([bytes],'emirelax.png',{type:'image/png'});
+  if(navigator.share&&navigator.canShare?.({files:[file]})){
+   try{await navigator.share({files:[file]});return}
+   catch(error){if(error.name==='AbortError')return}
+  }
+  const download=document.createElement('a');
+  download.href=url;
+  download.download=file.name;
+  download.click();
+  status.textContent='画像を保存しました。LINEのKeepメモで画像を選んで送れます。';
+ };
+ repaint();
+}
+function bindMain(btn,mode){let timer=null,held=false;btn.addEventListener('pointerdown',()=>{held=false;if(mode==='see')timer=setTimeout(()=>{held=true;openCorner('see',registerPhotos,true)},2000)});['pointerup','pointerleave','pointercancel'].forEach(ev=>btn.addEventListener(ev,()=>clearTimeout(timer)));btn.addEventListener('contextmenu',e=>e.preventDefault());btn.addEventListener('click',e=>{if(held){e.preventDefault();held=false;return}if(mode==='listen')openCorner('listen',openListen);if(mode==='see')openCorner('see',showGallery);if(mode==='feelBall')openCorner('feelBall',()=>startFeel('ball'));if(mode==='feelWriting')openCorner('feelWriting',()=>startFeel('writing'));if(mode==='youtube')openCorner('youtube',playFeaturedYouTube);if(mode==='oil')openCorner('oil',openOilPainting);if(mode==='phone')openCorner('phone',openOneTapPhone,true);if(mode==='whowatch')window.location.assign('https://whowatch.tv')})}
+document.querySelectorAll('.card-main').forEach(b=>bindMain(b,b.dataset.mode));
+// Feeling modes.
+window.addEventListener('message',e=>{if(e.data?.type==='panicpanic-back')close()});
+function stampVertical(ctx,text,{rows,columns,advance,right,top}){
+ const characters=typeof Intl.Segmenter==='function'
+  ?new Intl.Segmenter('ja',{granularity:'grapheme'}).segment(text):text;
+ let row=0,column=0;
+ for(const part of characters){
+  const glyph=typeof part==='string'?part:part.segment;
+  if(/^[\r\n]+$/.test(glyph)){column++;row=0;continue}
+  if(row>=rows){column++;row=0}
+  if(column>=columns)break;
+  ctx.fillText(glyph,right-column*advance,top+row*advance);
+  row++;
+ }
+}
+let sandWrites=Promise.resolve();
+function startFeel(which='ball'){
+ const corner=activeCorner,overlay=corner.panel;
+ let buildingRaf=0,vibeTimer=null,sandSaveTimer=null,sandFlush=null;
+ corner.cleanup=null;
+ const findControl=show(`<div class="feel-root"><div class="feel-header"><h2 id="sheetTitle" hidden>ボールで遊ぶ</h2><div class="game-header-actions"><button class="game-back toolbar-first" id="ballCountToggle" type="button" aria-controls="ballCountPicker" aria-expanded="false"><span>ボール数</span> <span id="ballCountValue" data-user-content>3</span></button><button class="game-back toolbar-first" id="blankPaper" type="button" hidden>白紙</button><button class="game-back toolbar-middle" id="courseChange" type="button" aria-controls="ballControls" aria-expanded="false">コース変更</button><button class="writing-settings-button toolbar-middle" id="writingSettingsBtn" type="button" hidden>設定変更</button><button class="game-back toolbar-back" id="gameBack" type="button">戻る</button></div></div><div id="ballPanel" role="tabpanel"><div class="ball-controls ball-count-picker" id="ballCountPicker" hidden><div class="ball-count-options" id="ballCountOptions" role="group" aria-label="表示するボールの数"><button type="button" data-count="1">1</button><button type="button" data-count="2">2</button><button type="button" data-count="3" class="active" aria-pressed="true">3</button><button type="button" data-count="4">4</button><button type="button" data-count="5">5</button><button type="button" data-count="6">6</button><button type="button" data-count="7">7</button><button type="button" data-count="8">8</button></div></div><div class="saturation-stage" aria-label="大きさと速度の違う最大8個のボールが7階を巡る連続アニメーション"><canvas id="buildingCanvas"></canvas></div><div class="ball-controls" id="ballControls" hidden><div class="ball-edit-row"><button id="eraseFloorBtn" type="button" aria-pressed="false">床を消す</button><button id="restoreFloorBtn" type="button">元通り</button></div><div class="ball-edit-row"><button id="warpDoors" type="button" aria-pressed="false">ワープドア</button></div><p class="paint-help">色を選んでコースをなぞると、触れたボールの色が変わります。同じ色をもう一度押すと描画を終了します。</p><div class="paint-palette" id="paintPalette" role="group" aria-label="色パレット"></div><div class="ball-edit-row"><button id="clearPaint" type="button">色の跡を消す</button></div><button class="ball-reroll" id="randomizeBalls" type="button">サイズの組み合わせをランダムにする</button><div class="ball-help"><p>ボールの数は1〜8個から選べます。ボール同士はぶつかりません。</p><p>「床を消す」を押して床をなぞると穴が開きます。同じボタンを押すと穴を開ける操作を終了し、「元通り」で床の穴を元に戻せます。</p><p>「ワープドア」を押すと赤いINと緑のOUTが1組出ます。指でドラッグして離すと、穴ともう一方のドアを避けて最寄りの床に固定されます。もう一度押すと2枚とも消えます。</p><p>INに入ったボールはOUTから同じ速さで出ます。下の階にIN、上の階にOUTを置き、ボールがINを通るようにするとコース内で循環します。</p></div></div><div class="vibe-note" id="vibeNote" style="margin:8px 18px">ボールが最下部から最上部へ戻ります</div></div><div id="writingPanel" class="writing-panel" role="tabpanel" hidden><div id="writingCanvasView" class="writing-canvas-view"><div class="sand-stage" id="sandStage"><canvas id="sandCanvas" aria-label="指で自由に文字や模様を書く"></canvas></div></div><section id="writingSettingsPanel" class="writing-settings-panel" aria-label="書道の設定" hidden><h3>書道の設定</h3><div class="writing-settings-grid"><div class="writing-setting-group"><h4>色替え</h4><div class="sand-tools writing-color-tools"><button id="sandColor" data-theme="sand" type="button">砂色</button><button id="inkColor" data-theme="ink" type="button">白地・黒墨</button></div></div><button id="clearSand" class="writing-action-button writing-erase" type="button"><span>消去</span></button><div class="writing-stamp-buttons"><button id="samplePreview" class="sample-preview" type="button"><span>お手本表示：</span><strong id="samplePreviewText" data-user-content>大丈夫</strong><small>（押すと変更）</small></button><button id="stampCalligraphy" class="writing-action-button stamp-action" type="button">お手本記入</button><button id="writingStart" class="writing-action-button stamp-action" type="button">書道をする</button></div></div></section></div></div>`);const isWriting=which==='writing';overlay.classList.add('game-view');findControl('ballPanel').hidden=isWriting;findControl('writingPanel').hidden=!isWriting;findControl('sheetTitle').textContent=isWriting?'書道をする':'ボールで遊ぶ';const courseButton=findControl('courseChange'),ballControls=findControl('ballControls');
+ const countButton=findControl('ballCountToggle'),countPicker=findControl('ballCountPicker'),countValue=findControl('ballCountValue');
+ const blankPaper=findControl('blankPaper');
+ courseButton.hidden=countButton.hidden=isWriting;
+ blankPaper.hidden=!isWriting;
+ function setCountPicker(open){
+  countPicker.hidden=!open;
+  countButton.setAttribute('aria-expanded',String(open));
+  requestAnimationFrame(resize);
+ }
+ countButton.onclick=()=>{
+  const open=countPicker.hidden;
+  if(open&&!ballControls.hidden)courseButton.click();
+  setCountPicker(open);
+ };
+ courseButton.onclick=()=>{
+  const open=ballControls.hidden;
+  ballControls.hidden=!open;
+  if(!open)selectPaint(0);
+  courseButton.textContent=open?'変更終了':'コース変更';
+  courseButton.setAttribute('aria-expanded',String(open));
+  if(open)setCountPicker(false);
+  translateTree(courseButton);
+  requestAnimationFrame(resize);
+ };
+ findControl('gameBack').onclick=close;const canvas=findControl('sandCanvas'),stage=canvas.parentElement,ctx=canvas.getContext('2d'),buildingCanvas=findControl('buildingCanvas'),buildingStage=buildingCanvas.parentElement,bctx=buildingCanvas.getContext('2d'),sandStage=findControl('sandStage'),writingCanvasView=findControl('writingCanvasView'),writingSettingsPanel=findControl('writingSettingsPanel'),samplePreviewText=findControl('samplePreviewText');let sampleText='大丈夫',sampleChanged=false;let drawing=false,pointerId=null,lastPoint=null,theme='ink',themeLoaded=false;
+ // Canvas sizing.
+ function resize(){
+  const target=isWriting?canvas:buildingCanvas,area=isWriting?stage:buildingStage;
+  const dpr=Math.min(2,window.devicePixelRatio||1),w=area.clientWidth,h=area.clientHeight;
+  if(!w||!h)return;
+  const width=Math.round(w*dpr),height=Math.round(h*dpr);
+  if(target.width===width&&target.height===height)return;
+  const old=isWriting?document.createElement('canvas'):null;
+  if(old){
+   old.width=canvas.width;
+   old.height=canvas.height;
+   if(old.width&&old.height)old.getContext('2d').drawImage(canvas,0,0);
+  }
+  target.width=width;
+  target.height=height;
+  (isWriting?ctx:bctx).setTransform(dpr,0,0,dpr,0,0);
+  if(old?.width&&old.height)ctx.drawImage(old,0,0,old.width,old.height,0,0,w,h);
+ }
+ resize();
+ window.addEventListener('resize',resize,{passive:true});
+ corner.cleanup=()=>{
+  cancelAnimationFrame(buildingRaf);
+  clearInterval(vibeTimer);
+  clearTimeout(sandSaveTimer);
+  window.removeEventListener('resize',resize);
+  sandFlush?.();
+ };
+
+ // The writing screen opens directly; settings overlay leaves the canvas mounted and intact.
+ const writingSettingsButton=findControl('writingSettingsBtn');
+ function closeWritingSettings(){
+  writingSettingsPanel.hidden=true;
+  writingCanvasView.hidden=false;
+  writingSettingsButton.hidden=false;
+  blankPaper.hidden=false;
+  requestAnimationFrame(resize);
+ }
+ writingSettingsButton.onclick=()=>{
+  writingSettingsPanel.hidden=false;
+  writingSettingsButton.hidden=true;
+  blankPaper.hidden=true;
+ };
+ findControl('writingStart').onclick=closeWritingSettings;findControl('samplePreview').onclick=()=>{
+ const value=prompt(tr('お手本の文字を入力'),sampleText);
+ if(value===null)return;
+ sampleChanged=true;
+ sampleText=value.trim()||'大丈夫';
+ samplePreviewText.textContent=sampleText;
+ put('calligraphySample',sampleText).catch(()=>{});
+};
+get('calligraphySample').then(value=>{
+ if(value&&!sampleChanged){sampleText=value;samplePreviewText.textContent=value}
+});findControl('writingSettingsBtn').hidden=!isWriting;
+ // Ball animation and editable floor gaps.
+ const levelCount=7,slowFactor=1.3,sizeDefs={large:{label:'大',radius:1.42,speed:.78},medium:{label:'中',radius:1,speed:1},small:{label:'小',radius:.7,speed:1.28}},sizeOrder=['large','medium','small'],orangeBallColor=['#ffb04a','#d76c22'],ballPalette=[['#dca0a2','#8e5964'],['#9ec3b4','#537d6d'],['#9eb9d3','#566f91'],['#e7d99c','#85713d'],['#c8acd9','#765b91'],['#aab8d0','#687794'],['#9fc8c8','#4f7779']];let ballCount=3,balls=[],floorErasures=Array.from({length:levelCount},()=>[]),eraseMode=false,erasePointer=null,lastErasePoint=null,lastFrame=0;
+ const eraseBtn=findControl('eraseFloorBtn'),restoreBtn=findControl('restoreFloorBtn');
+ function gameGeometry(){const w=buildingStage.clientWidth,h=buildingStage.clientHeight,left=w*.085,right=w*.915,top=h*.075,bottom=h*.925,row=(bottom-top)/levelCount,baseR=Math.max(8,Math.min(15,Math.min(w,h)*.03)),hole=Math.max(baseR*3.5,34);return{w,h,left,right,top,bottom,row,baseR,hole,leftHole:left+hole*.5,rightHole:right-hole*.5}}
+ function baseGap(floor,g){const side=floor===levelCount-1||floor%2===0?'right':'left';return side==='right'?[g.right-g.hole,g.right]:[g.left,g.left+g.hole]}
+ function gapsForFloor(floor,g){return[baseGap(floor,g),...floorErasures[floor]].sort((a,b)=>a[0]-b[0])}
+ function inGap(floor,x,r,g){return gapsForFloor(floor,g).some(([a,b])=>x-r>=a&&x+r<=b)}
+ const doors=[];
+ let doorDrag=null;
+ const doorWidth=g=>Math.min(g.row*.65,Math.max(24,g.baseR*2.5));
+ function doorPosition(door,g){
+  return {x:door.x*g.w,y:g.top+(door.floor+1)*g.row};
+ }
+ function nearestDoorFloor(x,y,g,other){
+  const width=doorWidth(g),half=width/2;
+  let nearest=null,best=Infinity;
+  for(let floor=0;floor<levelCount;floor++){
+   const base=g.top+(floor+1)*g.row;
+   const occupied=gapsForFloor(floor,g).map(span=>[...span]);
+   if(other?.floor===floor){
+    const center=other.x*g.w;
+    occupied.push([center-half-2,center+half+2]);
+   }
+   occupied.push([g.right,g.right]);
+   occupied.sort((a,b)=>a[0]-b[0]);
+   let left=g.left;
+   for(const [start,end] of occupied){
+    if(start-left>=width){
+     const center=Math.max(left+half,Math.min(start-half,x));
+     const distance=Math.hypot(center-x,base-y);
+     if(distance<best){best=distance;nearest={x:center/g.w,floor}}
+    }
+    left=Math.max(left,end);
+   }
+  }
+  return nearest;
+ }
+ function toggleWarpDoors(){
+  if(doors.length){
+   doors.length=0;
+   doorDrag=null;
+   return;
+  }
+  const g=gameGeometry();
+  if(!g.w||!g.h)return;
+  const entrance=nearestDoorFloor(g.w*.5,g.bottom,g);
+  const exit=entrance&&nearestDoorFloor(g.w*.5,g.top+g.row,g,entrance);
+  if(entrance&&exit)doors.push({...entrance,label:'IN'},{...exit,label:'OUT'});
+ }
+ function drawDoor(door,g){
+  const width=doorWidth(g),height=g.row*.82;
+  const pos=doorDrag?.door===door?doorDrag:doorPosition(door,g);
+  const x=pos.x-width/2,y=pos.y-height;
+  bctx.save();
+  bctx.fillStyle='#63422e';
+  bctx.fillRect(x,y,width,height);
+  bctx.fillStyle=door.label==='IN'?'#9c4544':'#376f53';
+  bctx.fillRect(x+3,y+3,width-6,height-3);
+  bctx.strokeStyle='#ffffff30';
+  for(let i=1;i<=2;i++){
+   const line=x+width*i/3;
+   bctx.beginPath();bctx.moveTo(line,y+4);bctx.lineTo(line,pos.y-2);bctx.stroke();
+  }
+  bctx.fillStyle='#f5dfa8';
+  bctx.fillRect(x+width*.76,y+height*.67,3,3);
+  bctx.fillStyle='#fff';
+  bctx.font='bold '+Math.max(9,Math.min(14,width*.38))+'px sans-serif';
+  bctx.textAlign='center';
+  bctx.textBaseline='middle';
+  bctx.fillText(door.label,pos.x,y+height*.32);
+  bctx.restore();
+ }
+ function advanceWarp(ball,dt,g,r,speed){
+  const m=ball.motion,warp=m.warp;
+  if(!warp)return false;
+  const door=warp.stage==='in'?warp.entrance:warp.exit;
+  const pos=doorPosition(door,g);
+  warp.distance+=speed*dt;
+  if(warp.distance>=2*r){
+   warp.distance-=2*r;
+   if(warp.stage==='in'){
+    warp.stage='out';
+    warp.dir=doorDirection(warp.exit.floor);
+    return advanceWarp(ball,0,g,r,speed);
+   }
+   m.warp=null;
+   m.floor=door.floor;
+   m.state='roll';
+   m.dir=warp.dir;
+   m.x=pos.x+warp.dir*r;
+   m.y=pos.y-r;
+   
+   m.retry=0;
+   return true;
+  }
+  m.x=pos.x+warp.dir*(warp.distance-r);
+  m.y=pos.y-r;
+  m.spin+=warp.dir*speed*dt/r;
+  return true;
+ }
+ function doorDirection(floor){return floor===levelCount-1||floor%2===0?1:-1}
+ function enterWarp(ball,g,r,from){
+  if(doors.length!==2||doorDrag)return;
+  const m=ball.motion,[entrance,exit]=doors;
+  const pos=doorPosition(entrance,g);
+  const dx=m.x-from;
+  if(!dx||m.floor!==entrance.floor||m.state!=='roll'||Math.abs(m.y-(pos.y-r))>r*.5)return;
+  const dir=Math.sign(dx),edge=pos.x-dir*r;
+  if((from-edge)*dir<=0&&(m.x-edge)*dir>=0){
+   m.warp={entrance:{...entrance},exit:{...exit},dir,stage:'in',distance:Math.abs(m.x-edge)};
+   m.x=edge+dir*m.warp.distance;
+   m.y=pos.y-r;
+  }
+ }
+ function clipWarpBall(m,g){
+  const warp=m.warp;
+  if(!warp)return;
+  const entrance=warp.stage==='in';
+  const x=doorPosition(entrance?warp.entrance:warp.exit,g).x;
+  const showRight=entrance?warp.dir<0:warp.dir>0;
+  bctx.beginPath();
+  bctx.rect(showRight?x:0,0,showRight?g.w-x:x,g.h);
+  bctx.clip();
+ }
+ const warpButton=findControl('warpDoors');
+ warpButton.onclick=()=>{
+  setEraseMode(false);
+  selectPaint(0);
+  toggleWarpDoors();
+  warpButton.setAttribute('aria-pressed',String(doors.length>0));
+ };
+ const paintColors=[
+  ['#e66c83','赤'],['#e8a13b','橙'],['#efcf51','黄'],['#54ae80','緑'],['#538ed5','青']
+ ];
+ const paintResolution=160;
+ const paintCells=new Uint8Array(paintResolution**2);
+ const paintLayer=document.createElement('canvas');
+ paintLayer.width=paintLayer.height=paintResolution;
+ const paintContext=paintLayer.getContext('2d');
+ const palette=findControl('paintPalette');
+ let paintColor=0,paintPointer=null,paintLast=null,hasPaint=false;
+ function selectPaint(index){
+  paintColor=index;
+  paintPointer=null;
+  [...palette.children].forEach((button,i)=>button.setAttribute('aria-pressed',String(i+1===index)));
+  buildingCanvas.style.cursor=index||eraseMode?'crosshair':'default';
+ }
+ paintColors.forEach(([color,label],i)=>{
+  const button=document.createElement('button');
+  button.type='button';
+  button.textContent=label;
+  button.style.backgroundColor=color;
+  button.setAttribute('aria-pressed','false');
+  button.onclick=()=>{
+   setEraseMode(false);
+   selectPaint(paintColor===i+1?0:i+1);
+  };
+  palette.appendChild(button);
+ });
+ findControl('clearPaint').onclick=()=>{
+  paintCells.fill(0);
+  paintContext.clearRect(0,0,paintResolution,paintResolution);
+  hasPaint=false;
+ };
+ function paintAt(x,y){
+  const {w,h}=gameGeometry();
+  if(!w||!h)return;
+  const stepX=w/paintResolution,stepY=h/paintResolution;
+  const radius=10;
+  paintContext.fillStyle=paintColors[paintColor-1][0];
+  for(let row=Math.max(0,Math.floor((y-radius)/stepY));row<=Math.min(paintResolution-1,Math.floor((y+radius)/stepY));row++){
+   for(let col=Math.max(0,Math.floor((x-radius)/stepX));col<=Math.min(paintResolution-1,Math.floor((x+radius)/stepX));col++){
+    if(((col+.5)*stepX-x)**2+((row+.5)*stepY-y)**2>radius**2)continue;
+    paintCells[row*paintResolution+col]=paintColor;
+    paintContext.fillRect(col,row,1,1);
+    hasPaint=true;
+   }
+  }
+ }
+ function colorBallFromPaint(ball,g){
+  if(!hasPaint||ball.motion.warp)return;
+  const {x,y}=ball.motion;
+  const radius=g.baseR*sizeDefs[ball.size].radius*(ball.special?1.18:1);
+  const stepX=g.w/paintResolution,stepY=g.h/paintResolution;
+  let nearest=(radius+Math.hypot(stepX,stepY)/2)**2,chosen=0;
+  const reach=Math.sqrt(nearest);
+  for(let row=Math.max(0,Math.floor((y-reach)/stepY));row<=Math.min(paintResolution-1,Math.floor((y+reach)/stepY));row++){
+   for(let col=Math.max(0,Math.floor((x-reach)/stepX));col<=Math.min(paintResolution-1,Math.floor((x+reach)/stepX));col++){
+    const color=paintCells[row*paintResolution+col];
+    if(!color)continue;
+    const distance=((col+.5)*stepX-x)**2+((row+.5)*stepY-y)**2;
+    if(distance<=nearest){nearest=distance;chosen=color}
+   }
+  }
+  if(chosen)ball.color=[paintColors[chosen-1][0],paintColors[chosen-1][0]];
+ }
+ function setEraseMode(on){eraseMode=on;if(on)selectPaint(0);eraseBtn.classList.toggle('active',on);eraseBtn.setAttribute('aria-pressed',String(on));buildingCanvas.style.cursor=on?'crosshair':'default'}
+ eraseBtn.onclick=()=>setEraseMode(!eraseMode);restoreBtn.onclick=()=>{floorErasures=Array.from({length:levelCount},()=>[])};
+ function eraseAt(x,y){const g=gameGeometry();if(!g.w||!g.h)return;let floor=-1,best=Infinity;for(let i=0;i<levelCount;i++){const d=Math.abs(y-(g.top+(i+1)*g.row));if(d<best){best=d;floor=i}}if(best>Math.max(18,g.row*.24))return;const protectedDoor=doors.find(door=>door.floor===floor&&Math.abs(x-door.x*g.w)<Math.max(64,g.baseR*5.4)/2+doorWidth(g)/2);
+ if(protectedDoor)return;
+ const cut=Math.max(64,g.baseR*5.4),a=Math.max(g.left,Math.min(g.right,x-cut/2)),b=Math.max(g.left,Math.min(g.right,x+cut/2));if(b-a<8)return;floorErasures[floor].push([a,b]);floorErasures[floor].sort((u,v)=>u[0]-v[0]);const merged=[];for(const span of floorErasures[floor]){const prev=merged[merged.length-1];if(prev&&span[0]<=prev[1]+2)prev[1]=Math.max(prev[1],span[1]);else merged.push(span.slice())}floorErasures[floor]=merged}
+ buildingCanvas.onpointerdown=e=>{e.preventDefault();const rect=buildingCanvas.getBoundingClientRect(),x=e.clientX-rect.left,y=e.clientY-rect.top;
+ if(paintColor){
+  if(paintPointer!==null)return;
+  paintPointer=e.pointerId;
+  paintLast={x,y};
+  buildingCanvas.setPointerCapture(e.pointerId);
+  paintAt(x,y);
+  return;
+ }
+ if(!eraseMode&&!doorDrag){
+  const g=gameGeometry();
+  const door=doors.find(item=>{
+   const pos=doorPosition(item,g);
+   return Math.abs(x-pos.x)<=doorWidth(g)/2+4&&y>=pos.y-g.row*.82&&y<=pos.y+4;
+  });
+  if(door){const pos=doorPosition(door,g);doorDrag={door,...pos,offsetX:pos.x-x,offsetY:pos.y-y,id:e.pointerId};buildingCanvas.setPointerCapture(e.pointerId);return}
+ }
+ if(eraseMode){erasePointer=e.pointerId;lastErasePoint={x,y};buildingCanvas.setPointerCapture(e.pointerId);eraseAt(x,y);return}};
+ buildingCanvas.onpointermove=e=>{const rect=buildingCanvas.getBoundingClientRect(),x=e.clientX-rect.left,y=e.clientY-rect.top;
+ if(paintPointer===e.pointerId){
+  const steps=Math.max(1,Math.ceil(Math.hypot(x-paintLast.x,y-paintLast.y)/5));
+  for(let i=1;i<=steps;i++)paintAt(paintLast.x+(x-paintLast.x)*i/steps,paintLast.y+(y-paintLast.y)*i/steps);
+  paintLast={x,y};
+  return;
+ }
+ if(doorDrag?.id===e.pointerId){
+  const g=gameGeometry(),center=x+doorDrag.offsetX,bottom=y+doorDrag.offsetY;
+  const other=doorPosition(doors.find(door=>door!==doorDrag.door),g);
+  if(Math.abs(center-other.x)>=doorWidth(g)||Math.abs(bottom-other.y)>=g.row*.82){
+   doorDrag.x=center;doorDrag.y=bottom;
+  }
+  return;
+ }
+ if(eraseMode&&e.pointerId===erasePointer){e.preventDefault();const prev=lastErasePoint||{x,y},distance=Math.hypot(x-prev.x,y-prev.y),steps=Math.max(1,Math.ceil(distance/18));for(let i=1;i<=steps;i++)eraseAt(prev.x+(x-prev.x)*i/steps,prev.y+(y-prev.y)*i/steps);lastErasePoint={x,y};return}};
+ const endErase=e=>{
+ if(paintPointer===e.pointerId){paintPointer=null;return}
+ if(doorDrag?.id===e.pointerId){
+  const {door}=doorDrag;
+  if(e.type==='pointerup'){
+   const rect=buildingCanvas.getBoundingClientRect(),g=gameGeometry();
+   const placement=nearestDoorFloor(e.clientX-rect.left+doorDrag.offsetX,e.clientY-rect.top+doorDrag.offsetY,g,doors.find(other=>door!==other));
+   if(placement)Object.assign(door,placement);
+  }
+  doorDrag=null;
+  return;
+ }
+ if(e.pointerId===erasePointer){erasePointer=null;lastErasePoint=null}};buildingCanvas.onpointerup=endErase;buildingCanvas.onpointercancel=endErase;
+ function renderBallControls(){countValue.textContent=String(ballCount);corner.content.querySelectorAll('[data-screen-control=ballCountOptions] button').forEach(b=>{const active=Number(b.dataset.count)===ballCount;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active))});}
+ function initializeMotion(ball,index){const g=gameGeometry(),floor=index===0?0:(index+Math.floor(Math.random()*(levelCount-1)))%(levelCount-1),dir=floor%2===0?1:-1,span=g.rightHole-g.leftHole,x=g.leftHole+Math.random()*span;if(ball.special){ball.motion={state:'entry',floor:0,x:g.leftHole,y:g.top-g.baseR*1.42*1.18,vy:0,dir:1,spin:0,bounceStart:0,bounceCount:0,fallFloor:0};return}ball.motion={state:'roll',floor,x,y:g.top+(floor+1)*g.row-(g.baseR*sizeDefs[ball.size].radius),vy:0,dir,spin:0,bounceStart:0,bounceCount:0,fallFloor:floor+1}}
+ function randomizeBallSet(){if(ballCount===1){balls=[{size:sizeOrder[Math.floor(Math.random()*sizeOrder.length)],color:ballPalette[Math.floor(Math.random()*ballPalette.length)]}]}else{const special={size:'large',special:true,color:orangeBallColor};const others=Array.from({length:ballCount-1},(_,i)=>({size:sizeOrder[Math.floor(Math.random()*sizeOrder.length)],color:ballPalette[i]}));balls=[special,...others]}balls.forEach((ball,i)=>{ball.pace=ball.special||balls.length===1?1:1+i*.035;initializeMotion(ball,i)});renderBallControls()}
+ corner.content.querySelectorAll('[data-screen-control=ballCountOptions] button').forEach(b=>b.onclick=()=>{ballCount=Number(b.dataset.count);randomizeBallSet();setCountPicker(false);countButton.focus()});findControl('randomizeBalls').onclick=randomizeBallSet;randomizeBallSet();
+ function startFall(ball,g,x,floor){const m=ball.motion,r=g.baseR*sizeDefs[ball.size].radius*(ball.special?1.18:1);m.state='fall';m.x=x;m.floor=floor;m.y=g.top+(floor+1)*g.row-r;m.vx=0;m.vy=0;m.fallFloor=floor+1}
+ function moveFallingBall(ball,dt,g){const m=ball.motion,r=g.baseR*sizeDefs[ball.size].radius*(ball.special?1.18:1);m.vy+=g.row*5.2*dt;m.x+=(m.vx||0)*dt;m.y+=m.vy*dt;if(m.x-r<g.left){m.x=g.left+r;m.vx=Math.abs(m.vx||0)*.68}if(m.x+r>g.right){m.x=g.right-r;m.vx=-Math.abs(m.vx||0)*.68}if(m.y-r<g.top&&m.x>g.left+g.hole){m.y=g.top+r;m.vy=Math.abs(m.vy)*.65}while(m.fallFloor<levelCount){const landingY=g.top+(m.fallFloor+1)*g.row-r;if(m.y>=landingY){if(inGap(m.fallFloor,m.x,r*.58,g)){m.floor=m.fallFloor;m.fallFloor++;continue}m.y=landingY;m.floor=m.fallFloor;m.state='bounce';m.bounceStart=performance.now();m.bounceCount=0;m.vx=0;m.vy=0;return}break}if(m.fallFloor>=levelCount&&m.y>g.bottom-r){m.state='entry';m.y=g.top-r;m.x=g.leftHole;m.vx=0;m.vy=0;m.floor=0;m.fallFloor=0;m.retry=0}}
+ function rollBall(ball,dt,g,r,rollSpeed){
+  const m=ball.motion;
+  const natural=doorDirection(m.floor);
+  const floorY=g.top+(m.floor+1)*g.row-r;
+  const step=rollSpeed*dt;
+  m.retry=Math.max(0,(m.retry||0)-dt);
+  if(m.retry===0&&m.y-floorY<=Math.max(r*.38,step*2.5))m.dir=natural;
+  const x=Math.max(g.leftHole,Math.min(g.rightHole,m.x+m.dir*step));
+  if(x===m.x){m.dir*=-1;m.retry=.45;return}
+  m.spin+=(x-m.x)/Math.max(1,r);
+  m.x=x;
+  m.y=floorY;
+  if(inGap(m.floor,x,Math.min(r*.58,g.hole*.45),g))startFall(ball,g,x,m.floor);
+ }
+ function advanceBall(ball,dt,g,now){
+  const speedFactor=(ball.size==='large'?1.5*1.3*1.2:1)*(ball.pace||1);
+  dt*=speedFactor;
+  const m=ball.motion,def=sizeDefs[ball.size];
+  const r=g.baseR*def.radius*(ball.special?1.18:1);
+  const rollSpeed=(g.rightHole-g.leftHole)/(2.65*slowFactor)*def.speed/(ball.special?3:1);
+  if(advanceWarp(ball,dt,g,r,rollSpeed))return;
+  if(m.state==='roll'){
+   const from=m.x;
+   rollBall(ball,dt,g,r,rollSpeed);
+   enterWarp(ball,g,r,from);
+  }
+  else if(m.state==='fall'||m.state==='entry'){
+   if(m.state==='entry'){m.floor=-1;m.fallFloor=0}
+   moveFallingBall(ball,dt,g);
+  }
+  else if(m.state==='bounce'){const elapsed=(now-m.bounceStart)/1000,duration=.52*slowFactor/speedFactor,progress=Math.min(1,elapsed/duration),lift=progress<.5?Math.sin(progress*Math.PI*2)*g.row*.14:Math.sin((progress-.5)*Math.PI*2)*g.row*.065;m.y=g.top+(m.floor+1)*g.row-r-lift;m.spin+=dt*2*m.dir;if(progress>=1){m.bounceCount++;if(m.bounceCount>=2){m.state='roll';m.dir=m.floor===levelCount-1||m.floor%2===0?1:-1;m.retry=0}else{m.bounceStart=now}}}}
+ function drawBuilding(now){const g=gameGeometry();if(!g.w||!g.h)return;const{w,h,left,right,top,bottom,row,baseR,hole,leftHole,rightHole}=g;bctx.clearRect(0,0,w,h);const cx=(left+right)/2,cy=(top+bottom)/2;bctx.save();bctx.translate(cx,cy);bctx.rotate(Math.sin(now/1700)*.004);bctx.translate(-cx,-cy);if(hasPaint){bctx.save();bctx.globalAlpha=.55;bctx.drawImage(paintLayer,0,0,w,h);bctx.restore()}bctx.lineCap='round';bctx.lineJoin='round';bctx.strokeStyle='#766a74';bctx.lineWidth=Math.max(3,w*.008);bctx.fillStyle='rgba(255,255,255,.22)';bctx.shadowColor='rgba(91,69,87,.13)';bctx.shadowBlur=14;bctx.beginPath();bctx.roundRect(left,top,right-left,bottom-top,Math.min(18,w*.035));bctx.fill();bctx.shadowBlur=0;bctx.beginPath();bctx.moveTo(left,top+12);bctx.lineTo(left,bottom-12);bctx.moveTo(right,top+12);bctx.lineTo(right,bottom-12);bctx.moveTo(left+hole,top);bctx.lineTo(right,top);bctx.stroke();for(let floor=0;floor<levelCount;floor++){const yy=top+(floor+1)*row,spans=gapsForFloor(floor,g);let cursor=left;for(const[a,b]of spans){if(a>cursor){bctx.beginPath();bctx.moveTo(cursor,yy);bctx.lineTo(a,yy);bctx.stroke()}cursor=Math.max(cursor,b)}if(cursor<right){bctx.beginPath();bctx.moveTo(cursor,yy);bctx.lineTo(right,yy);bctx.stroke()}}doors.forEach(door=>drawDoor(door,g));for(const ball of balls.slice(0,ballCount)){const def=sizeDefs[ball.size],r=baseR*def.radius*(ball.special?1.18:1),m=ball.motion;if(!m)continue;const x=m.x,y=m.y;bctx.save();clipWarpBall(m,g);bctx.translate(x,y);bctx.rotate(m.spin);const grad=bctx.createRadialGradient(-r*.35,-r*.4,r*.08,0,0,r*1.25);grad.addColorStop(0,'#fffefb');grad.addColorStop(.34,ball.color[0]);grad.addColorStop(1,ball.color[1]);bctx.fillStyle=grad;bctx.strokeStyle=ball.color[1];bctx.lineWidth=Math.max(1.2,r*.09);bctx.beginPath();bctx.arc(0,0,r,0,Math.PI*2);bctx.fill();bctx.stroke();bctx.strokeStyle='rgba(80,70,62,.42)';bctx.lineWidth=Math.max(1.2,r*.08);bctx.beginPath();bctx.arc(0,0,r*.64,-.65,.65);bctx.stroke();bctx.restore()}bctx.restore()}
+ function recoverStalledBall(ball,g,now){
+  const m=ball.motion;
+  if(m.state!=='roll'&&m.state!=='fall'){m.progress=null;return}
+  const r=g.baseR*sizeDefs[ball.size].radius*(ball.special?1.18:1);
+  const progress=m.progress;
+  if(!progress||m.state!==progress.state||m.floor!==progress.floor||
+     Math.hypot(m.x-progress.x,m.y-progress.y)>Math.max(12,r*1.5)){
+   m.progress={x:m.x,y:m.y,floor:m.floor,state:m.state,at:now};
+   return;
+  }
+  if(now-progress.at<2400)return;
+  const floor=Math.max(0,Math.min(levelCount-1,m.state==='fall'?m.fallFloor:m.floor));
+  const direction=floor===levelCount-1||floor%2===0?1:-1;
+  const step=Math.max(8,r);
+  const span=g.rightHole-g.leftHole;
+  const floorY=g.top+(floor+1)*g.row-r;
+  // Resume on clear floor beyond the blockage in the intended direction.
+  for(const dir of [direction,-direction]){
+   for(let distance=2*step;distance<=span;distance+=step){
+    const x=m.x+dir*distance;
+    if(x<g.leftHole||x>g.rightHole)break;
+    if(inGap(floor,x,0,g))continue;
+    Object.assign(m,{x,y:floorY,state:'roll',floor,dir,vx:0,vy:0,retry:0,progress:null});
+    return;
+   }
+  }
+  // A fully obstructed floor can be skipped safely.
+  if(floor<levelCount-1)startFall(ball,g,direction>0?g.rightHole:g.leftHole,floor);
+  else Object.assign(m,{state:'entry',x:g.leftHole,y:g.top-r,vx:0,vy:0,floor:0,fallFloor:0});
+  m.progress=null;
+ }
+ function animateBuilding(now){
+  if(!buildingCanvas.isConnected)return;
+  const parked=overlay.classList.contains('parked');
+  if(!parked||now-lastFrame>=32){
+   const g=gameGeometry(),dt=lastFrame?Math.min(.05,(now-lastFrame)/1000):.016;
+   lastFrame=now;
+   if(g.w&&g.h){
+    for(let i=0;i<ballCount;i++){
+     advanceBall(balls[i],dt,g,now);
+     colorBallFromPaint(balls[i],g);
+     recoverStalledBall(balls[i],g,now);
+    }
+    if(!parked)drawBuilding(now);
+   }
+  }
+  buildingRaf=requestAnimationFrame(animateBuilding);
+ }
+ if(!isWriting)buildingRaf=requestAnimationFrame(animateBuilding);
+ // Drawing and calligraphy.
+ let drawingDirty=false,loadingDrawing=false,stampGeneration=0;
+ function saveCanvas(){
+  if(!drawingDirty||!canvas.width||!canvas.height)return sandWrites;
+  drawingDirty=false;
+  const key='sandDrawing_'+theme;
+  const snapshot=new Promise(resolve=>canvas.toBlob(resolve,'image/png'));
+  sandWrites=sandWrites.then(async()=>{
+   const blob=await snapshot;
+   if(!blob)throw new Error('Canvas encoding failed');
+   await put(key,blob);
+  }).catch(error=>{console.error('書道の保存に失敗しました',error)});
+  return sandWrites;
+ }
+ if(isWriting)sandFlush=saveCanvas;
+ function queueSave(){
+  clearTimeout(sandSaveTimer);
+  sandSaveTimer=setTimeout(()=>{sandSaveTimer=null;if(!drawing)saveCanvas()},500);
+ }
+ async function loadTheme(t){
+  if(loadingDrawing||!canvas.isConnected)return;
+  loadingDrawing=true;
+  try{
+   clearTimeout(sandSaveTimer);
+   sandSaveTimer=null;
+   if(themeLoaded)await saveCanvas();
+   else await sandWrites;
+   if(!canvas.isConnected)return;
+   const data=await get('sandDrawing_'+t);
+   const image=data?new Image():null;
+   if(image){
+    const url=typeof data==='string'?null:URL.createObjectURL(data);
+    try{image.src=url||data;await image.decode()}
+    finally{if(url)URL.revokeObjectURL(url)}
+   }
+   if(!canvas.isConnected)return;
+   theme=t;
+   themeLoaded=true;
+   drawingDirty=false;
+   stage.classList.toggle('ink-paper',theme==='ink');
+   corner.content.querySelectorAll('.sand-tools [data-theme]').forEach(b=>b.classList.toggle('active',b.dataset.theme===theme));
+   ctx.clearRect(0,0,stage.clientWidth,stage.clientHeight);
+   if(image)ctx.drawImage(image,0,0,stage.clientWidth,stage.clientHeight);
+   await put('calligraphyTheme1044',theme);
+  }catch(error){console.error('書道の読み込みに失敗しました',error)}
+  finally{loadingDrawing=false}
+ }
+ get('calligraphyTheme1044').then(t=>{if(isWriting&&!themeLoaded)loadTheme(t==='sand'?'sand':'ink')});
+ findControl('sandColor').onclick=()=>loadTheme('sand');findControl('inkColor').onclick=()=>loadTheme('ink');findControl('stampCalligraphy').onclick=async()=>{
+ if(loadingDrawing||!themeLoaded)return;
+ const text=sampleText,styleAtStart=theme,generation=++stampGeneration;
+ closeWritingSettings();
+ await new Promise(requestAnimationFrame);
+ if(!canvas.isConnected)return;
+ const width=stage.clientWidth,height=stage.clientHeight;
+ const size=Math.min(100,Math.floor(width*.22),Math.floor(height*.24));
+ if(size<1)return;
+ const margin=Math.round(size*.25),advance=size*1.12;
+ const rows=Math.floor((height-2*margin-size)/advance)+1;
+ const columns=Math.floor((width-2*margin-size)/advance)+1;
+ if(rows<1||columns<1)return;
+ const font=`400 ${size}px "Yuji Syuku",serif`;
+ try{await document.fonts.load(font,text.slice(0,rows*columns*2))}catch{}
+ if(!canvas.isConnected||generation!==stampGeneration||theme!==styleAtStart||stage.clientWidth!==width||stage.clientHeight!==height)return;
+ ctx.save();
+ ctx.textAlign='center';
+ ctx.textBaseline='middle';
+ ctx.fillStyle=theme==='ink'?'#171515':'#62401f';
+ ctx.font=font;
+ stampVertical(ctx,text,{rows,columns,advance,right:width-margin-size/2,top:margin+size/2});
+ ctx.restore();
+ drawingDirty=true;
+ saveCanvas();
+};function brushWidth(speed=0){
+ return Math.max(5,Math.min(58,44-speed*34));
+ }
+ canvas.onpointerdown=e=>{if(loadingDrawing||!themeLoaded)return;e.preventDefault();drawing=true;pointerId=e.pointerId;canvas.setPointerCapture(pointerId);const r=canvas.getBoundingClientRect();lastPoint={x:e.clientX-r.left,y:e.clientY-r.top,width:brushWidth(),time:e.timeStamp}};canvas.onpointermove=e=>{if(!drawing||e.pointerId!==pointerId)return;e.preventDefault();const r=canvas.getBoundingClientRect(),point={x:e.clientX-r.left,y:e.clientY-r.top,time:e.timeStamp};const elapsed=Math.max(8,point.time-lastPoint.time);const distance=Math.hypot(point.x-lastPoint.x,point.y-lastPoint.y);point.width=brushWidth(distance/elapsed);ctx.lineCap='round';ctx.lineJoin='round';ctx.beginPath();ctx.moveTo(lastPoint.x,lastPoint.y);ctx.lineTo(point.x,point.y);ctx.strokeStyle=theme==='ink'?'rgba(20,18,19,.88)':'rgba(102,62,29,.72)';ctx.lineWidth=(lastPoint.width+point.width)/2;ctx.shadowColor=theme==='ink'?'rgba(0,0,0,.18)':'rgba(83,48,22,.38)';ctx.shadowBlur=theme==='ink'?0:3;ctx.stroke();if(theme==='sand'){ctx.shadowBlur=0;ctx.beginPath();ctx.moveTo(lastPoint.x,lastPoint.y);ctx.lineTo(point.x,point.y);ctx.strokeStyle='rgba(255,239,193,.38)';ctx.lineWidth=Math.max(1,point.width*.13);ctx.stroke()}lastPoint=point;drawingDirty=true};const endDraw=e=>{if(e.pointerId===pointerId){drawing=false;pointerId=null;lastPoint=null;queueSave()}};canvas.onpointerup=endDraw;canvas.onpointercancel=endDraw;blankPaper.onclick=findControl('clearSand').onclick=async()=>{if(loadingDrawing||!themeLoaded)return;stampGeneration++;drawingDirty=false;if(sandSaveTimer){clearTimeout(sandSaveTimer);sandSaveTimer=null}ctx.clearRect(0,0,stage.clientWidth,stage.clientHeight);const key='sandDrawing_'+theme;sandWrites=sandWrites.then(()=>del(key)).catch(error=>console.error(error));await sandWrites};if(!isWriting&&'vibrate'in navigator){navigator.vibrate([70,1800]);vibeTimer=setInterval(()=>navigator.vibrate([70,1800]),1870);findControl('vibeNote').textContent='ボールがゆっくり循環し、振動しています'}if(isWriting)requestAnimationFrame(()=>{if(!overlay.classList.contains('show')||!sandStage.isConnected)return;resize()})}
+// YouTube.
+function escapeHTML(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function parseYouTube(raw){try{const u=new URL(raw.trim());if(!['youtube.com','www.youtube.com','m.youtube.com','youtu.be','www.youtu.be','youtube-nocookie.com','www.youtube-nocookie.com'].includes(u.hostname.toLowerCase()))return null;let id='',list=u.searchParams.get('list')||'';if(u.hostname.toLowerCase().includes('youtu.be'))id=u.pathname.split('/').filter(Boolean)[0]||'';else if(u.pathname==='/watch')id=u.searchParams.get('v')||'';else{const m=u.pathname.match(/^\/(?:embed|shorts|live)\/([^/?]+)/);if(m)id=m[1]}if(id&&!/^[\w-]{11}$/.test(id))return null;if(!id&&!list)return null;if(list&&!/^[\w-]+$/.test(list))return null;return {id,list,embed:id?`https://www.youtube-nocookie.com/embed/${id}${list?`?list=${encodeURIComponent(list)}`:''}`:`https://www.youtube-nocookie.com/embed/videoseries?list=${encodeURIComponent(list)}`,external:u.href}}catch{return null}}
+async function openYouTube(){
+ const requestId=viewRequest;
+ const items=await loadListenVideos();
+ if(requestId!==viewRequest)return;
+ const findControl=show(`<h2 id="sheetTitle">YouTube動画を変更</h2><div class="yt-steps">変更したい動画の「名前・URLを変更」を押し、新しい動画名とYouTubeリンクを保存します。4つの枠はこの端末のブラウザに保存されます。</div><div class="yt-list" id="ytList"></div><div class="actions"><button class="secondary" id="restoreListenVideos">最初の4本に戻す</button><button class="stop" id="ytClose">戻る</button></div>`);
+ const list=findControl('ytList');
+ items.forEach((item,index)=>{const row=document.createElement('div');row.className='yt-manage-row';row.innerHTML=`<div class="yt-item">${escapeHTML(item.title)}<small>${escapeHTML(item.url)}</small></div><button class="yt-small" type="button">名前・URLを変更</button>`;row.querySelector('button').onclick=()=>registerYouTube(index);list.appendChild(row)});
+ findControl('restoreListenVideos').onclick=async()=>{if(!confirm(tr('4つの動画を最初の設定に戻しますか？')))return;const requestId=viewRequest;await put('listenVideos',DEFAULT_LISTEN_VIDEOS);if(requestId===viewRequest)openYouTube()};
+ findControl('ytClose').onclick=openListen;
+}
+async function playYouTube(index){
+ const requestId=viewRequest;
+ const items=await loadListenVideos(),item=items[index],parsed=item&&parseYouTube(item.url);
+ if(requestId!==viewRequest)return;if(!parsed)return;
+ const findControl=show(`<h2 id="sheetTitle">${escapeHTML(item.title)}</h2><iframe class="yt-player" id="ytFrame" title="${escapeHTML(item.title)}" allow="autoplay; encrypted-media; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><div class="actions"><button class="secondary" id="ytExternal">YouTubeで開く</button><button class="secondary" id="ytBack">動画一覧へ戻る</button></div><p class="help">自動再生されない場合は、動画の再生マークを押してください。</p>`);
+ activeCorner.videoUrl=item.url;
+ findControl('ytFrame').src=parsed.embed+(parsed.embed.includes('?')?'&':'?')+'autoplay=1&playsinline=1';
+ findControl('ytExternal').onclick=()=>{const frame=findControl('ytFrame');if(frame)frame.src='about:blank';window.location.assign(parsed.external)};
+ findControl('ytBack').onclick=()=>openCorner('listen',openListen);
+}
+async function registerYouTube(index){
+ const requestId=viewRequest;
+ const items=await loadListenVideos(),old=items[index];
+ if(requestId!==viewRequest||!old)return;
+ const findControl=show(`<h2 id="sheetTitle">動画${index+1}の名前・URLを変更</h2><div class="yt-steps">YouTubeで動画を開き「共有」→「リンクをコピー」してから貼り付けます。</div><div class="file-row"><label for="ytName">① 動画の名前</label><input id="ytName" maxlength="60" value="${escapeHTML(old.title)}"></div><div class="file-row"><label for="ytUrl">② YouTubeのリンク</label><div class="paste-line"><input id="ytUrl" inputmode="url" value="${escapeHTML(old.url)}"><button id="ytPaste" type="button">貼り付け</button></div><small>コピーしたURLをここに入れます。</small></div><div class="actions"><button class="primary" id="ytSave">保存する</button><button class="secondary" id="ytCancel">戻る</button></div><div class="status" id="ytStatus"></div>`);
+ findControl('ytCancel').onclick=openYouTube;
+ findControl('ytPaste').onclick=async()=>{const input=findControl('ytUrl'),status=findControl('ytStatus');try{const text=await navigator.clipboard.readText();if(!text)throw new Error();input.value=text;status.textContent='リンクを貼り付けました'}catch{input.focus();status.textContent='URL欄を長押しして「貼り付け」を選んでください'}};
+ findControl('ytSave').onclick=async()=>{const title=findControl('ytName').value.trim(),url=findControl('ytUrl').value.trim(),status=findControl('ytStatus');if(!title){status.textContent='動画の名前を入れてください';return}if(!parseYouTube(url)){status.textContent='有効なYouTubeの動画リンクを入れてください';return}const requestId=viewRequest;const next=await loadListenVideos();next[index]={title,url};try{await put('listenVideos',next);if(requestId===viewRequest)openYouTube()}catch{status.textContent='保存できませんでした。もう一度お試しください'}};
+}
+// Research notes.
+const researchEntries=[
+{title:'森の音を聴いたときの心拍・自律神経反応',meta:'千葉大学・石川県立看護大学など｜Jo, Song, Ikei, Miyazaki ほか｜2019｜女子大学生29人',body:`<p><span class="research-tag">自然音</span><span class="research-tag">心拍</span><span class="research-tag">60秒の比較実験</span></p><p>女子大学生29人が、ヘッドホンで森の音と都市の音をそれぞれ60秒聴く実験です。森の音では都市音に比べ、心拍数と交感神経活動の指標が低くなり、「快適・リラックス・自然」といった主観評価も改善しました。研究チームには千葉大学のHyunju Jo、Chorong Song、Yoshifumi Miyazakiらが参加しています。</p><p><b>限界：</b>健康な若い女性の短時間・実験室での比較です。音源は高音質の森林録音で、アプリ内の合成音ではありません。パニック発作や症状の持続時間を調べた研究ではありません。</p><p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6695879/" target="_blank" rel="noopener">論文全文（オープンアクセス）</a></p>`},
+{title:'ゆっくりした手首の振動と不安・発汗反応',meta:'Royal Holloway, University of London｜Azevedo ほか｜Scientific Reports, 2017｜52人',body:`<p><span class="research-tag">振動</span><span class="research-tag">皮膚電気反応</span><span class="research-tag">主観的不安</span></p><p>人前でスピーチをする前の不安を調べた実験です。参加者52人を、脈拍より約20％遅い心拍風の振動を手首に受ける群と、振動を受けない群に分けました。振動群では、課題中の皮膚コンダクタンス（発汗に関連する指標）の上昇と自己申告の不安が小さくなりました。一方、心拍数の群間差は確認されませんでした。</p><p><b>このアプリとの関係：</b>スマホのバイブにも「一定の触覚リズム」という共通点はあります。ただし研究の装置は脈拍に合わせた専用リストバンドです。このアプリの振動設定が同じ結果を生むとは確認されていません。実験はパニック発作ではなく、スピーチ前の不安です。</p><p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5442094/" target="_blank" rel="noopener">論文本文（PubMed Central）</a>　<a href="https://www.royalholloway.ac.uk/about-us/news/wearing-a-heart-on-your-sleeve-can-reduce-stress/" target="_blank" rel="noopener">Royal Hollowayの研究紹介</a></p>`},
+{title:'パニック症のHRVバイオフィードバック試験',meta:'マインツ大学医療センター・ドレスデン工科大学病院・ボン大学病院｜Herhaus ほか｜2022｜52人',body:`<p><span class="research-tag">パニック症の参加者</span><span class="research-tag">4週間</span><span class="research-tag">心拍・HRV</span></p><p>パニック症の成人52人（女性36人、男性16人）を対象に、0.1 Hzのゆっくりした呼吸を心拍変動（HRV）バイオフィードバックと組み合わせる4週間の介入を、対照条件と比較しました。介入群ではHRVが増え、ペース呼吸中の心拍数は開始前より平均5.87拍/分低下し、パニック・広場恐怖症尺度も低下しました。</p><p><b>大切な限界：</b>これは4週間・複数回の訓練研究です。発作中にスマホを数分使うだけの効果を示したものではなく、アプリ内の色・音・振動の検証でもありません。数値をこのアプリの効果として表示しません。</p><p><a href="https://pubmed.ncbi.nlm.nih.gov/34654028/" target="_blank" rel="noopener">PubMed掲載論文・抄録</a></p>`},
+{title:'歯科手術前の音楽と不安・自律神経指標',meta:'北海道大学大学院歯学研究院｜Miyata ほか｜無作為比較試験｜成人86人',body:`<p><span class="research-tag">本人が聴く音楽</span><span class="research-tag">不安</span><span class="research-tag">心拍変動</span></p><p>親知らずの抜歯を受ける成人86人を対象にした試験です。恐怖が強い患者では、待合中に音楽を聴いた群で、交感神経活動に関連する心拍変動指標の変化と自己申告の不安が小さくなりました。一方、心拍数と副交感神経指標には有意差がありませんでした。著者K. Miyataらは北海道大学の歯学系部門に所属しています。</p><p><b>このアプリとの関係：</b>本人が選べる音楽を用意する考えの参考になります。ただし歯科処置前の不安を調べた研究で、パニック発作やこのアプリの登録曲の効果ではありません。</p><p><a href="https://pubmed.ncbi.nlm.nih.gov/30931796/" target="_blank" rel="noopener">PubMed掲載論文・抄録</a></p>`},
+{title:'スマートフォンの短いHRVゲームとストレス回復',meta:'カリフォルニア大学アーバイン校（UCI）｜2019｜140人',body:`<p><span class="research-tag">スマホ介入</span><span class="research-tag">実験ストレス後</span><span class="research-tag">唾液αアミラーゼ</span></p><p>大学生140人が実験室でスピーチ・暗算課題を行った後、5分間、スマホHRVバイオフィードバックゲームを使う群などに分かれました。ゲーム群では、回復中の唾液αアミラーゼが他条件より低い結果でした。</p><p><b>差が出なかった指標：</b>自己申告のストレスとコルチゾールの回復には条件間の有意差がありませんでした。参加者はUCIの若い学生で、健康な若年女性が多く、パニック発作の研究ではありません。また、対象アプリ「Happify」の企業から研究資金提供があり、論文は資金提供を開示しています。</p><p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6904898/" target="_blank" rel="noopener">論文全文（JMIR Games, PMC）</a></p>`},
+{title:'光色と休息・疲労の実験',meta:'東京大学大学院の建築系研究者ら｜Ko, Lee, Chiang, Koga, Hirate｜日本建築学会環境系論文集, 2011',body:`<p><span class="research-tag">東京大学</span><span class="research-tag">LED照明</span><span class="research-tag">疲労評価</span></p><p>白色蛍光灯下で疲労を誘発した後、色付きLED照明などの環境で休息する実験です。疲労感、心拍、フリッカー値、室内印象を評価し、淡い青色LEDなどで休息・疲労低減に関する結果が報告されました。著者には東京大学のByoung woo Ko、Dong gi Lee、Takaaki Koga、Kotaroh Hirateらが含まれます。</p><p><b>このアプリとの関係：</b>実験は部屋全体の照明環境で行われました。スマホ画面の色変化・色の濃さやパニック発作への効果を直接調べた研究ではありません。アプリの色モードは、画面上の色をゆっくり眺めるための設計上の参考にとどめています。</p><p><a href="https://www.jstage.jst.go.jp/article/aije/76/662/76_662_363/_article/-char/ja" target="_blank" rel="noopener">日本建築学会論文（J-STAGE）</a></p>`},
+{title:'「安心できるものを選ぶ」ことと期待の働き',meta:'このアプリの設計上の考え方｜研究効果の断定ではありません',body:`<p>本人が選んだ音楽、景色、家族の写真は、「自分で選べる」「見慣れていて安心する」という感覚を支える可能性があります。研究の権威や説明を読むことで安心感が強まる人もいるかもしれませんが、本人ごとの差があり、このアプリでプラセボ効果が起きるとは保証できません。</p><p>そこで本アプリでは、大学名や研究結果を隠さず載せる一方、研究対象・方法・限界も併記します。研究が示したことと、このアプリ自体に確認された効果を混同しません。研究紹介は、掲載された方法がパニック発作を治したり、必ず短くしたりするという意味ではありません。</p>`}
+];
+function researchPage(){const findControl=show(`<h2 id="sheetTitle">研究資料・出典</h2><div class="research-intro"><b>このページの目的</b><br>音・視覚・触覚・呼吸の関連研究を、大学名と測定結果を含めて紹介します。研究の権威を安心材料にする意図はありますが、研究結果を誇張せず、対象や限界も一緒に示します。</div><div class="research-disclaimer"><b>先に確認：</b>このアプリ自体を使った臨床試験は行っていません。以下の研究は、専用装置・訓練・照明環境などを検証したもので、このアプリで発作が早く収まることや、心拍・発汗が下がることを証明したものではありません。効果には個人差があります。</div><div id="researchList"></div><button class="stop" id="researchClose">閉じる</button>`);const list=findControl('researchList');researchEntries.forEach(entry=>{const d=document.createElement('details');d.className='research-card';d.innerHTML=`<summary>${escapeHTML(entry.title)}<small>${escapeHTML(entry.meta)}</small></summary><div class="research-body">${entry.body}</div>`;list.appendChild(d)});findControl('researchClose').onclick=close}
+async function update(){const p=await loadPhotos();coverControl('photoDesc').textContent=p.length?`${p.length}件を表示・スワイプで選択`:'写真・動画を表示・2秒長押しで登録'}
+openDB().then(async()=>{await del('emirinAudio');await loadListenVideos();update()}).catch(()=>{coverControl('photoDesc').textContent='保存機能はこのブラウザで使えません'})
+})();
+
+(() => {
+ const source = 'emirin';
+ if (typeof location === 'undefined') return;
+ if (location.protocol !== 'https:' && location.hostname !== 'localhost') return;
+ if (new URLSearchParams(location.search).get('ref') !== source) return;
+ fetch('/stats/status', {cache:'no-store'}).then(async response => {
+  if (!response.ok || !(await response.json()).enabled) return;
+  const notice = document.createElement('p');
+  notice.className = 'note';
+  notice.textContent = 'この共有リンクでは、匿名のブラウザーID、利用開始日時、表示時間を集計します。';
+  document.querySelector('footer').before(notice);
+  let browserId = localStorage.getItem('panicpanicReferralBrowser');
+  if (!browserId) {
+   browserId = crypto.randomUUID();
+   localStorage.setItem('panicpanicReferralBrowser', browserId);
+  }
+  const visitId = crypto.randomUUID();
+  let elapsed = 0;
+  let visibleSince = document.hidden ? null : performance.now();
+  function record() {
+   const duration = elapsed + (visibleSince === null ? 0 : performance.now() - visibleSince);
+   const body = JSON.stringify({source,browserId,visitId,seconds:Math.floor(duration/1000)});
+   fetch('/stats/visit', {method:'POST',headers:{'Content-Type':'application/json'},body,keepalive:true}).catch(() => {});
+  }
+  function visibilityChanged() {
+   const now = performance.now();
+   if (visibleSince !== null) elapsed += now - visibleSince;
+   visibleSince = document.hidden ? null : now;
+   record();
+  }
+  document.addEventListener('visibilitychange', visibilityChanged);
+  window.addEventListener('pagehide', record);
+  setInterval(() => { if (!document.hidden) record(); }, 15000);
+  record();
+ }).catch(() => {});
+})();
+</script>
+</body>
+</html>
